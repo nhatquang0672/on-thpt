@@ -20,7 +20,10 @@
 - **A14. take → pay**: *pay attention to*.
 - **A15. made → took**: *take a photo*, quá khứ là *took*.
 - **A16. looking after → looking for**: *look after* = chăm sóc; tìm chìa khóa là *look for*.
-- **A17. b** · **A18. d** · **A19. a** · **A20. c**: xem bảng 30 cụm trong bài học.
+- **A17. b**: xem bảng 30 cụm trong bài học.
+- **A18. d**: xem bảng 30 cụm trong bài học.
+- **A19. a**: xem bảng 30 cụm trong bài học.
+- **A20. c**: xem bảng 30 cụm trong bài học.
 
 ## Đáp án Phần B
 

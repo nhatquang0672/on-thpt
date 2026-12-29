@@ -1,0 +1,18 @@
+<style>
+  .ex-ctrl { margin: -0.6em 0 1.4em; }
+  .ex-ctrl button { min-width: 2.6em; margin: 0 0.4em 0.3em 0; padding: 0.3em 0.7em; border: 1px solid #9aa4b2; border-radius: 6px; background: #fff; font: inherit; cursor: pointer; }
+  .ex-ctrl button.sel { background: #1e6bb8; border-color: #1e6bb8; color: #fff; }
+  .ex-input { width: min(100%, 26em); padding: 0.35em 0.5em; border: 1px solid #9aa4b2; border-radius: 6px; font: inherit; }
+  .ex-fb { margin-top: 0.3em; font-size: 0.95em; }
+  .ex-ok .ex-fb { color: #1a7f37; }
+  .ex-bad .ex-fb { color: #cf222e; }
+  .ex-ok button.sel { background: #1a7f37; border-color: #1a7f37; }
+  .ex-bad button.sel { background: #cf222e; border-color: #cf222e; }
+  .ex-bar { margin: 1.5em 0 2.5em; padding: 0.8em 1em; border-radius: 8px; background: #eef4fb; }
+  .ex-check { padding: 0.5em 1.1em; border: 0; border-radius: 6px; background: #1e6bb8; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+  .ex-score { margin-left: 1em; font-weight: 600; }
+</style>
+<script>
+  window.ANSWER_BASE = "https://raw.githubusercontent.com/{{ site.github.repository_nwo }}/{{ site.github.source.branch | default: 'main' }}/docs/dap-an/";
+</script>
+<script src="{{ '/assets/js/exercise.js' | relative_url }}" defer></script>
