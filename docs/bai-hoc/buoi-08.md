@@ -81,7 +81,7 @@ Tìm **chủ ngữ chính**, bỏ qua phần chen giữa:
 
 ### Ví dụ 1 (Sở GD-ĐT Hưng Yên, đề KSCL cuối HK1 năm 2026, câu 18)
 
-> Taking selfies, a cultural phenomenon, (18) _______ .
+> Taking selfies, a cultural phenomenon, (18) \_\_\_\_\_\_\_\_ .
 >
 > - A. in which the way people capture and share moments has changed
 > - B. transforms the way people capture and share moments
@@ -92,7 +92,7 @@ Tìm **chủ ngữ chính**, bỏ qua phần chen giữa:
 
 ### Ví dụ 2 (THPT Chuyên Bắc Giang, đề kiểm tra rèn kỹ năng làm bài lần 1, năm 2026, câu 18)
 
-> At a time when interest in astronomy is on the increase, amateur astronomers (18) _______.
+> At a time when interest in astronomy is on the increase, amateur astronomers (18) \_\_\_\_\_\_\_\_.
 >
 > - A. those who observe the Milky Way from their back gardens face a tough challenge
 > - B. from their back gardens, experiencing difficulty growing in observing the Milky Way
@@ -120,45 +120,35 @@ Tìm **chủ ngữ chính**, bỏ qua phần chen giữa:
 
 Tất cả câu dưới đây là tự soạn.
 
-1. She ______ to school every day.
+**1.** She \_\_\_\_\_\_\_\_ to school every day.  
+A. go &emsp; B. goes &emsp; C. is going &emsp; D. going
 
-   A. go  B. goes  C. is going  D. going
+**2.** Look! The children \_\_\_\_\_\_\_\_ in the rain.  
+A. play &emsp; B. plays &emsp; C. are playing &emsp; D. is playing
 
-2. Look! The children ______ in the rain.
+**3.** Water \_\_\_\_\_\_\_\_ at 100°C.  
+A. boil &emsp; B. boils &emsp; C. is boiling &emsp; D. are boiling
 
-   A. play  B. plays  C. are playing  D. is playing
+**4.** My brother \_\_\_\_\_\_\_\_ like fish.  
+A. don't &emsp; B. doesn't &emsp; C. isn't &emsp; D. aren't
 
-3. Water ______ at 100°C.
+**5.** \_\_\_\_\_\_\_\_ you usually get up early?  
+A. Do &emsp; B. Does &emsp; C. Are &emsp; D. Is
 
-   A. boil  B. boils  C. is boiling  D. are boiling
+**6.** Be quiet! I \_\_\_\_\_\_\_\_ for my test at the moment.  
+A. study &emsp; B. studies &emsp; C. am studying &emsp; D. is studying
 
-4. My brother ______ like fish.
+**7.** He \_\_\_\_\_\_\_\_ the answer to this question.  
+A. knows &emsp; B. is knowing &emsp; C. know &emsp; D. are knowing
 
-   A. don't  B. doesn't  C. isn't  D. aren't
+**8.** Listen! Someone \_\_\_\_\_\_\_\_ at the door.  
+A. knocks &emsp; B. knock &emsp; C. is knocking &emsp; D. are knocking
 
-5. ______ you usually get up early?
+**9.** We \_\_\_\_\_\_\_\_ football on Sundays.  
+A. play &emsp; B. plays &emsp; C. are playing &emsp; D. playing
 
-   A. Do  B. Does  C. Are  D. Is
-
-6. Be quiet! I ______ for my test at the moment.
-
-   A. study  B. studies  C. am studying  D. is studying
-
-7. He ______ the answer to this question.
-
-   A. knows  B. is knowing  C. know  D. are knowing
-
-8. Listen! Someone ______ at the door.
-
-   A. knocks  B. knock  C. is knocking  D. are knocking
-
-9. We ______ football on Sundays.
-
-   A. play  B. plays  C. are playing  D. playing
-
-10. Mai ______ her homework right now, so she can't talk.
-
-    A. does  B. do  C. is doing  D. are doing
+**10.** Mai \_\_\_\_\_\_\_\_ her homework right now, so she can't talk.  
+A. does &emsp; B. do &emsp; C. is doing &emsp; D. are doing
 
 ## Đáp án
 

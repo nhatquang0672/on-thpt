@@ -8,21 +8,31 @@
 
 > Minh is 17 years old. He lives in Can Tho with his parents and his younger sister. He goes to school by bike every day. His favourite subject is English, and he wants to study in Australia after he finishes high school. At weekends, he helps his parents at their fruit shop.
 
-- **A1.** Minh lives in Can Tho.
-- **A2.** Minh goes to school by bus.
-- **A3.** Minh's favourite subject is maths.
-- **A4.** Minh wants to study in Australia.
-- **A5.** Minh's parents have a fruit shop.
-- **A6.** Minh plays football at weekends.
-- **A7.** Minh's sister is 12 years old.
+**A1.** Minh lives in Can Tho.
+
+**A2.** Minh goes to school by bus.
+
+**A3.** Minh's favourite subject is maths.
+
+**A4.** Minh wants to study in Australia.
+
+**A5.** Minh's parents have a fruit shop.
+
+**A6.** Minh plays football at weekends.
+
+**A7.** Minh's sister is 12 years old.
 
 So sánh câu trong bài với phương án. Ghi **Đúng** nếu cùng nghĩa, **Sai** nếu bị đổi nghĩa (và chỉ ra chữ bị đổi).
 
-- **A8.** Bài: *Some students in my class walk to school.* Phương án: *All students in my class walk to school.*
-- **A9.** Bài: *Eating too much sugar may cause health problems.* Phương án: *Eating too much sugar always causes health problems.*
-- **A10.** Bài: *Scientists are trying to find a cure for the disease.* Phương án: *Scientists have successfully found a cure for the disease.*
-- **A11.** Bài: *Many young people do not read newspapers.* Phương án: *Lots of young people don't read newspapers.*
-- **A12.** Bài: *The museum was built in 1995.* Phương án: *The museum was built in the 1990s.*
+**A8.** Bài: *Some students in my class walk to school.* Phương án: *All students in my class walk to school.*
+
+**A9.** Bài: *Eating too much sugar may cause health problems.* Phương án: *Eating too much sugar always causes health problems.*
+
+**A10.** Bài: *Scientists are trying to find a cure for the disease.* Phương án: *Scientists have successfully found a cure for the disease.*
+
+**A11.** Bài: *Many young people do not read newspapers.* Phương án: *Lots of young people don't read newspapers.*
+
+**A12.** Bài: *The museum was built in 1995.* Phương án: *The museum was built in the 1990s.*
 
 Đọc 4 đoạn ngắn rồi cho biết đoạn nào nhắc đến thông tin được hỏi (A13–A16).
 
@@ -34,10 +44,13 @@ So sánh câu trong bài với phương án. Ghi **Đúng** nếu cùng nghĩa, 
 >
 > (4) However, coffee farmers face problems because of climate change.
 
-- **A13.** Which paragraph mentions special kinds of coffee?
-- **A14.** Which paragraph mentions a problem?
-- **A15.** Which paragraph mentions when coffee came to Vietnam?
-- **A16.** Which paragraph mentions Vietnam's position in the world?
+**A13.** Which paragraph mentions special kinds of coffee?
+
+**A14.** Which paragraph mentions a problem?
+
+**A15.** Which paragraph mentions when coffee came to Vietnam?
+
+**A16.** Which paragraph mentions Vietnam's position in the world?
 
 ## Phần B: Dạng đề thi (tự soạn)
 
@@ -49,12 +62,35 @@ So sánh câu trong bài với phương án. Ghi **Đúng** nếu cùng nghĩa, 
 >
 > (3) However, the market is getting smaller. Many young people prefer to work in factories in the city, and new roads and bridges make it easier for people to shop on land. The local government is now trying to protect the market as a tourist attraction.
 
-- **B1.** According to paragraph 1, when does the market open? A. From 5 p.m. to 9 p.m. · B. From about 5 a.m. to 9 a.m. · C. All day · D. Only at weekends
-- **B2.** Why do sellers hang their products on a pole? A. To keep them dry · B. So that buyers can see them from far away · C. To sell them more cheaply · D. Because the boats are small
-- **B3.** Which of the following is NOT mentioned as something tourists can do at the market? A. buy fresh fruit · B. drink coffee · C. eat noodle soup · D. take a cooking class
-- **B4.** Which of the following is TRUE according to the passage? A. Cai Rang is the largest city in the Mekong Delta. · B. The market is getting bigger every year. · C. Many young people prefer to work in factories. · D. The government wants to close the market.
-- **B5.** Which of the following is NOT TRUE according to paragraph 3? A. The market is getting smaller. · B. New roads make it easier to shop on land. · C. The local government is trying to protect the market. · D. All young people in the area work on boats.
-- **B6.** In which paragraph does the writer mention problems the market is facing? A. Paragraph 2 · B. Paragraph 3 · C. Paragraph 1 · D. Paragraphs 1 and 2
+**B1.** According to paragraph 1, when does the market open?  
+A. From 5 p.m. to 9 p.m.  
+B. From about 5 a.m. to 9 a.m.  
+C. All day  
+D. Only at weekends
+
+**B2.** Why do sellers hang their products on a pole?  
+A. To keep them dry  
+B. So that buyers can see them from far away  
+C. To sell them more cheaply  
+D. Because the boats are small
+
+**B3.** Which of the following is NOT mentioned as something tourists can do at the market?  
+A. buy fresh fruit &emsp; B. drink coffee &emsp; C. eat noodle soup &emsp; D. take a cooking class
+
+**B4.** Which of the following is TRUE according to the passage?  
+A. Cai Rang is the largest city in the Mekong Delta.  
+B. The market is getting bigger every year.  
+C. Many young people prefer to work in factories.  
+D. The government wants to close the market.
+
+**B5.** Which of the following is NOT TRUE according to paragraph 3?  
+A. The market is getting smaller.  
+B. New roads make it easier to shop on land.  
+C. The local government is trying to protect the market.  
+D. All young people in the area work on boats.
+
+**B6.** In which paragraph does the writer mention problems the market is facing?  
+A. Paragraph 2 &emsp; B. Paragraph 3 &emsp; C. Paragraph 1 &emsp; D. Paragraphs 1 and 2
 
 ### Bài đọc 2 (B7–B12)
 
@@ -64,12 +100,32 @@ So sánh câu trong bài với phương án. Ghi **Đúng** nếu cùng nghĩa, 
 >
 > (3) In 2025, Tuan's robot won second prize in a national science competition. Some companies are interested in his invention, but the robot is still too slow to clean large rivers. Tuan plans to study engineering at university and improve his robot.
 
-- **B7.** How old is Tuan? A. 16 · B. 17 · C. 18 · D. 25
-- **B8.** According to paragraph 1, the robot is made from \_\_\_\_. A. old plastic bottles · B. metal · C. wood · D. old phones
-- **B9.** Which of the following is NOT mentioned in paragraph 2? A. where Tuan got the idea · B. how long it took to build the robot · C. who helped Tuan · D. how much money Tuan spent
-- **B10.** Which of the following is TRUE according to the passage? A. Tuan's robot won first prize. · B. Tuan built the robot alone. · C. The robot uses solar energy. · D. The robot can clean large rivers quickly.
-- **B11.** Which of the following is NOT TRUE according to paragraph 3? A. The robot won a prize in 2025. · B. Some companies are interested in the robot. · C. The robot is fast enough to clean large rivers. · D. Tuan wants to study engineering.
-- **B12.** In which paragraph does the writer mention Tuan's future plans? A. Paragraph 1 · B. Paragraph 2 · C. Paragraph 3 · D. Paragraphs 1 and 2
+**B7.** How old is Tuan?  
+A. 16 &emsp; B. 17 &emsp; C. 18 &emsp; D. 25
+
+**B8.** According to paragraph 1, the robot is made from \_\_\_\_\_\_\_\_.  
+A. old plastic bottles &emsp; B. metal &emsp; C. wood &emsp; D. old phones
+
+**B9.** Which of the following is NOT mentioned in paragraph 2?  
+A. where Tuan got the idea  
+B. how long it took to build the robot  
+C. who helped Tuan  
+D. how much money Tuan spent
+
+**B10.** Which of the following is TRUE according to the passage?  
+A. Tuan's robot won first prize.  
+B. Tuan built the robot alone.  
+C. The robot uses solar energy.  
+D. The robot can clean large rivers quickly.
+
+**B11.** Which of the following is NOT TRUE according to paragraph 3?  
+A. The robot won a prize in 2025.  
+B. Some companies are interested in the robot.  
+C. The robot is fast enough to clean large rivers.  
+D. Tuan wants to study engineering.
+
+**B12.** In which paragraph does the writer mention Tuan's future plans?  
+A. Paragraph 1 &emsp; B. Paragraph 2 &emsp; C. Paragraph 3 &emsp; D. Paragraphs 1 and 2
 
 ### Bài đọc 3 (B13–B18)
 
@@ -79,12 +135,32 @@ So sánh câu trong bài với phương án. Ghi **Đúng** nếu cùng nghĩa, 
 >
 > (3) However, some students think uniforms are boring and uncomfortable, especially in hot weather. A survey of 500 students in Ho Chi Minh City found that 60 percent wanted to wear their own clothes at least once a week. As a result, a few schools now have a "free clothes day" every Friday.
 
-- **B13.** According to paragraph 1, what do girls in many high schools wear on Mondays? A. white shirts · B. the ao dai · C. dark trousers · D. their own clothes
-- **B14.** Which of the following is NOT mentioned as a benefit of uniforms? A. Students feel equal. · B. Students save time in the morning. · C. Uniforms are cheaper than other clothes. · D. Rich and poor students look the same.
-- **B15.** How many students took part in the survey? A. 60 · B. 100 · C. 300 · D. 500
-- **B16.** Which of the following is TRUE according to paragraph 3? A. All students think uniforms are comfortable. · B. Most students in the survey wanted to wear their own clothes sometimes. · C. Every school has a "free clothes day". · D. The survey was done in Hanoi.
-- **B17.** Which of the following is NOT TRUE according to the passage? A. Boys usually wear white shirts. · B. Some students find uniforms uncomfortable in hot weather. · C. All schools in Vietnam have stopped using uniforms. · D. A few schools have a "free clothes day".
-- **B18.** In which paragraph does the writer mention the results of a survey? A. Paragraph 3 · B. Paragraph 1 · C. Paragraph 2 · D. Paragraphs 1 and 2
+**B13.** According to paragraph 1, what do girls in many high schools wear on Mondays?  
+A. white shirts &emsp; B. the ao dai &emsp; C. dark trousers &emsp; D. their own clothes
+
+**B14.** Which of the following is NOT mentioned as a benefit of uniforms?  
+A. Students feel equal.  
+B. Students save time in the morning.  
+C. Uniforms are cheaper than other clothes.  
+D. Rich and poor students look the same.
+
+**B15.** How many students took part in the survey?  
+A. 60 &emsp; B. 100 &emsp; C. 300 &emsp; D. 500
+
+**B16.** Which of the following is TRUE according to paragraph 3?  
+A. All students think uniforms are comfortable.  
+B. Most students in the survey wanted to wear their own clothes sometimes.  
+C. Every school has a "free clothes day".  
+D. The survey was done in Hanoi.
+
+**B17.** Which of the following is NOT TRUE according to the passage?  
+A. Boys usually wear white shirts.  
+B. Some students find uniforms uncomfortable in hot weather.  
+C. All schools in Vietnam have stopped using uniforms.  
+D. A few schools have a "free clothes day".
+
+**B18.** In which paragraph does the writer mention the results of a survey?  
+A. Paragraph 3 &emsp; B. Paragraph 1 &emsp; C. Paragraph 2 &emsp; D. Paragraphs 1 and 2
 
 ## Phần C: Câu hỏi thật trong đề thi thử
 

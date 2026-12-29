@@ -65,25 +65,25 @@ Mẹo nhớ: có **-s** (*others, the others*) thì **không** có danh từ ph�
 
 ### Ví dụ 1 (Sở GD-ĐT Phú Thọ, đề thi thử TN THPT 2026, câu 2)
 
-> The company intended to establish (2) _______ opportunities and become a leading manufacturer in global markets.
+> The company intended to establish (2) \_\_\_\_\_\_\_\_ opportunities and become a leading manufacturer in global markets.
 >
-> A. much  B. every  C. many  D. little
+> A. much &emsp; B. every &emsp; C. many &emsp; D. little
 
 **Đáp án: C.** *opportunities* là danh từ đếm được số nhiều → *many*. *much, little* đi với danh từ không đếm được; *every* đi với danh từ số ít.
 
 ### Ví dụ 2 ([TS2026.04] Sở GD&ĐT Bắc Ninh – mã đề chẵn, câu 10)
 
-> (10) __________ key development is the rise of video (11) __________, which has become more popular than traditional text-based news.
+> (10) \_\_\_\_\_\_\_\_ key development is the rise of video (11) \_\_\_\_\_\_\_\_, which has become more popular than traditional text-based news.
 >
-> A. Others  B. Each other  C. Another  D. The others
+> A. Others &emsp; B. Each other &emsp; C. Another &emsp; D. The others
 
 **Đáp án: C.** *key development* là danh từ đếm được số ít, động từ *is* số ít → *Another*. *Others, The others* không đứng trước danh từ; *each other* nghĩa là "lẫn nhau".
 
 ### Ví dụ 3 (Liên trường THPT Bắc Ninh, đề KSCL lớp 12 năm 2026, câu 7)
 
-> Some employees prefer remote work, while (7) _______ enjoy the office environment more during busy days.
+> Some employees prefer remote work, while (7) \_\_\_\_\_\_\_\_ enjoy the office environment more during busy days.
 >
-> A. other  B. the others  C. another  D. others
+> A. other &emsp; B. the others &emsp; C. another &emsp; D. others
 
 **Đáp án: D.** Sau chỗ trống là động từ *enjoy*, không có danh từ → cần đại từ *others* (những người khác). Cặp quen thuộc: *Some …, while others …*. Không chọn *the others* vì không nói về "toàn bộ số còn lại" trong một nhóm xác định.
 
@@ -106,45 +106,35 @@ Mẹo nhớ: có **-s** (*others, the others*) thì **không** có danh từ ph�
 
 Tất cả câu dưới đây là tự soạn.
 
-1. There aren't ______ students in the library today.
+**1.** There aren't \_\_\_\_\_\_\_\_ students in the library today.  
+A. much &emsp; B. many &emsp; C. little &emsp; D. a little
 
-   A. much  B. many  C. little  D. a little
+**2.** We don't have \_\_\_\_\_\_\_\_ time, so please hurry.  
+A. many &emsp; B. few &emsp; C. much &emsp; D. a few
 
-2. We don't have ______ time, so please hurry.
+**3.** I have \_\_\_\_\_\_\_\_ friends here, so I don't feel lonely.  
+A. a few &emsp; B. few &emsp; C. a little &emsp; D. little
 
-   A. many  B. few  C. much  D. a few
+**4.** He has \_\_\_\_\_\_\_\_ money, so he can't buy the bike.  
+A. a little &emsp; B. little &emsp; C. few &emsp; D. a few
 
-3. I have ______ friends here, so I don't feel lonely.
+**5.** \_\_\_\_\_\_\_\_ student in my class has a laptop.  
+A. All &emsp; B. Every &emsp; C. Most &emsp; D. Many
 
-   A. a few  B. few  C. a little  D. little
+**6.** Would you like \_\_\_\_\_\_\_\_ tea?  
+A. many &emsp; B. any &emsp; C. some &emsp; D. few
 
-4. He has ______ money, so he can't buy the bike.
+**7.** This shirt is too small. Can I try \_\_\_\_\_\_\_\_ one?  
+A. other &emsp; B. another &emsp; C. others &emsp; D. the others
 
-   A. a little  B. little  C. few  D. a few
+**8.** Some people like coffee, while \_\_\_\_\_\_\_\_ prefer tea.  
+A. other &emsp; B. another &emsp; C. others &emsp; D. the other
 
-5. ______ student in my class has a laptop.
+**9.** I have two brothers. One is a doctor, and \_\_\_\_\_\_\_\_ is a teacher.  
+A. other &emsp; B. another &emsp; C. the other &emsp; D. others
 
-   A. All  B. Every  C. Most  D. Many
-
-6. Would you like ______ tea?
-
-   A. many  B. any  C. some  D. few
-
-7. This shirt is too small. Can I try ______ one?
-
-   A. other  B. another  C. others  D. the others
-
-8. Some people like coffee, while ______ prefer tea.
-
-   A. other  B. another  C. others  D. the other
-
-9. I have two brothers. One is a doctor, and ______ is a teacher.
-
-   A. other  B. another  C. the other  D. others
-
-10. ______ of the students in my class live near the school.
-
-    A. Most  B. Every  C. Each  D. Much
+**10.** \_\_\_\_\_\_\_\_ of the students in my class live near the school.  
+A. Most &emsp; B. Every &emsp; C. Each &emsp; D. Much
 
 Luyện thêm: các câu lượng từ trong file `50 TỜ RƠI - THÔNG BÁO`, ví dụ Exercise 1 (câu 7, 11) và Exercise 4 (câu 8, 11); tự tìm thêm các câu có đáp án *much / many / few / little / other / another* trong các Exercise khác. Đáp án ở file `ĐÁP ÁN` cùng thư mục.
 

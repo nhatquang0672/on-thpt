@@ -10,49 +10,73 @@ Nhớ bố cục 5 bước của buổi học: **lý do viết thư** (*I am wri
 
 Ghi số bước: 1 (lý do viết thư), 2 (giới thiệu, bối cảnh), 3 (nội dung thêm), 4 (đề nghị), 5 (câu kết).
 
-- **A1.** I look forward to hearing from you.
-- **A2.** I am writing to ask about your English course.
-- **A3.** Could you please send me more information?
-- **A4.** I am a Grade 12 student at Le Loi High School.
-- **A5.** I would also like to know if there is a discount for students.
-- **A6.** Thank you for your email last week.
+**A1.** I look forward to hearing from you.
+
+**A2.** I am writing to ask about your English course.
+
+**A3.** Could you please send me more information?
+
+**A4.** I am a Grade 12 student at Le Loi High School.
+
+**A5.** I would also like to know if there is a discount for students.
+
+**A6.** Thank you for your email last week.
 
 ### Dạng 2: Chọn lời ký phù hợp với lời chào
 
-- **A7.** Dear Sir or Madam, … \_\_\_\_
-  A. Yours faithfully,  B. Love,  C. Best wishes,  D. See you,
-- **A8.** Dear Ms Taylor, … \_\_\_\_
-  A. Yours faithfully,  B. Yours sincerely,  C. Love,  D. Write back soon,
-- **A9.** Hi Jack, … \_\_\_\_
-  A. Yours faithfully,  B. Dear,  C. Best wishes,  D. To whom it may concern,
+**A7.** Dear Sir or Madam, … \_\_\_\_\_\_\_\_  
+A. Yours faithfully, &emsp; B. Love, &emsp; C. Best wishes, &emsp; D. See you,
+
+**A8.** Dear Ms Taylor, … \_\_\_\_\_\_\_\_  
+A. Yours faithfully, &emsp; B. Yours sincerely, &emsp; C. Love, &emsp; D. Write back soon,
+
+**A9.** Hi Jack, … \_\_\_\_\_\_\_\_  
+A. Yours faithfully, &emsp; B. Dear, &emsp; C. Best wishes, &emsp; D. To whom it may concern,
 
 ### Dạng 3: Chọn đáp án đúng
 
-- **A10.** I look forward to \_\_\_\_ from you.
-  A. hear  B. hearing  C. heard  D. to hear
-- **A11.** I am writing \_\_\_\_ about the job in your newspaper.
-  A. ask  B. asking  C. to ask  D. asked
-- **A12.** I would be grateful if you \_\_\_\_ send me a brochure.
-  A. can  B. could  C. will  D. must
-- **A13.** Please find \_\_\_\_ my CV.
-  A. attach  B. attaching  C. attached  D. to attach
-- **A14.** Please let me \_\_\_\_ your answer before Friday.
-  A. know  B. to know  C. knowing  D. known
+**A10.** I look forward to \_\_\_\_\_\_\_\_ from you.  
+A. hear &emsp; B. hearing &emsp; C. heard &emsp; D. to hear
+
+**A11.** I am writing \_\_\_\_\_\_\_\_ about the job in your newspaper.  
+A. ask &emsp; B. asking &emsp; C. to ask &emsp; D. asked
+
+**A12.** I would be grateful if you \_\_\_\_\_\_\_\_ send me a brochure.  
+A. can &emsp; B. could &emsp; C. will &emsp; D. must
+
+**A13.** Please find \_\_\_\_\_\_\_\_ my CV.  
+A. attach &emsp; B. attaching &emsp; C. attached &emsp; D. to attach
+
+**A14.** Please let me \_\_\_\_\_\_\_\_ your answer before Friday.  
+A. know &emsp; B. to know &emsp; C. knowing &emsp; D. known
 
 ### Dạng 4: Tìm và sửa lỗi sai
 
-- **A15.** I look forward to hear from you soon.
-- **A16.** Dear Sir or Madam, … Yours sincerely, Le Nam
-- **A17.** I am writing for complain about the late delivery.
+**A15.** I look forward to hear from you soon.
+
+**A16.** Dear Sir or Madam, … Yours sincerely, Le Nam
+
+**A17.** I am writing for complain about the late delivery.
 
 ### Dạng 5: Câu nào đứng ngay sau?
 
-- **A18.** Câu nào phải đứng ngay sau câu *We would like to introduce our new English club.*?
-  A. It meets every Tuesday after school.  B. I look forward to hearing from you.  C. Dear Students,  D. I am writing to complain about the club.
-- **A19.** Câu nào **không thể** là câu 1 của lá thư?
-  A. I am writing to apply for the job.  B. I hope you are doing well.  C. I also enjoy working with children.  D. Thank you for your letter.
-- **A20.** Câu nào thường là câu **cuối** của lá thư?
-  A. I am writing to complain about my order.  B. I look forward to hearing from you.  C. In addition, the box was broken.  D. My name is Lan.
+**A18.** Câu nào phải đứng ngay sau câu *We would like to introduce our new English club.*?  
+A. It meets every Tuesday after school.  
+B. I look forward to hearing from you.  
+C. Dear Students,  
+D. I am writing to complain about the club.
+
+**A19.** Câu nào **không thể** là câu 1 của lá thư?  
+A. I am writing to apply for the job.  
+B. I hope you are doing well.  
+C. I also enjoy working with children.  
+D. Thank you for your letter.
+
+**A20.** Câu nào thường là câu **cuối** của lá thư?  
+A. I am writing to complain about my order.  
+B. I look forward to hearing from you.  
+C. In addition, the box was broken.  
+D. My name is Lan.
 
 ## Phần B: Dạng đề thi (tự soạn)
 
@@ -71,7 +95,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh.
 > Yours faithfully,
 > Le Hoa
 >
-> A. b – d – a – e – c  B. d – b – a – e – c  C. b – e – a – d – c  D. b – d – e – a – c
+> A. b – d – a – e – c  
+> B. d – b – a – e – c  
+> C. b – e – a – d – c  
+> D. b – d – e – a – c
 
 **B2.**
 
@@ -86,7 +113,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh.
 > Best wishes,
 > Lan
 >
-> A. b – a – e – d – c  B. b – e – a – d – c  C. e – b – a – d – c  D. b – e – d – c – a
+> A. b – a – e – d – c  
+> B. b – e – a – d – c  
+> C. e – b – a – d – c  
+> D. b – e – d – c – a
 
 **B3.**
 
@@ -101,7 +131,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh.
 > Yours faithfully,
 > Pham Nam
 >
-> A. b – d – a – c – e  B. b – a – d – c – e  C. a – b – d – c – e  D. b – a – c – d – e
+> A. b – d – a – c – e  
+> B. b – a – d – c – e  
+> C. a – b – d – c – e  
+> D. b – a – c – d – e
 
 **B4.**
 
@@ -116,7 +149,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh.
 > Yours sincerely,
 > Tran Duc
 >
-> A. a – e – c – b – d  B. e – a – c – b – d  C. a – b – d – c – e  D. a – e – d – c – b
+> A. a – e – c – b – d  
+> B. e – a – c – b – d  
+> C. a – b – d – c – e  
+> D. a – e – d – c – b
 
 **B5.**
 
@@ -131,7 +167,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh.
 > Yours sincerely,
 > The Science Club
 >
-> A. b – a – c – d – e  B. a – b – c – d – e  C. b – d – a – c – e  D. b – a – e – c – d
+> A. b – a – c – d – e  
+> B. a – b – c – d – e  
+> C. b – d – a – c – e  
+> D. b – a – e – c – d
 
 **B6.**
 
@@ -146,7 +185,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh.
 > Best regards,
 > Minh
 >
-> A. a – c – b – d – e  B. c – a – b – d – e  C. a – b – c – e – d  D. a – d – c – b – e
+> A. a – c – b – d – e  
+> B. c – a – b – d – e  
+> C. a – b – c – e – d  
+> D. a – d – c – b – e
 
 **B7.**
 
@@ -161,7 +203,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh.
 > Love,
 > Anna
 >
-> A. a – d – c – e – b  B. d – a – c – e – b  C. d – c – a – e – b  D. d – a – e – b – c
+> A. a – d – c – e – b  
+> B. d – a – c – e – b  
+> C. d – c – a – e – b  
+> D. d – a – e – b – c
 
 **B8.**
 
@@ -176,7 +221,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh.
 > Yours sincerely,
 > Hoang Lan
 >
-> A. b – c – d – a – e  B. b – d – a – c – e  C. d – b – a – c – e  D. b – d – c – a – e
+> A. b – c – d – a – e  
+> B. b – d – a – c – e  
+> C. d – b – a – c – e  
+> D. b – d – c – a – e
 
 **B9.**
 
@@ -191,7 +239,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh.
 > Yours sincerely,
 > Nguyen Thu
 >
-> A. b – d – a – c – e  B. d – b – a – c – e  C. b – c – d – a – e  D. b – d – c – e – a
+> A. b – d – a – c – e  
+> B. d – b – a – c – e  
+> C. b – c – d – a – e  
+> D. b – d – c – e – a
 
 **B10.**
 
@@ -206,7 +257,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh.
 > Love,
 > Hoa
 >
-> A. d – b – a – e – c  B. b – d – a – e – c  C. d – a – b – e – c  D. d – b – c – a – e
+> A. d – b – a – e – c  
+> B. b – d – a – e – c  
+> C. d – a – b – e – c  
+> D. d – b – c – a – e
 
 ## Phần C: Câu hỏi thật trong đề thi thử
 
@@ -225,7 +279,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > Best regards,
 > Emily
 >
-> A. e – b – a – c – d  B. e – b – c – a – d  C. e – a – c – b – d  D. e – c – d – a – b
+> A. e – b – a – c – d  
+> B. e – b – c – a – d  
+> C. e – a – c – b – d  
+> D. e – c – d – a – b
 
 **C2.** Đề 9 (Liên trường THPT Bắc Ninh, KSCL 2026), câu 16
 
@@ -240,7 +297,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > Yours faithfully,
 > John Adams
 >
-> A. b – c – e – d – a  B. b – c – d – e – a  C. b – c – e – a – d  D. a – b – c – d – e
+> A. b – c – e – d – a  
+> B. b – c – d – e – a  
+> C. b – c – e – a – d  
+> D. a – b – c – d – e
 
 **C3.** Đề 10 (Sở GD-ĐT Ninh Bình, thi thử TN THPT 2026), câu 14
 
@@ -255,7 +315,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > Yours lovingly,
 > Mom
 >
-> A. b – c – a – e – d  B. a – d – c – e – b  C. b – c – e – d – a  D. d – a – e – c – b
+> A. b – c – a – e – d  
+> B. a – d – c – e – b  
+> C. b – c – e – d – a  
+> D. d – a – e – c – b
 
 **C4.** Đề 12 (Sở GD-ĐT Phú Thọ, thi thử TN THPT 2026), câu 16
 
@@ -270,7 +333,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > Yours sincerely,
 > The Residents' Committee
 >
-> A. b – e – a – d – c  B. b – a – e – d – c  C. a – b – e – d – c  D. b – a – e – c – d
+> A. b – e – a – d – c  
+> B. b – a – e – d – c  
+> C. a – b – e – d – c  
+> D. b – a – e – c – d
 
 **C5.** Đề 16 (Liên trường THPT Hải Phòng, thi thử TN THPT 2026), câu 36
 
@@ -291,7 +357,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > Best,
 > Minh Phat
 >
-> A. a – d – c – e – b  B. b – e – a – c – d  C. a – e – c – d – b  D. b – a – e – c – d
+> A. a – d – c – e – b  
+> B. b – e – a – c – d  
+> C. a – e – c – d – b  
+> D. b – a – e – c – d
 
 **C6.** Đề 20 (Sở GD-ĐT Hưng Yên, KSCL HK1 2026, mã đề lẻ 1109), câu 5
 
@@ -306,7 +375,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > Yours faithfully,
 > SafeLife Insurance
 >
-> A. b – d – e – c – a  B. e – b – a – d – c  C. d – b – a – e – c  D. b – e – d – a – c
+> A. b – d – e – c – a  
+> B. e – b – a – d – c  
+> C. d – b – a – e – c  
+> D. b – e – d – a – c
 
 **C7.** Đề 4 (KSCL Liên trường THPT Bắc Ninh 2025-2026), câu 1
 
@@ -321,7 +393,7 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > Your friend,
 > John
 >
-> A. e–a–c–b–d  B. b–a–d–e–c  C. a–d–e–b–c  D. d–b–e–a–c
+> A. e–a–c–b–d &emsp; B. b–a–d–e–c &emsp; C. a–d–e–b–c &emsp; D. d–b–e–a–c
 
 **C8.** Đề 6 (Liên trường THPT Nghệ An 2025-2026, đợt 1), câu 19
 
@@ -335,7 +407,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 >
 > Yours faithfully,
 >
-> A. a - b - c - d – e  B. c - a - b - d - e  C. c - b - a - d – e  D. a - d - b - e - c
+> A. a - b - c - d – e  
+> B. c - a - b - d - e  
+> C. c - b - a - d – e  
+> D. a - d - b - e - c
 
 **C9.** Đề 7 (THPT Chuyên Bắc Ninh 2025-2026, lần 1), câu 23
 
@@ -350,7 +425,7 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > Best regards,
 > David Chen
 >
-> A. d-a-c-b-e  B. d-b-a-c-e  C. d-b-c-a-e  D. d-a-b-e-c
+> A. d-a-c-b-e &emsp; B. d-b-a-c-e &emsp; C. d-b-c-a-e &emsp; D. d-a-b-e-c
 
 **C10.** Đề 23 (Sở GD-ĐT Hà Nội, khảo sát lần 1 ngày 13.3.2026, mã đề 9118), câu 1 (bản gốc in các câu bằng dấu chấm tròn; thứ tự a–e theo thứ tự in trong đề)
 
@@ -364,7 +439,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 >
 > Yours faithfully, Laura Brown
 >
-> A. c – a – d – b – e  B. d – a – c – e – b  C. a – e – d – c – b  D. e – d – b – c – a
+> A. c – a – d – b – e  
+> B. d – a – c – e – b  
+> C. a – e – d – c – b  
+> D. e – d – b – c – a
 
 **C11.** `30 ĐỀ THPTQG 2026 (NÂNG CAO B2-C2)`, đề 03, câu 13
 
@@ -378,7 +456,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 >
 > Sincerely, Dr. Elena Rossi
 >
-> A. a – b – c – d – e  B. b – a – d – c – e  C. a – c – b – d – e  D. c – a – b – e – d
+> A. a – b – c – d – e  
+> B. b – a – d – c – e  
+> C. a – c – b – d – e  
+> D. c – a – b – e – d
 
 **C12.** `30 ĐỀ THPTQG 2026 (NÂNG CAO B2-C2)`, đề 04, câu 13
 
@@ -393,7 +474,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > Best regards,
 > Michael
 >
-> A. b – d – a – c – e  B. a – d – c – b – e  C. b – a – d – c – e  D. c – a – e – d – b
+> A. b – d – a – c – e  
+> B. a – d – c – b – e  
+> C. b – a – d – c – e  
+> D. c – a – e – d – b
 
 ## Đáp án
 

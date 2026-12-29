@@ -87,7 +87,7 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 > Where in paragraph 1 does the following sentence best fit?
 > *Every British child interviewed for the Ofcom study had watched violent materials on the internet.*
 >
-> A. [I]  B. [IV]  C. [II]  D. [III]
+> A. [I] &emsp; B. [IV] &emsp; C. [II] &emsp; D. [III]
 
 **Đáp án: D.** Câu ngay sau vị trí [III] bắt đầu bằng *They included videos…* (Chúng bao gồm các video…). *They* phải thay cho *violent materials* trong câu cần chèn. Vậy câu chèn đứng ở [III]. Chú ý đáp án là D, không phải C.
 
@@ -128,16 +128,32 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 >
 > Online learning has clear benefits. Students can study at any time and watch a lesson again if they do not understand it. However, not all students find it easy. Some of them do not have a good internet connection, and others find it hard to concentrate at home without a teacher.
 
-1. Where in paragraph 1 does the following sentence best fit? *This was the first time many of them had studied without a classroom.*
-   A. [II]  B. [IV]  C. [III]  D. [I]
-2. Which of the following best paraphrases the sentence *"Students can study at any time and watch a lesson again if they do not understand it."*?
-   A. Students must study at the same time every day.  B. Students are free to choose when to study and can replay lessons they find difficult.  C. Students never understand online lessons the first time.  D. Students only watch lessons again when the teacher asks them to.
-3. Which of the following best paraphrases the sentence *"However, not all students find it easy."*?
-   A. All students find online learning easy.  B. No students find online learning easy.  C. Online learning is difficult for some students.  D. Most students find online learning very difficult.
-4. Which of the following can be inferred from the passage?
-   A. Online learning will soon replace schools completely.  B. Online learning is still useful after the pandemic.  C. Vietnamese students do not like teachers.  D. Every student has a good internet connection.
-5. Which of the following best summarizes the passage?
-   A. Online learning became popular in Vietnam and has both benefits and difficulties.  B. The pandemic closed all schools in the world.  C. Students should never study at home.  D. The internet connection in Vietnam is very good.
+**1.** Where in paragraph 1 does the following sentence best fit? *This was the first time many of them had studied without a classroom.*  
+A. [II] &emsp; B. [IV] &emsp; C. [III] &emsp; D. [I]
+
+**2.** Which of the following best paraphrases the sentence *"Students can study at any time and watch a lesson again if they do not understand it."*?  
+A. Students must study at the same time every day.  
+B. Students are free to choose when to study and can replay lessons they find difficult.  
+C. Students never understand online lessons the first time.  
+D. Students only watch lessons again when the teacher asks them to.
+
+**3.** Which of the following best paraphrases the sentence *"However, not all students find it easy."*?  
+A. All students find online learning easy.  
+B. No students find online learning easy.  
+C. Online learning is difficult for some students.  
+D. Most students find online learning very difficult.
+
+**4.** Which of the following can be inferred from the passage?  
+A. Online learning will soon replace schools completely.  
+B. Online learning is still useful after the pandemic.  
+C. Vietnamese students do not like teachers.  
+D. Every student has a good internet connection.
+
+**5.** Which of the following best summarizes the passage?  
+A. Online learning became popular in Vietnam and has both benefits and difficulties.  
+B. The pandemic closed all schools in the world.  
+C. Students should never study at home.  
+D. The internet connection in Vietnam is very good.
 
 ## Đáp án
 

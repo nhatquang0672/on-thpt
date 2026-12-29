@@ -90,25 +90,25 @@ Chú ý hai điều:
 
 ### Ví dụ 1 (Sở GD-ĐT Bắc Ninh, đề thi thử TN THPT 2026, câu 3)
 
-> We will also have several local healthcare (3) _______ on hand to offer advice on nutrition, exercise, and mental wellbeing.
+> We will also have several local healthcare (3) \_\_\_\_\_\_\_\_ on hand to offer advice on nutrition, exercise, and mental wellbeing.
 >
-> A. professions  B. professionally  C. professionals  D. professionalize
+> A. professions &emsp; B. professionally &emsp; C. professionals &emsp; D. professionalize
 
 **Đáp án: C.** Sau *several* cần danh từ số nhiều. *-ly* là trạng từ, *-ize* là động từ, loại B và D. *professions* (nghề nghiệp) và *professionals* (người chuyên môn) đều là danh từ, nhưng người "đưa ra lời khuyên" phải là người → *professionals*.
 
 ### Ví dụ 2 (Sở GD-ĐT Phú Thọ, đề thi thử TN THPT 2026, câu 11)
 
-> This event is a golden opportunity for academics, school administrators, and tech developers to exchange ideas and foster (11) _______.
+> This event is a golden opportunity for academics, school administrators, and tech developers to exchange ideas and foster (11) \_\_\_\_\_\_\_\_.
 >
-> A. innovatively  B. innovation  C. innovate  D. innovative
+> A. innovatively &emsp; B. innovation &emsp; C. innovate &emsp; D. innovative
 
 **Đáp án: B.** Sau động từ *foster* (thúc đẩy) cần một danh từ làm tân ngữ. *-tion* là danh từ → *innovation* (sự đổi mới).
 
 ### Ví dụ 3 (Sở GD-ĐT Bắc Ninh, đề thi thử TN THPT 2026, mã đề 1147, câu 7)
 
-> Are you ready for a/an (7) ________ trip but find that your friends just don't have the time to join you?
+> Are you ready for a/an (7) \_\_\_\_\_\_\_\_ trip but find that your friends just don't have the time to join you?
 >
-> A. forgettable  B. forget  C. forgetful  D. unforgettable
+> A. forgettable &emsp; B. forget &emsp; C. forgetful &emsp; D. unforgettable
 
 **Đáp án: D.** Trước danh từ *trip* cần tính từ (A, C, D đều là tính từ). Quảng cáo du lịch muốn nói chuyến đi "không thể quên" → *unforgettable*. *forgetful* = hay quên (chỉ người).
 
@@ -130,45 +130,35 @@ Chú ý hai điều:
 
 Tất cả câu dưới đây là tự soạn.
 
-1. The ______ of the new bridge took two years.
+**1.** The \_\_\_\_\_\_\_\_ of the new bridge took two years.  
+A. construct &emsp; B. construction &emsp; C. constructive &emsp; D. constructively
 
-   A. construct  B. construction  C. constructive  D. constructively
+**2.** Which word is an adjective?  
+A. happiness &emsp; B. happily &emsp; C. happy &emsp; D. unhappiness
 
-2. Which word is an adjective?
+**3.** Our English teacher is very \_\_\_\_\_\_\_\_. She always answers our questions.  
+A. help &emsp; B. helpful &emsp; C. helpfully &emsp; D. helpfulness
 
-   A. happiness  B. happily  C. happy  D. unhappiness
+**4.** Which word means a person?  
+A. science &emsp; B. scientific &emsp; C. scientist &emsp; D. scientifically
 
-3. Our English teacher is very ______. She always answers our questions.
+**5.** We need to \_\_\_\_\_\_\_\_ our English skills before the exam.  
+A. strength &emsp; B. strong &emsp; C. strengthen &emsp; D. strongly
 
-   A. help  B. helpful  C. helpfully  D. helpfulness
+**6.** The film was \_\_\_\_\_\_\_\_; I will never forget it.  
+A. forgettable &emsp; B. unforgettable &emsp; C. forget &emsp; D. forgetful
 
-4. Which word means a person?
+**7.** Which word is an adverb?  
+A. careful &emsp; B. carefully &emsp; C. care &emsp; D. careless
 
-   A. science  B. scientific  C. scientist  D. scientifically
+**8.** Plastic bags are \_\_\_\_\_\_\_\_ to the environment.  
+A. harm &emsp; B. harmful &emsp; C. harmfully &emsp; D. harmless
 
-5. We need to ______ our English skills before the exam.
+**9.** Which suffix makes a noun?  
+A. -ful &emsp; B. -ly &emsp; C. -ness &emsp; D. -ive
 
-   A. strength  B. strong  C. strengthen  D. strongly
-
-6. The film was ______; I will never forget it.
-
-   A. forgettable  B. unforgettable  C. forget  D. forgetful
-
-7. Which word is an adverb?
-
-   A. careful  B. carefully  C. care  D. careless
-
-8. Plastic bags are ______ to the environment.
-
-   A. harm  B. harmful  C. harmfully  D. harmless
-
-9. Which suffix makes a noun?
-
-   A. -ful  B. -ly  C. -ness  D. -ive
-
-10. We should ______ the process to save time.
-
-    A. simple  B. simply  C. simplify  D. simplicity
+**10.** We should \_\_\_\_\_\_\_\_ the process to save time.  
+A. simple &emsp; B. simply &emsp; C. simplify &emsp; D. simplicity
 
 Luyện thêm: viết đủ họ từ (động từ, danh từ, tính từ, trạng từ) cho 10 từ: *create, decide, develop, protect, success, care, use, nature, science, educate*.
 

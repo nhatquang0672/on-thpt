@@ -36,12 +36,12 @@ Cách làm:
 
 ### 3. Hỏi một câu duy nhất: danh từ TỰ LÀM hay ĐƯỢC LÀM?
 
-| Danh từ                             | Tự làm hay được làm?   | Chọn      |
-| ----------------------------------- | ---------------------- | --------- |
-| *a girl \_\_\_ (sing) on stage*     | cô gái tự hát          | *singing* |
-| *a song \_\_\_ (sing) by Mỹ Tâm*    | bài hát được hát       | *sung*    |
-| *a life \_\_\_ (fill) with meaning* | cuộc sống được lấp đầy | *filled*  |
-| *people \_\_\_ (want) to join*      | người tự muốn          | *wanting* |
+| Danh từ                                       | Tự làm hay được làm?   | Chọn      |
+| --------------------------------------------- | ---------------------- | --------- |
+| *a girl \_\_\_\_\_\_\_\_ (sing) on stage*     | cô gái tự hát          | *singing* |
+| *a song \_\_\_\_\_\_\_\_ (sing) by Mỹ Tâm*    | bài hát được hát       | *sung*    |
+| *a life \_\_\_\_\_\_\_\_ (fill) with meaning* | cuộc sống được lấp đầy | *filled*  |
+| *people \_\_\_\_\_\_\_\_ (want) to join*      | người tự muốn          | *wanting* |
 
 Mẹo: sau chỗ trống có **by + người** → gần như chắc chắn là **V3**.
 
@@ -49,13 +49,13 @@ Mẹo: sau chỗ trống có **by + người** → gần như chắc chắn là 
 
 Nếu câu đã có động từ chính chia thì, chỗ trống **không thể** là một động từ chia thì nữa (*makes, was made, is making*). Lúc đó chỉ còn chọn V-ing, V3 hoặc to V.
 
-- *The products (3) \_\_\_ by our experts **use** renewable energy.* → đã có *use* → chỗ trống là phần rút gọn.
+- *The products (3) \_\_\_\_\_\_\_\_ by our experts **use** renewable energy.* → đã có *use* → chỗ trống là phần rút gọn.
 
 ## Ví dụ trong đề thi
 
 ### Ví dụ 1: Sở GD&ĐT Bắc Ninh (mã đề chẵn, TS2026.04) (bộ đề chọn lọc, đề 1), câu 6
 
-> You deserve a life (6) \_\_\_ with meaning, not just deadlines.
+> You deserve a life (6) \_\_\_\_\_\_\_\_ with meaning, not just deadlines.
 >
 > A. filling
 > B. to fill
@@ -66,7 +66,7 @@ Nếu câu đã có động từ chính chia thì, chỗ trống **không thể*
 
 ### Ví dụ 2: Liên trường THPT Bắc Ninh, KSCL lớp 12 năm 2026 (bộ đề chọn lọc, đề 9), câu 3
 
-> The products (3) \_\_\_ by our experts use renewable energy sources.
+> The products (3) \_\_\_\_\_\_\_\_ by our experts use renewable energy sources.
 >
 > A. which designed
 > B. was designed
@@ -77,7 +77,7 @@ Nếu câu đã có động từ chính chia thì, chỗ trống **không thể*
 
 ### Ví dụ 3: Sở GD-ĐT Ninh Bình, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 10), câu 6
 
-> The contest aims to foster creativity, strengthen community engagement, and build pride in Ninh Binh's cultural legacy, (6) \_\_\_ to future communication and identity-building efforts.
+> The contest aims to foster creativity, strengthen community engagement, and build pride in Ninh Binh's cultural legacy, (6) \_\_\_\_\_\_\_\_ to future communication and identity-building efforts.
 >
 > A. to contributing
 > B. contributing
@@ -108,26 +108,35 @@ Nếu câu đã có động từ chính chia thì, chỗ trống **không thể*
 
 Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
 
-1. The girl \_\_\_ next to me is my cousin.
-   A. sits  B. sitting  C. sat  D. to sit
-2. The bridge \_\_\_ last year is very modern.
-   A. building  B. builds  C. built  D. was built
-3. People \_\_\_ in big cities often feel stressed.
-   A. live  B. lived  C. living  D. are living
-4. The songs \_\_\_ by this band are very popular.
-   A. writing  B. written  C. wrote  D. which wrote
-5. She was the first student \_\_\_ the test.
-   A. finishing  B. finished  C. to finish  D. finishes
-6. Anyone \_\_\_ to join the club should call Mr. Nam.
-   A. wants  B. wanting  C. wanted  D. is wanting
-7. Most of the food \_\_\_ at the festival is homemade.
-   A. selling  B. sold  C. sells  D. was sold
-8. Neil Armstrong was the first man \_\_\_ on the moon.
-   A. walk  B. walked  C. walking  D. to walk
-9. The workshop, \_\_\_ by local artists, will start at 9 a.m.
-   A. leading  B. led  C. leads  D. to lead
-10. Visitors \_\_\_ the museum can take free photos.
-    A. visit  B. visited  C. visiting  D. are visiting
+**1.** The girl \_\_\_\_\_\_\_\_ next to me is my cousin.  
+A. sits &emsp; B. sitting &emsp; C. sat &emsp; D. to sit
+
+**2.** The bridge \_\_\_\_\_\_\_\_ last year is very modern.  
+A. building &emsp; B. builds &emsp; C. built &emsp; D. was built
+
+**3.** People \_\_\_\_\_\_\_\_ in big cities often feel stressed.  
+A. live &emsp; B. lived &emsp; C. living &emsp; D. are living
+
+**4.** The songs \_\_\_\_\_\_\_\_ by this band are very popular.  
+A. writing &emsp; B. written &emsp; C. wrote &emsp; D. which wrote
+
+**5.** She was the first student \_\_\_\_\_\_\_\_ the test.  
+A. finishing &emsp; B. finished &emsp; C. to finish &emsp; D. finishes
+
+**6.** Anyone \_\_\_\_\_\_\_\_ to join the club should call Mr. Nam.  
+A. wants &emsp; B. wanting &emsp; C. wanted &emsp; D. is wanting
+
+**7.** Most of the food \_\_\_\_\_\_\_\_ at the festival is homemade.  
+A. selling &emsp; B. sold &emsp; C. sells &emsp; D. was sold
+
+**8.** Neil Armstrong was the first man \_\_\_\_\_\_\_\_ on the moon.  
+A. walk &emsp; B. walked &emsp; C. walking &emsp; D. to walk
+
+**9.** The workshop, \_\_\_\_\_\_\_\_ by local artists, will start at 9 a.m.  
+A. leading &emsp; B. led &emsp; C. leads &emsp; D. to lead
+
+**10.** Visitors \_\_\_\_\_\_\_\_ the museum can take free photos.  
+A. visit &emsp; B. visited &emsp; C. visiting &emsp; D. are visiting
 
 Luyện thêm câu thật trong bộ `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`: đề 17 câu 2, đề 19 câu 3, đề 21 câu 2, đề 18 câu 11, đề 12 câu 10.
 

@@ -40,7 +40,7 @@ Thứ tự khối trong vài đề thi thử bị đảo, nên lúc làm hãy đ
 | best paraphrases / best summarises                        | diễn đạt lại đúng nhất / tóm tắt đúng  |
 | Where in the passage does the sentence best fit?          | Câu này đặt vào vị trí nào hợp nhất?   |
 
-Ví dụ: "The word *it* in paragraph 2 refers to ______." (Từ *it* ở đoạn 2 thay cho ______.)
+Ví dụ: "The word *it* in paragraph 2 refers to \_\_\_\_\_\_\_\_." (Từ *it* ở đoạn 2 thay cho \_\_\_\_\_\_\_\_.)
 
 ### Cách làm đề hôm nay
 
@@ -66,17 +66,17 @@ Giáo viên đưa 100 từ hay gặp trong đề (ví dụ: *provide, improve, e
 
 ### Ví dụ 1 (Đề tham khảo 2025 của Bộ GD&ĐT, câu 7)
 
-> Farming with synthetic chemicals has killed insects and (7) _____ animals.
+> Farming with synthetic chemicals has killed insects and (7) \_\_\_\_\_\_\_\_ animals.
 >
-> A. others  B. other  C. the others  D. another
+> A. others &emsp; B. other &emsp; C. the others &emsp; D. another
 
 **Đáp án: B.** *animals* là danh từ số nhiều, chưa xác định, nên dùng *other* (khác). *another* chỉ đi với danh từ số ít; *others* và *the others* không đứng trước danh từ. Đây là dạng lượng từ, sẽ học ở buổi 3.
 
 ### Ví dụ 2 (Đề tham khảo 2025 của Bộ GD&ĐT, câu 11)
 
-> That helps reduce the (11) ______ of rubbish you produce.
+> That helps reduce the (11) \_\_\_\_\_\_\_\_ of rubbish you produce.
 >
-> A. number  B. level  C. amount  D. quality
+> A. number &emsp; B. level &emsp; C. amount &emsp; D. quality
 
 **Đáp án: C.** *rubbish* (rác) là danh từ không đếm được, nên dùng *the amount of*. *the number of* chỉ đi với danh từ số nhiều. Học ở buổi 2 và buổi 4.
 
@@ -88,7 +88,10 @@ Giáo viên đưa 100 từ hay gặp trong đề (ví dụ: *provide, improve, e
 > - d. This is because wood burning produces only as much carbon as if the tree were left alone to eventually rot in the ground.
 > - e. However, while they each have their merits as fuel, the problems and hazards associated with their use are very different.
 >
-> A. e – a – b – d – c  B. a – d – b – e – c  C. b – e – a – d – c  D. d – b – e – a – c
+> A. e – a – b – d – c  
+> B. a – d – b – e – c  
+> C. b – e – a – d – c  
+> D. d – b – e – a – c
 
 **Đáp án: C.** Câu mở bài là câu giới thiệu chung (b: gỗ và than đều là nguồn năng lượng). *However* (e) đưa ra ý "nhưng vấn đề khác nhau". Sau đó nói về gỗ (a), *This is because* (d) giải thích cho a, cuối cùng *on the other hand* (c) chuyển sang than. Không cần hiểu hết từng từ, chỉ cần nhìn từ nối.
 
@@ -111,37 +114,32 @@ Giáo viên đưa 100 từ hay gặp trong đề (ví dụ: *provide, improve, e
 
 Bài khởi động trước khi làm đề (tự soạn):
 
-1. Our shop opens ______ 8 a.m. every day.
+**1.** Our shop opens \_\_\_\_\_\_\_\_ 8 a.m. every day.  
+A. in &emsp; B. at &emsp; C. on &emsp; D. for
 
-   A. in  B. at  C. on  D. for
+**2.** This course is for students \_\_\_\_\_\_\_\_ want to improve their English.  
+A. who &emsp; B. which &emsp; C. whose &emsp; D. whom
 
-2. This course is for students ______ want to improve their English.
+**3.** Don't forget \_\_\_\_\_\_\_\_ your ticket to the show.  
+A. bring &emsp; B. to bring &emsp; C. bringing &emsp; D. brought
 
-   A. who  B. which  C. whose  D. whom
+**4.** We have \_\_\_\_\_\_\_\_ information about the trip.  
+A. many &emsp; B. a few &emsp; C. a lot of &emsp; D. few
 
-3. Don't forget ______ your ticket to the show.
+**5.** Ms Lan is a very \_\_\_\_\_\_\_\_ teacher.  
+A. friend &emsp; B. friendly &emsp; C. friendship &emsp; D. friends
 
-   A. bring  B. to bring  C. bringing  D. brought
+**6.** Chọn thứ tự đúng: a. "Yes, it's very good." / b. "Have you seen the new film?" / c. "Really? I want to see it too."  
+A. a – b – c &emsp; B. b – a – c &emsp; C. c – a – b &emsp; D. b – c – a
 
-4. We have ______ information about the trip.
+**7.** Câu hỏi "The word *it* in paragraph 2 refers to \_\_\_\_\_\_\_\_" yêu cầu tìm gì?  
+A. từ đồng nghĩa với *it*  
+B. từ mà *it* thay thế  
+C. ý chính của đoạn 2  
+D. từ trái nghĩa với *it*
 
-   A. many  B. a few  C. a lot of  D. few
-
-5. Ms Lan is a very ______ teacher.
-
-   A. friend  B. friendly  C. friendship  D. friends
-
-6. Chọn thứ tự đúng: a. "Yes, it's very good." / b. "Have you seen the new film?" / c. "Really? I want to see it too."
-
-   A. a – b – c  B. b – a – c  C. c – a – b  D. b – c – a
-
-7. Câu hỏi "The word *it* in paragraph 2 refers to ______" yêu cầu tìm gì?
-
-   A. từ đồng nghĩa với *it*  B. từ mà *it* thay thế  C. ý chính của đoạn 2  D. từ trái nghĩa với *it*
-
-8. Which word is OPPOSITE in meaning to *cheap*?
-
-   A. low  B. expensive  C. free  D. small
+**8.** Which word is OPPOSITE in meaning to *cheap*?  
+A. low &emsp; B. expensive &emsp; C. free &emsp; D. small
 
 Sau bài khởi động: làm toàn bộ [đề tham khảo 2025](https://xaydungchinhsach.chinhphu.vn/de-tham-khao-thi-tot-nghiep-thpt-mon-tieng-anh-tu-nam-2025-119241018160057549.htm) và chấm theo bảng ở trên. Khối tờ rơi của đề này cũng có trong file `50 TỜ RƠI - THÔNG BÁO` (Exercise 1), đáp án ở file `ĐÁP ÁN` cùng thư mục.
 

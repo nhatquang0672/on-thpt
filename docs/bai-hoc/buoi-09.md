@@ -95,25 +95,25 @@ Vị trí: *already, just, ever, never* đứng giữa *have* và V3; *yet* đ�
 
 ### Ví dụ 1 (Liên trường THPT Hải Phòng, đề thi thử TN THPT 2026 lần 1, câu 5)
 
-> Since its launch, SmartMove (5) _______ excellent reviews for comfort, safety, and design.
+> Since its launch, SmartMove (5) \_\_\_\_\_\_\_\_ excellent reviews for comfort, safety, and design.
 >
-> A. has received  B. did receive  C. received  D. had received
+> A. has received &emsp; B. did receive &emsp; C. received &emsp; D. had received
 
 **Đáp án: A.** *Since its launch* (kể từ khi ra mắt) là dấu hiệu hiện tại hoàn thành; chủ ngữ *SmartMove* số ít → *has received*.
 
 ### Ví dụ 2 (Sở GD-ĐT Bắc Ninh, đề thi thử TN THPT 2026, câu 6)
 
-> Up to now, all the preparations (6) _______ !
+> Up to now, all the preparations (6) \_\_\_\_\_\_\_\_ !
 >
-> A. will be made  B. have been made  C. were being made  D. were made
+> A. will be made &emsp; B. have been made &emsp; C. were being made &emsp; D. were made
 
 **Đáp án: B.** *Up to now* (cho đến bây giờ) → hiện tại hoàn thành. *preparations* (sự chuẩn bị) không tự làm được, nên dùng dạng bị động *have been made* (đã được làm xong). Bị động sẽ học kỹ ở buổi 11.
 
 ### Ví dụ 3 (Sở GD-ĐT Hưng Yên, đề KSCL cuối HK1 năm 2026, mã đề 1109, câu 25)
 
-> The announcement (25) _______ on Wednesday during the UN cultural body's assembly in Delhi.
+> The announcement (25) \_\_\_\_\_\_\_\_ on Wednesday during the UN cultural body's assembly in Delhi.
 >
-> A. made  B. making  C. is making  D. was made
+> A. made &emsp; B. making &emsp; C. is making &emsp; D. was made
 
 **Đáp án: D.** *on Wednesday* là thời điểm cụ thể đã qua → quá khứ đơn. Thông báo "được đưa ra" nên dùng bị động quá khứ *was made*.
 
@@ -136,45 +136,35 @@ Vị trí: *already, just, ever, never* đứng giữa *have* và V3; *yet* đ�
 
 Tất cả câu dưới đây là tự soạn.
 
-1. I ______ my grandparents last weekend.
+**1.** I \_\_\_\_\_\_\_\_ my grandparents last weekend.  
+A. visit &emsp; B. visited &emsp; C. have visited &emsp; D. am visiting
 
-   A. visit  B. visited  C. have visited  D. am visiting
+**2.** She \_\_\_\_\_\_\_\_ in this city since 2020.  
+A. lived &emsp; B. lives &emsp; C. has lived &emsp; D. is living
 
-2. She ______ in this city since 2020.
+**3.** We \_\_\_\_\_\_\_\_ English for five years, and we still study it now.  
+A. have learned &emsp; B. learned &emsp; C. learn &emsp; D. are learning
 
-   A. lived  B. lives  C. has lived  D. is living
+**4.** \_\_\_\_\_\_\_\_ you ever \_\_\_\_\_\_\_\_ to Da Nang?  
+A. Did / go &emsp; B. Have / been &emsp; C. Have / went &emsp; D. Do / go
 
-3. We ______ English for five years, and we still study it now.
+**5.** He \_\_\_\_\_\_\_\_ his homework yet.  
+A. didn't finish &emsp; B. hasn't finished &emsp; C. doesn't finish &emsp; D. not finished
 
-   A. have learned  B. learned  C. learn  D. are learning
+**6.** They \_\_\_\_\_\_\_\_ a new house two years ago.  
+A. have bought &emsp; B. buy &emsp; C. bought &emsp; D. has bought
 
-4. ______ you ever ______ to Da Nang?
+**7.** I have just \_\_\_\_\_\_\_\_ lunch, so I'm not hungry.  
+A. eat &emsp; B. ate &emsp; C. eaten &emsp; D. eating
 
-   A. Did / go  B. Have / been  C. Have / went  D. Do / go
+**8.** When \_\_\_\_\_\_\_\_ you start learning English? – In 2019.  
+A. have &emsp; B. did &emsp; C. do &emsp; D. has
 
-5. He ______ his homework yet.
+**9.** Up to now, our team \_\_\_\_\_\_\_\_ three matches.  
+A. won &emsp; B. wins &emsp; C. has won &emsp; D. win
 
-   A. didn't finish  B. hasn't finished  C. doesn't finish  D. not finished
-
-6. They ______ a new house two years ago.
-
-   A. have bought  B. buy  C. bought  D. has bought
-
-7. I have just ______ lunch, so I'm not hungry.
-
-   A. eat  B. ate  C. eaten  D. eating
-
-8. When ______ you start learning English? – In 2019.
-
-   A. have  B. did  C. do  D. has
-
-9. Up to now, our team ______ three matches.
-
-   A. won  B. wins  C. has won  D. win
-
-10. Yesterday, my mother ______ me a new bag.
-
-    A. buys  B. buyed  C. bought  D. has bought
+**10.** Yesterday, my mother \_\_\_\_\_\_\_\_ me a new bag.  
+A. buys &emsp; B. buyed &emsp; C. bought &emsp; D. has bought
 
 ## Đáp án
 

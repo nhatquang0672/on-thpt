@@ -71,7 +71,7 @@ Trong 12 đề thi thử có bản giáo viên, không có câu nào hỏi riên
 
 ### Ví dụ 1: Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 11), câu 6
 
-> Up to now, all the preparations (6) \_\_\_ !
+> Up to now, all the preparations (6) \_\_\_\_\_\_\_\_ !
 >
 > A. will be made
 > B. have been made
@@ -82,7 +82,7 @@ Trong 12 đề thi thử có bản giáo viên, không có câu nào hỏi riên
 
 ### Ví dụ 2: Liên trường THPT Hải Phòng, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 16), câu 5
 
-> Since its launch, SmartMove (5) \_\_\_ excellent reviews for comfort, safety, and design.
+> Since its launch, SmartMove (5) \_\_\_\_\_\_\_\_ excellent reviews for comfort, safety, and design.
 >
 > A. has received
 > B. did receive
@@ -113,26 +113,35 @@ Trong 12 đề thi thử có bản giáo viên, không có câu nào hỏi riên
 
 Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
 
-1. Look at those dark clouds! It \_\_\_ rain.
-   A. is going to  B. rains  C. rained  D. has rained
-2. "The phone is ringing." "OK, I \_\_\_ it."
-   A. am answering  B. will answer  C. answered  D. have answered
-3. We \_\_\_ our grandparents next Sunday. We have already bought the train tickets.
-   A. visited  B. have visited  C. are going to visit  D. were visiting
-4. My aunt \_\_\_ in Đà Nẵng since 2019.
-   A. lives  B. has lived  C. lived  D. will live
-5. Yesterday, I \_\_\_ a new phone.
-   A. buy  B. have bought  C. bought  D. will buy
-6. Water \_\_\_ at 100°C.
-   A. boils  B. is boiling  C. boiled  D. will be boiling
-7. Be quiet! The baby \_\_\_.
-   A. sleeps  B. is sleeping  C. slept  D. has slept
-8. When you \_\_\_ home tomorrow, please call me.
-   A. will get  B. get  C. got  D. are going to get
-9. I think people \_\_\_ more electric cars in the future.
-   A. use  B. used  C. will use  D. have used
-10. The festival \_\_\_ place next month, so book your tickets now!
-    A. took  B. has taken  C. will take  D. was taking
+**1.** Look at those dark clouds! It \_\_\_\_\_\_\_\_ rain.  
+A. is going to &emsp; B. rains &emsp; C. rained &emsp; D. has rained
+
+**2.** "The phone is ringing." "OK, I \_\_\_\_\_\_\_\_ it."  
+A. am answering &emsp; B. will answer &emsp; C. answered &emsp; D. have answered
+
+**3.** We \_\_\_\_\_\_\_\_ our grandparents next Sunday. We have already bought the train tickets.  
+A. visited &emsp; B. have visited &emsp; C. are going to visit &emsp; D. were visiting
+
+**4.** My aunt \_\_\_\_\_\_\_\_ in Đà Nẵng since 2019.  
+A. lives &emsp; B. has lived &emsp; C. lived &emsp; D. will live
+
+**5.** Yesterday, I \_\_\_\_\_\_\_\_ a new phone.  
+A. buy &emsp; B. have bought &emsp; C. bought &emsp; D. will buy
+
+**6.** Water \_\_\_\_\_\_\_\_ at 100°C.  
+A. boils &emsp; B. is boiling &emsp; C. boiled &emsp; D. will be boiling
+
+**7.** Be quiet! The baby \_\_\_\_\_\_\_\_.  
+A. sleeps &emsp; B. is sleeping &emsp; C. slept &emsp; D. has slept
+
+**8.** When you \_\_\_\_\_\_\_\_ home tomorrow, please call me.  
+A. will get &emsp; B. get &emsp; C. got &emsp; D. are going to get
+
+**9.** I think people \_\_\_\_\_\_\_\_ more electric cars in the future.  
+A. use &emsp; B. used &emsp; C. will use &emsp; D. have used
+
+**10.** The festival \_\_\_\_\_\_\_\_ place next month, so book your tickets now!  
+A. took &emsp; B. has taken &emsp; C. will take &emsp; D. was taking
 
 Luyện thêm theo outline: đọc bài tờ rơi khối câu 7–12 của đề 11 (Sở GD-ĐT Bắc Ninh) trong bộ `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`, gạch chân mọi động từ và ghi tên thì bên cạnh.
 

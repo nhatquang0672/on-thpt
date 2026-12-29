@@ -56,25 +56,25 @@ Cả 3 ví dụ lấy từ cùng một bài quảng cáo: **Sở GD-ĐT Bắc Ni
 
 ### Ví dụ 1: câu 1 (mệnh đề quan hệ)
 
-> This year, our focus has been "Wellness for All", (1) _______ means we have aimed to provide valuable resources and services to every member of our community.
+> This year, our focus has been "Wellness for All", (1) \_\_\_\_\_\_\_\_ means we have aimed to provide valuable resources and services to every member of our community.
 >
-> A. who  B. which  C. whom  D. that
+> A. who &emsp; B. which &emsp; C. whom &emsp; D. that
 
 **Đáp án: B.** Bước 1: 4 phương án là đại từ quan hệ. Bước 2: trước chỗ trống là dấu phẩy và cả một ý (vật), sau là động từ *means*. Bước 3: loại *who, whom* (chỉ người), loại *that* (không đứng sau dấu phẩy) → *which*.
 
 ### Ví dụ 2: câu 3 (từ loại)
 
-> We will also have several local healthcare (3) _______ on hand to offer advice on nutrition, exercise, and mental wellbeing.
+> We will also have several local healthcare (3) \_\_\_\_\_\_\_\_ on hand to offer advice on nutrition, exercise, and mental wellbeing.
 >
-> A. professions  B. professionally  C. professionals  D. professionalize
+> A. professions &emsp; B. professionally &emsp; C. professionals &emsp; D. professionalize
 
 **Đáp án: C.** Cùng gốc từ → câu từ loại. Sau *several local healthcare* cần danh từ số nhiều. Còn A và C; người *đưa ra lời khuyên* phải là người → *professionals* (chuyên gia), không phải *professions* (nghề).
 
 ### Ví dụ 3: câu 6 (thì của động từ)
 
-> Up to now, all the preparations (6) _______ !
+> Up to now, all the preparations (6) \_\_\_\_\_\_\_\_ !
 >
-> A. will be made  B. have been made  C. were being made  D. were made
+> A. will be made &emsp; B. have been made &emsp; C. were being made &emsp; D. were made
 
 **Đáp án: B.** Cùng động từ *make*, khác thì → tìm dấu hiệu thời gian. *Up to now* (cho đến nay) là dấu hiệu của hiện tại hoàn thành → *have been made*.
 
@@ -102,16 +102,26 @@ Cả 3 ví dụ lấy từ cùng một bài quảng cáo: **Sở GD-ĐT Bắc Ni
 
 > **SUMMER ENGLISH CAMP 2026!**
 >
-> Are you looking for a fun way to improve your English? Join our Summer English Camp, (1) ______ will take place from July 1st to July 15th at Green Hill School. Our (2) ______ teachers will help you speak with confidence. You will enjoy (3) ______ new friends from many countries. Students (4) ______ the camp will also receive a (5) ______. Don't (6) ______ this chance! The camp has been popular since it (7) ______ in 2018. Sign up today (8) ______ our website!
+> Are you looking for a fun way to improve your English? Join our Summer English Camp, (1) \_\_\_\_\_\_\_\_ will take place from July 1st to July 15th at Green Hill School. Our (2) \_\_\_\_\_\_\_\_ teachers will help you speak with confidence. You will enjoy (3) \_\_\_\_\_\_\_\_ new friends from many countries. Students (4) \_\_\_\_\_\_\_\_ the camp will also receive a (5) \_\_\_\_\_\_\_\_. Don't (6) \_\_\_\_\_\_\_\_ this chance! The camp has been popular since it (7) \_\_\_\_\_\_\_\_ in 2018. Sign up today (8) \_\_\_\_\_\_\_\_ our website!
 
-1. A. who  B. which  C. what  D. where
-2. A. friend  B. friendly  C. friendship  D. friendliness
-3. A. make  B. to make  C. making  D. made
-4. A. join  B. joined  C. joining  D. to joining
-5. A. cotton nice blue T-shirt  B. nice blue cotton T-shirt  C. blue nice cotton T-shirt  D. nice cotton blue T-shirt
-6. A. miss out on  B. put up with  C. look after  D. run out of
-7. A. starts  B. has started  C. started  D. will start
-8. A. in  B. on  C. at  D. of
+**1.** A. who &emsp; B. which &emsp; C. what &emsp; D. where
+
+**2.** A. friend &emsp; B. friendly &emsp; C. friendship &emsp; D. friendliness
+
+**3.** A. make &emsp; B. to make &emsp; C. making &emsp; D. made
+
+**4.** A. join &emsp; B. joined &emsp; C. joining &emsp; D. to joining
+
+**5.** A. cotton nice blue T-shirt  
+B. nice blue cotton T-shirt  
+C. blue nice cotton T-shirt  
+D. nice cotton blue T-shirt
+
+**6.** A. miss out on &emsp; B. put up with &emsp; C. look after &emsp; D. run out of
+
+**7.** A. starts &emsp; B. has started &emsp; C. started &emsp; D. will start
+
+**8.** A. in &emsp; B. on &emsp; C. at &emsp; D. of
 
 Luyện thêm (có bấm giờ, 6 phút mỗi bài): câu 1–6 của 3 đề thi thử chưa làm trong thư mục `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`, ví dụ đề số 10 (Sở Ninh Bình), số 12 (Sở Phú Thọ), số 18 (Sở Bắc Ninh, đề lẻ). Đáp án nằm trong bản (GV) cùng số. Giữ lại đề số 17 và 21 cho buổi 25.
 

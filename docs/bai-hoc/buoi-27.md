@@ -51,7 +51,7 @@ Cách làm: tìm **and/or** ngay trước chỗ trống, nhìn phần đứng **
 
 ### Ví dụ 1: Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 năm 2026, câu 21
 
-> Constantly judged by others on social media, (21) _______ .
+> Constantly judged by others on social media, (21) \_\_\_\_\_\_\_\_ .
 >
 > A. inadequacy and low self-esteem may be developed by individuals
 > B. individuals may develop feelings of inadequacy and low self-esteem
@@ -62,7 +62,7 @@ Cách làm: tìm **and/or** ngay trước chỗ trống, nhìn phần đứng **
 
 ### Ví dụ 2: Sở GD-ĐT Ninh Bình, đề thi thử TN THPT năm 2026 (đề số 19), câu 20
 
-> Following A.H Becquerel's research into uranium's radioactive properties, (20) ________ .
+> Following A.H Becquerel's research into uranium's radioactive properties, (20) \_\_\_\_\_\_\_\_ .
 >
 > A. Marie Curie's own investigations into radioactivity were initiated
 > B. The initiation was investigated into radioactivity on her own
@@ -73,7 +73,7 @@ Cách làm: tìm **and/or** ngay trước chỗ trống, nhìn phần đứng **
 
 ### Ví dụ 3: Sở GD-ĐT Phú Thọ, đề thi thử TN THPT năm 2026, câu 21 (song hành)
 
-> Furthermore, success in nature restoration depends on a mix of local knowledge, community engagement, and (21) _______.
+> Furthermore, success in nature restoration depends on a mix of local knowledge, community engagement, and (21) \_\_\_\_\_\_\_\_.
 >
 > A. on account of using modern technology to monitor and check the health of ecosystems carefully
 > B. thanks to applying modern technological solutions for environmental monitoring and resource integration
@@ -103,24 +103,38 @@ Cách làm: tìm **and/or** ngay trước chỗ trống, nhìn phần đứng **
 
 Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
 
-1. ______ the news, she started to cry.
-   A. Hearing  B. Heard  C. To hear  D. Hears
-2. ______ in 1990, the bridge needs repairing.
-   A. Building  B. Built  C. Having built  D. Builds
-3. ______ her homework, Lan went out to play.
-   A. Having finished  B. Finished  C. Has finished  D. To have finish
-4. Tired after a long day at work, ______.
-   A. the sofa was where my father slept  B. my father fell asleep on the sofa  C. sleep came to my father quickly  D. my father's bed was ready
-5. Using a smartphone every day, ______.
-   A. many teenagers' eyes become tired  B. many teenagers get tired eyes  C. eye problems affect many teenagers  D. tired eyes are common
-6. My hobbies are reading, swimming, and ______.
-   A. to cook  B. cook  C. cooking  D. cooked
-7. The new teacher is kind, patient, and ______.
-   A. helpfully  B. help  C. helpful  D. helps
-8. You can pay by cash or ______.
-   A. by card  B. card paying  C. with paying card  D. to card
-9. She likes not only singing but also ______.
-   A. to dance  B. dancing  C. dance  D. dances
+**1.** \_\_\_\_\_\_\_\_ the news, she started to cry.  
+A. Hearing &emsp; B. Heard &emsp; C. To hear &emsp; D. Hears
+
+**2.** \_\_\_\_\_\_\_\_ in 1990, the bridge needs repairing.  
+A. Building &emsp; B. Built &emsp; C. Having built &emsp; D. Builds
+
+**3.** \_\_\_\_\_\_\_\_ her homework, Lan went out to play.  
+A. Having finished &emsp; B. Finished &emsp; C. Has finished &emsp; D. To have finish
+
+**4.** Tired after a long day at work, \_\_\_\_\_\_\_\_.  
+A. the sofa was where my father slept  
+B. my father fell asleep on the sofa  
+C. sleep came to my father quickly  
+D. my father's bed was ready
+
+**5.** Using a smartphone every day, \_\_\_\_\_\_\_\_.  
+A. many teenagers' eyes become tired  
+B. many teenagers get tired eyes  
+C. eye problems affect many teenagers  
+D. tired eyes are common
+
+**6.** My hobbies are reading, swimming, and \_\_\_\_\_\_\_\_.  
+A. to cook &emsp; B. cook &emsp; C. cooking &emsp; D. cooked
+
+**7.** The new teacher is kind, patient, and \_\_\_\_\_\_\_\_.  
+A. helpfully &emsp; B. help &emsp; C. helpful &emsp; D. helps
+
+**8.** You can pay by cash or \_\_\_\_\_\_\_\_.  
+A. by card &emsp; B. card paying &emsp; C. with paying card &emsp; D. to card
+
+**9.** She likes not only singing but also \_\_\_\_\_\_\_\_.  
+A. to dance &emsp; B. dancing &emsp; C. dance &emsp; D. dances
 
 ## Đáp án
 

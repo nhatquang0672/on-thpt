@@ -8,36 +8,53 @@ Nhớ 3 bước của buổi học: **gạch chân từ đầu tiên** của m�
 
 ### Dạng 1: Câu này có thể là câu chủ đề (câu 1) không? Trả lời "Có" hoặc "Không"
 
-- **A1.** As a result, many people got sick.
-- **A2.** Fast food is becoming more popular among young people.
-- **A3.** This problem is getting worse every year.
-- **A4.** For example, my brother eats instant noodles every day.
-- **A5.** Learning a foreign language has many benefits.
-- **A6.** They often play games until midnight.
+**A1.** As a result, many people got sick.
+
+**A2.** Fast food is becoming more popular among young people.
+
+**A3.** This problem is getting worse every year.
+
+**A4.** For example, my brother eats instant noodles every day.
+
+**A5.** Learning a foreign language has many benefits.
+
+**A6.** They often play games until midnight.
 
 ### Dạng 2: Điền từ nối trong khung (mỗi từ dùng một lần)
 
 Khung: *First, However, As a result, For example, In short*
 
-- **A7.** Many students use their phones in class. \_\_\_\_, they cannot focus on the lessons.
-- **A8.** Exercise is good for our health. \_\_\_\_, many people say they do not have time for it.
-- **A9.** Vietnam has many beautiful beaches. \_\_\_\_, Nha Trang and Da Nang are very popular.
-- **A10.** There are two easy ways to save water. \_\_\_\_, turn off the tap while you brush your teeth.
-- **A11.** Reading, sports and music all make us happier and calmer. \_\_\_\_, hobbies are good for us.
+**A7.** Many students use their phones in class. \_\_\_\_\_\_\_\_, they cannot focus on the lessons.
+
+**A8.** Exercise is good for our health. \_\_\_\_\_\_\_\_, many people say they do not have time for it.
+
+**A9.** Vietnam has many beautiful beaches. \_\_\_\_\_\_\_\_, Nha Trang and Da Nang are very popular.
+
+**A10.** There are two easy ways to save water. \_\_\_\_\_\_\_\_, turn off the tap while you brush your teeth.
+
+**A11.** Reading, sports and music all make us happier and calmer. \_\_\_\_\_\_\_\_, hobbies are good for us.
 
 ### Dạng 3: Từ in đậm thay cho từ nào ở câu trước?
 
-- **A12.** Plastic bags are cheap and easy to use. However, **they** are very bad for the sea.
-- **A13.** Lan has just bought a new laptop. **It** is very light and fast.
-- **A14.** Many big cities have terrible traffic jams. **This problem** makes people late for work.
+**A12.** Plastic bags are cheap and easy to use. However, **they** are very bad for the sea.
+
+**A13.** Lan has just bought a new laptop. **It** is very light and fast.
+
+**A14.** Many big cities have terrible traffic jams. **This problem** makes people late for work.
 
 ### Dạng 4: Câu nào đứng sau? Xếp đúng thứ tự
 
-- **A15.** Câu nào đứng ngay sau câu *Many teenagers do not eat breakfast.*?
-  A. As a result, they often feel tired in morning classes.  B. Overall, the new park is very popular.  C. This bridge was built in 1990.  D. For example, the bus was late.
-- **A16.** Xếp hai câu: a. During this time, they pollute the soil. b. Plastic bottles take hundreds of years to break down.
-- **A17.** Xếp hai câu: a. As a result, the river is now much cleaner. b. Last year, the town built a new waste treatment plant.
-- **A18.** Xếp hai câu: a. This habit helps them remember new words. b. Many good learners write new words in a notebook every day.
+**A15.** Câu nào đứng ngay sau câu *Many teenagers do not eat breakfast.*?  
+A. As a result, they often feel tired in morning classes.  
+B. Overall, the new park is very popular.  
+C. This bridge was built in 1990.  
+D. For example, the bus was late.
+
+**A16.** Xếp hai câu: a. During this time, they pollute the soil. b. Plastic bottles take hundreds of years to break down.
+
+**A17.** Xếp hai câu: a. As a result, the river is now much cleaner. b. Last year, the town built a new waste treatment plant.
+
+**A18.** Xếp hai câu: a. This habit helps them remember new words. b. Many good learners write new words in a notebook every day.
 
 ## Phần B: Dạng đề thi (tự soạn)
 
@@ -51,7 +68,10 @@ Chọn cách sắp xếp đúng để tạo thành đoạn văn hoàn chỉnh.
 > - d. In short, students should use their phones wisely.
 > - e. They can also use phones to look up new words quickly.
 >
-> A. c – a – e – b – d  B. c – b – a – e – d  C. a – c – e – b – d  D. c – e – d – a – b
+> A. c – a – e – b – d  
+> B. c – b – a – e – d  
+> C. a – c – e – b – d  
+> D. c – e – d – a – b
 
 **B2.**
 
@@ -61,7 +81,10 @@ Chọn cách sắp xếp đúng để tạo thành đoạn văn hoàn chỉnh.
 > - d. First, students meet in the schoolyard at 7 a.m.
 > - e. After that, they go to the park near the school with their teachers.
 >
-> A. b – a – d – e – c  B. b – d – a – e – c  C. d – b – a – e – c  D. b – d – e – c – a
+> A. b – a – d – e – c  
+> B. b – d – a – e – c  
+> C. d – b – a – e – c  
+> D. b – d – e – c – a
 
 **B3.**
 
@@ -71,7 +94,10 @@ Chọn cách sắp xếp đúng để tạo thành đoạn văn hoàn chỉnh.
 > - d. This caused heavy traffic and serious air pollution.
 > - e. Today, the air is cleaner and the streets are much quieter.
 >
-> A. b – c – d – a – e  B. d – b – c – a – e  C. b – d – c – a – e  D. b – d – a – e – c
+> A. b – c – d – a – e  
+> B. d – b – c – a – e  
+> C. b – d – c – a – e  
+> D. b – d – a – e – c
 
 **B4.**
 
@@ -81,7 +107,10 @@ Chọn cách sắp xếp đúng để tạo thành đoạn văn hoàn chỉnh.
 > - d. Therefore, getting enough sleep is very important for students.
 > - e. As a result, their marks at school may go down.
 >
-> A. b – a – c – e – d  B. b – c – a – e – d  C. c – b – a – e – d  D. b – c – e – d – a
+> A. b – a – c – e – d  
+> B. b – c – a – e – d  
+> C. c – b – a – e – d  
+> D. b – c – e – d – a
 
 **B5.**
 
@@ -91,7 +120,10 @@ Chọn cách sắp xếp đúng để tạo thành đoạn văn hoàn chỉnh.
 > - d. With this money, local people can build better houses and schools.
 > - e. Therefore, both tourists and local people should help keep the bay clean.
 >
-> A. b – a – d – c – e  B. b – c – a – d – e  C. a – b – d – c – e  D. b – d – a – c – e
+> A. b – a – d – c – e  
+> B. b – c – a – d – e  
+> C. a – b – d – c – e  
+> D. b – d – a – c – e
 
 **B6.**
 
@@ -101,7 +133,10 @@ Chọn cách sắp xếp đúng để tạo thành đoạn văn hoàn chỉnh.
 > - d. Overall, AI can make our lives easier if we use it carefully.
 > - e. In hospitals, doctors are starting to use AI.
 >
-> A. b – a – e – c – d  B. b – e – a – c – d  C. e – b – a – c – d  D. b – e – c – d – a
+> A. b – a – e – c – d  
+> B. b – e – a – c – d  
+> C. e – b – a – c – d  
+> D. b – e – c – d – a
 
 **B7.**
 
@@ -111,7 +146,10 @@ Chọn cách sắp xếp đúng để tạo thành đoạn văn hoàn chỉnh.
 > - d. As a result, they have less time for cooking, cleaning and looking after children.
 > - e. Sharing chores not only reduces stress but also brings family members closer.
 >
-> A. b – d – c – a – e  B. c – b – d – a – e  C. b – c – d – a – e  D. b – c – a – e – d
+> A. b – d – c – a – e  
+> B. c – b – d – a – e  
+> C. b – c – d – a – e  
+> D. b – c – a – e – d
 
 **B8.**
 
@@ -121,7 +159,10 @@ Chọn cách sắp xếp đúng để tạo thành đoạn văn hoàn chỉnh.
 > - d. Finally, bikes do not produce smoke, so they help protect the environment.
 > - e. Therefore, more students should ride bikes to school.
 >
-> A. b – a – c – d – e  B. b – c – a – d – e  C. c – b – a – d – e  D. b – c – d – e – a
+> A. b – a – c – d – e  
+> B. b – c – a – d – e  
+> C. c – b – a – d – e  
+> D. b – c – d – e – a
 
 **B9.**
 
@@ -131,7 +172,10 @@ Chọn cách sắp xếp đúng để tạo thành đoạn văn hoàn chỉnh.
 > - d. For example, families can turn off lights and fans when they leave a room.
 > - e. In short, everyone can help the planet with a few simple changes.
 >
-> A. b – d – c – a – e  B. b – a – d – c – e  C. d – b – c – a – e  D. b – c – d – e – a
+> A. b – d – c – a – e  
+> B. b – a – d – c – e  
+> C. d – b – c – a – e  
+> D. b – c – d – e – a
 
 ## Phần C: Câu hỏi thật trong đề thi thử
 
@@ -145,7 +189,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. This is because wood burning produces only as much carbon as if the tree were left alone to eventually rot in the ground.
 > - e. However, while they each have their merits as fuel, the problems and hazards associated with their use are very different.
 >
-> A. e – a – b – d – c  B. a – d – b – e – c  C. b – e – a – d – c  D. d – b – e – a – c
+> A. e – a – b – d – c  
+> B. a – d – b – e – c  
+> C. b – e – a – d – c  
+> D. d – b – e – a – c
 
 **C2.** Đề 1 (Sở GD-ĐT Bắc Ninh, mã đề chẵn TS2026.04), câu 17
 
@@ -155,7 +202,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. The coastal city has undergone dramatic changes over the past few years.
 > - e. The population has exploded as more people move to the area to work in the tourism and construction industries.
 >
-> A. d – c – a – b – e  B. d – a – e – b – c  C. e – d – b – c – a  D. d – b – c – e – a
+> A. d – c – a – b – e  
+> B. d – a – e – b – c  
+> C. e – d – b – c – a  
+> D. d – b – c – e – a
 
 **C3.** Đề 9 (Liên trường THPT Bắc Ninh, KSCL 2026), câu 13
 
@@ -165,7 +215,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. These changes have not only increased life expectancy but also enhanced the quality of life for many individuals.
 > - e. The advancements in medicine have dramatically improved healthcare over the years.
 >
-> A. e – b – a – d – c  B. e – c – d – b – a  C. e – d – a – c – b  D. e – a – c – b – d
+> A. e – b – a – d – c  
+> B. e – c – d – b – a  
+> C. e – d – a – c – b  
+> D. e – a – c – b – d
 
 **C4.** Đề 9 (Liên trường THPT Bắc Ninh, KSCL 2026), câu 17
 
@@ -175,7 +228,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. This shift begins with small, everyday decisions that shape consumption patterns, which in turn influence how resources are produced and distributed.
 > - e. At the same time, sustainable living requires awareness of the systems behind daily conveniences, from food supply chains to energy infrastructure.
 >
-> A. a – e – c – b – d  B. b – e – c – a – e  C. a – b – d – c – e  D. b – d – a – e – c
+> A. a – e – c – b – d  
+> B. b – e – c – a – e  
+> C. a – b – d – c – e  
+> D. b – d – a – e – c
 
 **C5.** Đề 10 (Sở GD-ĐT Ninh Bình, thi thử TN THPT 2026), câu 16
 
@@ -185,7 +241,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Because of these rising risks, more organizations and local authorities are paying greater attention to disaster preparedness and sustainable development.
 > - e. As weather patterns become more unpredictable, such flooding has occurred more frequently and affected people's daily lives more seriously.
 >
-> A. a – b – d – e – c  B. a – e – b – d – c  C. a – d – b – e – c  D. a – e – d – b – c
+> A. a – b – d – e – c  
+> B. a – e – b – d – c  
+> C. a – d – b – e – c  
+> D. a – e – d – b – c
 
 **C6.** Đề 10 (Sở GD-ĐT Ninh Bình, thi thử TN THPT 2026), câu 17
 
@@ -195,7 +254,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Little by little, I hope these efforts will help me become more confident and develop the skills needed to connect well in a global environment.
 > - e. I also want to learn from classmates who are confident speakers and observe how they interact with people from different backgrounds.
 >
-> A. c – a – e – b – d  B. c – b – a – e – d  C. b – c – a – e – d  D. c – b – e – a – d
+> A. c – a – e – b – d  
+> B. c – b – a – e – d  
+> C. b – c – a – e – d  
+> D. c – b – e – a – d
 
 **C7.** Đề 12 (Sở GD-ĐT Phú Thọ, thi thử TN THPT 2026), câu 14
 
@@ -205,7 +267,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Urbanization has become a global phenomenon, with more people moving to cities in search of better job prospects and modern amenities.
 > - e. Consequently, many urban residents struggle to find affordable accommodation near their workplaces, resulting in long daily commutes.
 >
-> A. d – c – e – a – b  B. d – a – c – e – b  C. c – d – e – a – b  D. d – c – a – e – b
+> A. d – c – e – a – b  
+> B. d – a – c – e – b  
+> C. c – d – e – a – b  
+> D. d – c – a – e – b
 
 **C8.** Đề 12 (Sở GD-ĐT Phú Thọ, thi thử TN THPT 2026), câu 15
 
@@ -215,7 +280,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. This shift has prompted researchers to investigate whether online friendships offer the same psychological benefits as those formed through physical proximity.
 > - e. Consequently, many experts now suggest maintaining a healthy balance between virtual connections and real-world social engagements for optimal well-being.
 >
-> A. a – c – b – e – d  B. c – a – b – d – e  C. c – b – a – d – e  D. c – a – d – b – e
+> A. a – c – b – e – d  
+> B. c – a – b – d – e  
+> C. c – b – a – d – e  
+> D. c – a – d – b – e
 
 **C9.** Đề 16 (Liên trường THPT Hải Phòng, thi thử TN THPT 2026), câu 37
 
@@ -225,7 +293,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. This mismatch between labour supply and demand forces many individuals into informal work or long-term joblessness, which in turn worsens poverty and social inequality.
 > - e. Although urban growth often brings industrial expansion, it rarely creates enough employment opportunities to match the speed of population increase.
 >
-> A. e – d – c – a – b  B. c – e – a – b – d  C. e – c – b – a – d  D. c – a – e – d – b
+> A. e – d – c – a – b  
+> B. c – e – a – b – d  
+> C. e – c – b – a – d  
+> D. c – a – e – d – b
 
 **C10.** Đề 16 (Liên trường THPT Hải Phòng, thi thử TN THPT 2026), câu 39
 
@@ -235,7 +306,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. In addition, the large number of vehicles on the road increases fuel consumption and air pollution, making city life less healthy and less sustainable.
 > - e. During this period, thousands of people travel to and from work, causing traffic congestion on nearly every main road.
 >
-> A. c – d – a – e – b  B. c – e – d – a – b  C. c – e – a – d – b  D. c – d – e – a – b
+> A. c – d – a – e – b  
+> B. c – e – d – a – b  
+> C. c – e – a – d – b  
+> D. c – d – e – a – b
 
 **C11.** Đề 18 (Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026, đề lẻ), câu 14
 
@@ -245,7 +319,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. The growing popularity of short-form videos, memes, and repetitive viral trends has intensified concerns about "brain rot" and the long-term consequences of excessive screen consumption.
 > - e. "Brain rot" refers to the supposed deterioration of mental or intellectual ability caused by prolonged exposure to trivial and unchallenging material.
 >
-> A. d – e – b – a – c  B. e – b – c – d – a  C. b – e – d – a – c  D. e – c – b – d – a
+> A. d – e – b – a – c  
+> B. e – b – c – d – a  
+> C. b – e – d – a – c  
+> D. e – c – b – d – a
 
 **C12.** Đề 18 (Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026, đề lẻ), câu 15
 
@@ -255,7 +332,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Despite these concerns, some believe that taxing fast food could push consumers toward healthier options and encourage producers to improve food quality, although resistance may arise from those who value a wider range of choices.
 > - e. Overall, the impact of raising fast-food taxes remains uncertain, since any potential benefits may be outweighed by the drawbacks, especially if people feel that the tax is unfair or if taxation alone fails to promote a healthier society.
 >
-> A. b – a – c – d – e  B. b – c – d – a – e  C. b – c – a – d – e  D. b – d – a – c – e
+> A. b – a – c – d – e  
+> B. b – c – d – a – e  
+> C. b – c – a – d – e  
+> D. b – d – a – c – e
 
 **C13.** Đề 19 (Sở GD-ĐT Ninh Bình, thi thử TN THPT 2026), câu 13
 
@@ -265,7 +345,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Taking part in a green lifestyle for a month was initially just an experiment, yet it soon turned into a demanding personal challenge.
 > - e. However, as these actions required constant attention, the process of reducing waste forced me to plan my shopping more deliberately and abandon long-standing habits.
 >
-> A. d – e – c – a – b  B. a – d – b – e – c  C. b – d – c – e – a  D. d – b – c – e – a
+> A. d – e – c – a – b  
+> B. a – d – b – e – c  
+> C. b – d – c – e – a  
+> D. d – b – c – e – a
 
 **C14.** Đề 20 (Sở GD-ĐT Hưng Yên, KSCL HK1 2026, mã đề lẻ 1109), câu 1
 
@@ -275,7 +358,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. To support this shift, schools have invested heavily in modern classrooms, online learning platforms and teacher training programs.
 > - e. Recognizing the need for educational reform, local authorities have revised the curriculum to focus more on practical skills and critical thinking.
 >
-> A. d – e – c – a – b  B. a – b – d – e – c  C. c – e – d – b – a  D. e – c – d – b – a
+> A. d – e – c – a – b  
+> B. a – b – d – e – c  
+> C. c – e – d – b – a  
+> D. e – c – d – b – a
 
 **C15.** Đề 20 (Sở GD-ĐT Hưng Yên, KSCL HK1 2026, mã đề lẻ 1109), câu 4
 
@@ -285,7 +371,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Travelling to another city on my own for the first time was both exciting and overwhelming.
 > - e. Facing these challenges daily made the journey far more meaningful than I had expected.
 >
-> A. c – d – b – e – a  B. d – b – c – e – a  C. d – a – b – e – c  D. b – d – c – a – e
+> A. c – d – b – e – a  
+> B. d – b – c – e – a  
+> C. d – a – b – e – c  
+> D. b – d – c – a – e
 
 ## Đáp án
 

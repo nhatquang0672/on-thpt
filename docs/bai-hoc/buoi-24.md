@@ -63,7 +63,10 @@ Ví dụ: *Plastic bags take years to break down. During this time, **they** pol
 > - d. Lower electricity consumption encourages the adoption of renewable sources like solar panels.
 > - e. A green lifestyle begins with awareness of how personal habits affect the environment.
 >
-> A. d – a – e – b – c  B. e – b – d – a – c  C. a – e – b – d – c  D. b – d – a – e – c
+> A. d – a – e – b – c  
+> B. e – b – d – a – c  
+> C. a – e – b – d – c  
+> D. b – d – a – e – c
 
 **Đáp án: B.** (e) nói chung về lối sống xanh → câu chủ đề. (b) *This awareness* nhắc lại *awareness* của (e). Sau đó là chuỗi ý: giảm dùng năng lượng (b) → điện tiêu thụ thấp hơn (d) → năng lượng sạch (a). (c) nói rộng ra → câu cuối.
 
@@ -75,7 +78,10 @@ Ví dụ: *Plastic bags take years to break down. During this time, **they** pol
 > - d. Strong internal values and a supportive environment remain essential for resisting such pressures and maintaining authentic decision-making.
 > - e. This behavioral shift often stems from an internal conflict between belonging and integrity, creating emotional stress and self-doubt.
 >
-> A. b – e – d – c – a  B. b – d – a – c – e  C. b – c – e – a – d  D. b – a – e – c – d
+> A. b – e – d – c – a  
+> B. b – d – a – c – e  
+> C. b – c – e – a – d  
+> D. b – a – e – c – d
 
 **Đáp án: D.** Cả 4 phương án đều bắt đầu bằng (b), nên chỉ cần xếp 4 câu sau. (a) là ví dụ cụ thể (một học sinh trốn học). (e) *This behavioral shift* (sự thay đổi hành vi này) nhắc lại việc trốn học → đứng sau (a). (c) *Gradually* (dần dần) nói hậu quả lâu dài. (d) *such pressures* và lời khuyên → câu kết.
 
@@ -87,7 +93,10 @@ Ví dụ: *Plastic bags take years to break down. During this time, **they** pol
 > - d. Building on this success, the city is now planning to integrate AI technology into waste management to further enhance sustainability as well.
 > - e. In addition, new regulations were introduced to encourage residents to adopt eco-friendly habits, such as recycling and energy conservation.
 >
-> A. e – b – c – a – d  B. b – c – e – a – d  C. c – b – e – a – d  D. c – a – b – e – d
+> A. e – b – c – a – d  
+> B. b – c – e – a – d  
+> C. c – b – e – a – d  
+> D. c – a – b – e – d
 
 **Đáp án: C.** (c) nêu vấn đề (ô nhiễm, thiếu cây xanh) → câu 1. (b) *these challenges* nhắc lại vấn đề đó → câu 2. (e) *In addition* thêm một giải pháp nữa. (a) *As a result* nêu kết quả. (d) *Building on this success* (dựa trên thành công này) → câu cuối.
 
@@ -119,7 +128,10 @@ Chọn cách sắp xếp đúng để tạo thành đoạn văn hoàn chỉnh (t
 > - d. Therefore, experts advise students to turn off their phones an hour before bed.
 > - e. One main reason is that they use their phones late at night.
 >
-> A. b – e – c – a – d  B. b – e – a – d – c  C. e – b – c – a – d  D. b – a – e – c – d
+> A. b – e – c – a – d  
+> B. b – e – a – d – c  
+> C. e – b – c – a – d  
+> D. b – a – e – c – d
 
 **Câu 2.**
 
@@ -129,7 +141,10 @@ Chọn cách sắp xếp đúng để tạo thành đoạn văn hoàn chỉnh (t
 > - d. In addition, it makes us better at understanding long texts in exams.
 > - e. In short, reading even ten minutes a day can make a big difference.
 >
-> A. b – d – a – c – e  B. b – a – d – c – e  C. a – b – d – c – e  D. b – a – c – d – e
+> A. b – d – a – c – e  
+> B. b – a – d – c – e  
+> C. a – b – d – c – e  
+> D. b – a – c – d – e
 
 **Câu 3.**
 
@@ -139,7 +154,10 @@ Chọn cách sắp xếp đúng để tạo thành đoạn văn hoàn chỉnh (t
 > - d. Every year, people around the world use billions of plastic bags.
 > - e. During this time, they pollute the soil and the sea.
 >
-> A. d – b – e – a – c  B. d – a – b – e – c  C. b – d – e – a – c  D. d – e – b – a – c
+> A. d – b – e – a – c  
+> B. d – a – b – e – c  
+> C. b – d – e – a – c  
+> D. d – e – b – a – c
 
 Luyện thêm: câu "Sắp xếp đoạn văn" (2 câu mỗi đề) trong các đề thi thử số 10, 12, 18 trong `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`.
 

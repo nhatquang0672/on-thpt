@@ -68,25 +68,31 @@ Trạng từ đứng trước tính từ: *a **truly** unique experience*, *a **
 
 ### Ví dụ 1 ([TS2026.04] Sở GD&ĐT Bắc Ninh – mã đề chẵn, câu 1)
 
-> The pressure to succeed early and live a "perfect life" has created a silent (1) __________, which is often overlooked.
+> The pressure to succeed early and live a "perfect life" has created a silent (1) \_\_\_\_\_\_\_\_, which is often overlooked.
 >
-> A. health crisis mental  B. health mental crisis  C. mental health crisis  D. mental crisis health
+> A. health crisis mental  
+> B. health mental crisis  
+> C. mental health crisis  
+> D. mental crisis health
 
 **Đáp án: C.** Danh từ chính là *crisis* (khủng hoảng) → đứng cuối. *mental health* (sức khỏe tinh thần) là cụm quen thuộc đứng trước để bổ nghĩa.
 
 ### Ví dụ 2 (Liên trường THPT Hải Phòng, đề thi thử TN THPT 2026 lần 1, câu 1)
 
-> The SmartMove Electric Scooter is the ideal choice for (1) _______.
+> The SmartMove Electric Scooter is the ideal choice for (1) \_\_\_\_\_\_\_\_.
 >
-> A. city modern life  B. modern city life  C. life city modern  D. life modern city
+> A. city modern life &emsp; B. modern city life &emsp; C. life city modern &emsp; D. life modern city
 
 **Đáp án: B.** Danh từ chính *life* đứng cuối, *city* là danh từ phụ ngay trước nó, tính từ *modern* đứng đầu cụm → *modern city life*.
 
 ### Ví dụ 3 (Sở GD-ĐT Hưng Yên, đề KSCL cuối HK1 năm 2026, câu 9)
 
-> Prepare your school bag the night before and avoid carrying (9) _______ that may slow you down.
+> Prepare your school bag the night before and avoid carrying (9) \_\_\_\_\_\_\_\_ that may slow you down.
 >
-> A. unnecessary items heavy  B. items heavy unnecessary  C. unnecessary heavy items  D. heavy unnecessary items
+> A. unnecessary items heavy  
+> B. items heavy unnecessary  
+> C. unnecessary heavy items  
+> D. heavy unnecessary items
 
 **Đáp án: C.** Danh từ chính *items* đứng cuối → loại A, B. *unnecessary* (không cần thiết) là ý kiến, đánh giá → đứng trước *heavy* (nặng, tính chất vật lý).
 
@@ -110,45 +116,56 @@ Trạng từ đứng trước tính từ: *a **truly** unique experience*, *a **
 
 Tất cả câu dưới đây là tự soạn. Chọn cụm đúng.
 
-1. My uncle has ______.
+**1.** My uncle has \_\_\_\_\_\_\_\_.  
+A. a red big car &emsp; B. a big red car &emsp; C. a car big red &emsp; D. a red car big
 
-   A. a red big car  B. a big red car  C. a car big red  D. a red car big
+**2.** There is \_\_\_\_\_\_\_\_ in the kitchen.  
+A. an old wooden table  
+B. a wooden old table  
+C. an table old wooden  
+D. a old wooden table
 
-2. There is ______ in the kitchen.
+**3.** She is \_\_\_\_\_\_\_\_.  
+A. a beautiful French girl young  
+B. a young beautiful French girl  
+C. a beautiful young French girl  
+D. a French beautiful young girl
 
-   A. an old wooden table  B. a wooden old table  C. an table old wooden  D. a old wooden table
+**4.** My mother works at a \_\_\_\_\_\_\_\_.  
+A. care health centre  
+B. health centre care  
+C. health care centre  
+D. centre health care
 
-3. She is ______.
+**5.** He bought \_\_\_\_\_\_\_\_.  
+A. a very fast car &emsp; B. a fast very car &emsp; C. a car very fast &emsp; D. very a fast car
 
-   A. a beautiful French girl young  B. a young beautiful French girl  C. a beautiful young French girl  D. a French beautiful young girl
+**6.** Don't forget to bring \_\_\_\_\_\_\_\_ when you go camping.  
+A. sleeping a bag &emsp; B. a bag sleeping &emsp; C. a sleeping bag &emsp; D. bag a sleeping
 
-4. My mother works at a ______.
+**7.** I keep my pens in \_\_\_\_\_\_\_\_.  
+A. a plastic small round box  
+B. a small round plastic box  
+C. a round small plastic box  
+D. a small plastic round box
 
-   A. care health centre  B. health centre care  C. health care centre  D. centre health care
+**8.** We stayed in \_\_\_\_\_\_\_\_.  
+A. a lovely little Vietnamese village  
+B. a little lovely Vietnamese village  
+C. a Vietnamese lovely little village  
+D. a lovely Vietnamese little village
 
-5. He bought ______.
+**9.** Let's meet at the \_\_\_\_\_\_\_\_ near my house.  
+A. coffee small friendly shop  
+B. friendly small coffee shop  
+C. small friendly coffee shop  
+D. friendly coffee small shop
 
-   A. a very fast car  B. a fast very car  C. a car very fast  D. very a fast car
-
-6. Don't forget to bring ______ when you go camping.
-
-   A. sleeping a bag  B. a bag sleeping  C. a sleeping bag  D. bag a sleeping
-
-7. I keep my pens in ______.
-
-   A. a plastic small round box  B. a small round plastic box  C. a round small plastic box  D. a small plastic round box
-
-8. We stayed in ______.
-
-   A. a lovely little Vietnamese village  B. a little lovely Vietnamese village  C. a Vietnamese lovely little village  D. a lovely Vietnamese little village
-
-9. Let's meet at the ______ near my house.
-
-   A. coffee small friendly shop  B. friendly small coffee shop  C. small friendly coffee shop  D. friendly coffee small shop
-
-10. The hotel has ______.
-
-    A. a decorated beautifully room  B. a beautifully decorated room  C. a beautiful decorated room  D. a beautifully room decorated
+**10.** The hotel has \_\_\_\_\_\_\_\_.  
+A. a decorated beautifully room  
+B. a beautifully decorated room  
+C. a beautiful decorated room  
+D. a beautifully room decorated
 
 Luyện thêm: tự đặt 5 cụm danh từ có 3 từ về trường học của em (ví dụ: *a large school library*), rồi đổi thứ tự để bạn tìm cụm đúng.
 

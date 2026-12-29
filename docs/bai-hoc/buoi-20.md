@@ -65,25 +65,25 @@ Danh từ không đếm được hay gặp trong tờ rơi: *rubbish, waste, wat
 
 ### Ví dụ 1: Đề tham khảo TN THPT 2025 của Bộ GD&ĐT (bài 1 trong `50 TỜ RƠI - THÔNG BÁO`), câu 7
 
-> Farming with synthetic chemicals has killed insects and (7) _____ animals.
+> Farming with synthetic chemicals has killed insects and (7) \_\_\_\_\_\_\_\_ animals.
 >
-> A. others  B. other  C. the others  D. another
+> A. others &emsp; B. other &emsp; C. the others &emsp; D. another
 
 **Đáp án: B.** Sau chỗ trống là danh từ số nhiều *animals* → *other*. *Others* không đi với danh từ, *another* đi với danh từ số ít.
 
 ### Ví dụ 2: cùng đề, câu 11
 
-> Don't always buy food that comes in cans or plastic packaging. (10) _______ buying a pre-packaged sandwich, make your own! That helps reduce the (11) ______ of rubbish you produce.
+> Don't always buy food that comes in cans or plastic packaging. (10) \_\_\_\_\_\_\_\_ buying a pre-packaged sandwich, make your own! That helps reduce the (11) \_\_\_\_\_\_\_\_ of rubbish you produce.
 >
-> A. number  B. level  C. amount  D. quality
+> A. number &emsp; B. level &emsp; C. amount &emsp; D. quality
 
 **Đáp án: C.** *Rubbish* (rác) là danh từ không đếm được → *the amount of*. *Number* chỉ đi với danh từ số nhiều. (Câu 10 ngay trước có đáp án *Instead of*, vì sau chỗ trống là V-ing *buying*.)
 
 ### Ví dụ 3: Sở GD-ĐT Bắc Ninh, đề thi thử TN THPT 2026 (đề số 11 trong bộ chọn lọc), câu 9
 
-> When you join Home Revolution, you'll be inspired to share ideas, exchange resources, and uplift (9) _______ on their journey toward greener living.
+> When you join Home Revolution, you'll be inspired to share ideas, exchange resources, and uplift (9) \_\_\_\_\_\_\_\_ on their journey toward greener living.
 >
-> A. others  B. other  C. the other  D. another
+> A. others &emsp; B. other &emsp; C. the other &emsp; D. another
 
 **Đáp án: A.** Sau chỗ trống là giới từ *on*, không có danh từ → cần đại từ đứng một mình *others* (những người khác).
 
@@ -110,25 +110,32 @@ Danh từ không đếm được hay gặp trong tờ rơi: *rubbish, waste, wat
 
 > **SAVE WATER AT SCHOOL!**
 >
-> **Facts:** Every day, our school uses a large (1) ______ of water. Some students leave taps running, while (2) ______ forget to report broken pipes.
+> **Facts:** Every day, our school uses a large (1) \_\_\_\_\_\_\_\_ of water. Some students leave taps running, while (2) \_\_\_\_\_\_\_\_ forget to report broken pipes.
 >
 > **What you can do:**
 >
-> - Turn off the tap while you wash your hands. Don't forget (3) ______ it after use!
-> - (4) ______ using a hose, water the school garden with a bucket.
-> - Refill your own bottle. Don't buy (5) ______ plastic bottle.
-> - Join our "Water Heroes" club. We have (6) ______ activities every week.
-> - (7) ______ you are in Grade 10 or Grade 12, you can help.
-> - Small actions can (8) ______ a big difference!
+> - Turn off the tap while you wash your hands. Don't forget (3) \_\_\_\_\_\_\_\_ it after use!
+> - (4) \_\_\_\_\_\_\_\_ using a hose, water the school garden with a bucket.
+> - Refill your own bottle. Don't buy (5) \_\_\_\_\_\_\_\_ plastic bottle.
+> - Join our "Water Heroes" club. We have (6) \_\_\_\_\_\_\_\_ activities every week.
+> - (7) \_\_\_\_\_\_\_\_ you are in Grade 10 or Grade 12, you can help.
+> - Small actions can (8) \_\_\_\_\_\_\_\_ a big difference!
 
-1. A. number  B. amount  C. range  D. many
-2. A. other  B. another  C. others  D. the other
-3. A. turn off  B. turning off  C. to turn off  D. turned off
-4. A. Because of  B. Instead of  C. Although  D. In spite
-5. A. other  B. others  C. many  D. another
-6. A. a few  B. a little  C. much  D. an amount
-7. A. Whether  B. Unless  C. Because  D. Despite
-8. A. do  B. take  C. make  D. have
+**1.** A. number &emsp; B. amount &emsp; C. range &emsp; D. many
+
+**2.** A. other &emsp; B. another &emsp; C. others &emsp; D. the other
+
+**3.** A. turn off &emsp; B. turning off &emsp; C. to turn off &emsp; D. turned off
+
+**4.** A. Because of &emsp; B. Instead of &emsp; C. Although &emsp; D. In spite
+
+**5.** A. other &emsp; B. others &emsp; C. many &emsp; D. another
+
+**6.** A. a few &emsp; B. a little &emsp; C. much &emsp; D. an amount
+
+**7.** A. Whether &emsp; B. Unless &emsp; C. Because &emsp; D. Despite
+
+**8.** A. do &emsp; B. take &emsp; C. make &emsp; D. have
 
 Luyện thêm: làm bài 1–10 trong `50 TỜ RƠI - THÔNG BÁO`, mỗi bài 6 phút. Chấm bằng file `ĐÁP ÁN-.docx` (cùng thư mục). Ghi lại câu sai thuộc nhóm nào ở bảng mục 1.
 

@@ -8,39 +8,59 @@ Nhớ quy trình 4 bước của buổi học: **tìm câu mở đầu** (lời 
 
 ### Dạng 1: Câu này có thể là câu mở đầu không? Trả lời "Có" hoặc "Không"
 
-- **A1.** Yes, I'd love to.
-- **A2.** Hi Mai! How was your weekend?
-- **A3.** Sure, see you at 7.
-- **A4.** Guess what! I passed my driving test.
-- **A5.** Excuse me, where is the library?
-- **A6.** That's a great idea!
+**A1.** Yes, I'd love to.
+
+**A2.** Hi Mai! How was your weekend?
+
+**A3.** Sure, see you at 7.
+
+**A4.** Guess what! I passed my driving test.
+
+**A5.** Excuse me, where is the library?
+
+**A6.** That's a great idea!
 
 ### Dạng 2: Chọn câu đáp lại phù hợp nhất
 
-- **A7.** "I won the school singing contest!"
-  A. I'm sorry to hear that.  B. Congratulations!  C. You're welcome.  D. No, thanks.
-- **A8.** "I failed my maths test."
-  A. Congratulations!  B. That's awesome!  C. I'm sorry to hear that.  D. Yes, please.
-- **A9.** "Thank you for your help."
-  A. You're welcome.  B. I agree.  C. Good luck!  D. Yes, I do.
-- **A10.** "Why don't we go to the cinema tonight?"
-  A. Great idea!  B. You're welcome.  C. I'm sorry to hear that.  D. Congratulations!
-- **A11.** "Would you like some tea?"
-  A. Yes, please.  B. I agree.  C. See you then.  D. Not at all.
-- **A12.** "How does this machine work?"
-  A. Yes, it does.  B. It uses solar energy.  C. Thank you.  D. Good luck!
-- **A13.** "These events are really useful."
-  A. I agree.  B. You're welcome.  C. Yes, please.  D. Excuse me.
+**A7.** "I won the school singing contest!"  
+A. I'm sorry to hear that. &emsp; B. Congratulations! &emsp; C. You're welcome. &emsp; D. No, thanks.
+
+**A8.** "I failed my maths test."  
+A. Congratulations!  
+B. That's awesome!  
+C. I'm sorry to hear that.  
+D. Yes, please.
+
+**A9.** "Thank you for your help."  
+A. You're welcome. &emsp; B. I agree. &emsp; C. Good luck! &emsp; D. Yes, I do.
+
+**A10.** "Why don't we go to the cinema tonight?"  
+A. Great idea! &emsp; B. You're welcome. &emsp; C. I'm sorry to hear that. &emsp; D. Congratulations!
+
+**A11.** "Would you like some tea?"  
+A. Yes, please. &emsp; B. I agree. &emsp; C. See you then. &emsp; D. Not at all.
+
+**A12.** "How does this machine work?"  
+A. Yes, it does. &emsp; B. It uses solar energy. &emsp; C. Thank you. &emsp; D. Good luck!
+
+**A13.** "These events are really useful."  
+A. I agree. &emsp; B. You're welcome. &emsp; C. Yes, please. &emsp; D. Excuse me.
 
 ### Dạng 3: Câu kết, luật xen kẽ và câu mở đầu
 
-- **A14.** Lan: "Let's meet at the school gate at 8 tomorrow." – Tom: "OK. \_\_\_\_"
-  A. See you then!  B. Hi Lan!  C. Excuse me.  D. Guess what!
-- **A15.** Một hội thoại 5 câu: Nam có 3 câu, Hoa có 2 câu. Nam nói những câu số mấy?
-- **A16.** Câu nào đứng **giữa** hội thoại 3 câu dưới đây?
-  a. Mai: Hi Ben! Are you free on Sunday?  b. Mai: Great! Let's go to the zoo.  c. Ben: Yes, I am. Why?
-- **A17.** Câu nào **không thể** đứng đầu một hội thoại?
-  A. Look! It's snowing!  B. Of course, I can help you.  C. Hello, Mr Nam!  D. I've just bought a new bike.
+**A14.** Lan: "Let's meet at the school gate at 8 tomorrow." – Tom: "OK. \_\_\_\_\_\_\_\_"  
+A. See you then! &emsp; B. Hi Lan! &emsp; C. Excuse me. &emsp; D. Guess what!
+
+**A15.** Một hội thoại 5 câu: Nam có 3 câu, Hoa có 2 câu. Nam nói những câu số mấy?
+
+**A16.** Câu nào đứng **giữa** hội thoại 3 câu dưới đây?  
+a. Mai: Hi Ben! Are you free on Sunday?  b. Mai: Great! Let's go to the zoo.  c. Ben: Yes, I am. Why?
+
+**A17.** Câu nào **không thể** đứng đầu một hội thoại?  
+A. Look! It's snowing!  
+B. Of course, I can help you.  
+C. Hello, Mr Nam!  
+D. I've just bought a new bike.
 
 ## Phần B: Dạng đề thi (tự soạn)
 
@@ -54,7 +74,7 @@ Chọn cách sắp xếp đúng (A, B, C hoặc D).
 > - b. Linh: Phong, do you want to come to my birthday party on Saturday?
 > - c. Linh: At 6 p.m. See you there!
 >
-> A. a – b – c  B. b – c – a  C. b – a – c  D. c – a – b
+> A. a – b – c &emsp; B. b – c – a &emsp; C. b – a – c &emsp; D. c – a – b
 
 **B2.**
 
@@ -62,7 +82,7 @@ Chọn cách sắp xếp đúng (A, B, C hoặc D).
 > - b. Mai: Look at my new hat! I bought it at the market yesterday.
 > - c. Mai: Only 100,000 dong. It's cheap, isn't it?
 >
-> A. b – a – c  B. a – b – c  C. c – a – b  D. b – c – a
+> A. b – a – c &emsp; B. a – b – c &emsp; C. c – a – b &emsp; D. b – c – a
 
 **B3.**
 
@@ -70,7 +90,7 @@ Chọn cách sắp xếp đúng (A, B, C hoặc D).
 > - b. Customer: Thank you very much.
 > - c. Customer: Excuse me, where is the shoe department?
 >
-> A. a – c – b  B. c – b – a  C. c – a – b  D. b – a – c
+> A. a – c – b &emsp; B. c – b – a &emsp; C. c – a – b &emsp; D. b – a – c
 
 **B4.**
 
@@ -78,7 +98,7 @@ Chọn cách sắp xếp đúng (A, B, C hoặc D).
 > - b. Lan: I can't go to school today. I have a bad cold.
 > - c. Lan: Thanks, Nam. I'll stay in bed and rest.
 >
-> A. a – b – c  B. b – c – a  C. c – a – b  D. b – a – c
+> A. a – b – c &emsp; B. b – c – a &emsp; C. c – a – b &emsp; D. b – a – c
 
 **B5.**
 
@@ -86,7 +106,7 @@ Chọn cách sắp xếp đúng (A, B, C hoặc D).
 > - b. Ms Hoa: Of course. Here you are.
 > - c. Minh: Excuse me, Ms Hoa. Can I borrow a pen?
 >
-> A. c – a – b  B. b – c – a  C. c – b – a  D. a – b – c
+> A. c – a – b &emsp; B. b – c – a &emsp; C. c – b – a &emsp; D. a – b – c
 
 ### Hội thoại 5 câu (B6–B10)
 
@@ -98,7 +118,10 @@ Chọn cách sắp xếp đúng (A, B, C hoặc D).
 > - d. Hoa: Hi Nam! Do you have any plans for the summer holiday?
 > - e. Hoa: Thanks! I'll ask my parents tonight.
 >
-> A. d – b – a – c – e  B. b – d – a – c – e  C. d – a – b – c – e  D. d – b – c – a – e
+> A. d – b – a – c – e  
+> B. b – d – a – c – e  
+> C. d – a – b – c – e  
+> D. d – b – c – a – e
 
 **B7.**
 
@@ -108,7 +131,10 @@ Chọn cách sắp xếp đúng (A, B, C hoặc D).
 > - d. Tom: Good idea! How about Friday afternoon in the library?
 > - e. Anna: I think so, too. Why don't we study together for the next test?
 >
-> A. c – e – a – d – b  B. c – a – e – d – b  C. a – c – e – d – b  D. c – a – d – e – b
+> A. c – e – a – d – b  
+> B. c – a – e – d – b  
+> C. a – c – e – d – b  
+> D. c – a – d – e – b
 
 **B8.**
 
@@ -118,7 +144,10 @@ Chọn cách sắp xếp đúng (A, B, C hoặc D).
 > - d. Guest: It's David Lee.
 > - e. Guest: Thanks a lot.
 >
-> A. b – d – a – c – e  B. a – b – d – c – e  C. b – a – d – c – e  D. b – a – c – d – e
+> A. b – d – a – c – e  
+> B. a – b – d – c – e  
+> C. b – a – d – c – e  
+> D. b – a – c – d – e
 
 **B9.**
 
@@ -128,7 +157,10 @@ Chọn cách sắp xếp đúng (A, B, C hoặc D).
 > - d. Minh: That's amazing. Your hard work really paid off.
 > - e. Lan: Thanks, Minh. I'm so excited!
 >
-> A. b – c – a – d – e  B. b – a – c – d – e  C. a – b – c – d – e  D. b – a – d – c – e
+> A. b – c – a – d – e  
+> B. b – a – c – d – e  
+> C. a – b – c – d – e  
+> D. b – a – d – c – e
 
 **B10.**
 
@@ -138,7 +170,10 @@ Chọn cách sắp xếp đúng (A, B, C hoặc D).
 > - d. Shop assistant: Here you are. This one is very popular.
 > - e. Shop assistant: It's 150,000 dong. You can pay at the counter.
 >
-> A. b – c – d – a – e  B. c – b – d – a – e  C. b – a – d – c – e  D. b – c – a – d – e
+> A. b – c – d – a – e  
+> B. c – b – d – a – e  
+> C. b – a – d – c – e  
+> D. b – c – a – d – e
 
 ## Phần C: Câu hỏi thật trong đề thi thử
 
@@ -152,7 +187,7 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - b. Linh: My friend volunteers at a shelter for the homeless.
 > - c. Linh: Yes, we go every Sunday to help serve food.
 >
-> A. c – b – a  B. a – c – b  C. b – c – a  D. b – a – c
+> A. c – b – a &emsp; B. a – c – b &emsp; C. b – c – a &emsp; D. b – a – c
 
 **C2.** Đề 9 (Liên trường THPT Bắc Ninh, KSCL 2026), câu 15
 
@@ -160,7 +195,7 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - b. Emma: Have you tried the new city bus app? It tells you exactly when your bus will arrive, and you can pay with your phone!
 > - c. David: That sounds amazing! Technology is changing our city life.
 >
-> A. b – a – c  B. a – b – c  C. b – c – a  D. c – b – a
+> A. b – a – c &emsp; B. a – b – c &emsp; C. b – c – a &emsp; D. c – b – a
 
 **C3.** Đề 10 (Sở GD-ĐT Ninh Bình, thi thử TN THPT 2026), câu 13
 
@@ -168,7 +203,7 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - b. Emma: I love hearing my grandparents' life stories. They faced so many challenges growing up.
 > - c. Emma: Definitely. They taught me to be strong and face my own challenges with confidence.
 >
-> A. b – c – a  B. a – c – b  C. b – a – c  D. c – b – a
+> A. b – c – a &emsp; B. a – c – b &emsp; C. b – a – c &emsp; D. c – b – a
 
 **C4.** Đề 12 (Sở GD-ĐT Phú Thọ, thi thử TN THPT 2026), câu 13
 
@@ -176,7 +211,7 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - b. Anna: Exactly! Music has such a powerful way of lifting our spirits.
 > - c. Ben: That's awesome! I love that song too; it always puts me in a good mood.
 >
-> A. a – c – b  B. a – b – c  C. b – a – c  D. c – b – a
+> A. a – c – b &emsp; B. a – b – c &emsp; C. b – a – c &emsp; D. c – b – a
 
 **C5.** Đề 16 (Liên trường THPT Hải Phòng, thi thử TN THPT 2026), câu 38
 
@@ -184,7 +219,7 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - b. Anna: That sounds exciting! I'd love to learn it too. It seems like a great way to enjoy music and experience different cultures at the same time.
 > - c. Anna: Have you ever tried bamboo dancing? I saw people doing it at the cultural fair yesterday, and it looked really fun.
 >
-> A. c – a – b  B. a – b – c  C. a – c – b  D. c – b – a
+> A. c – a – b &emsp; B. a – b – c &emsp; C. a – c – b &emsp; D. c – b – a
 
 **C6.** Đề 18 (Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026, đề lẻ), câu 17
 
@@ -192,7 +227,7 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - b. Alex: I'm so excited about the upcoming community clean-up event! Have you signed up yet?
 > - c. Emma: Yes, I signed up last week! It feels good to contribute to our neighborhood.
 >
-> A. c – b – a  B. c – a – b  C. b – c – a  D. a – b – c
+> A. c – b – a &emsp; B. c – a – b &emsp; C. b – c – a &emsp; D. a – b – c
 
 **C7.** Đề 19 (Sở GD-ĐT Ninh Bình, thi thử TN THPT 2026), câu 14
 
@@ -200,7 +235,7 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - b. Nam: Hi Mark! I've decided to move to the city next month to start my new life there.
 > - c. Mark: Oh, really? Don't you think the high cost of living and pollution are big problems in urban areas?
 >
-> A. b – c – a  B. a – b – c  C. c – b – a  D. b – a – c
+> A. b – c – a &emsp; B. a – b – c &emsp; C. c – b – a &emsp; D. b – a – c
 
 **C8.** Đề 20 (Sở GD-ĐT Hưng Yên, KSCL HK1 2026, mã đề lẻ 1109), câu 3
 
@@ -208,7 +243,7 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - b. Mark: Go straight ahead, then turn right at the traffic lights. You'll see the bus stop on your left.
 > - c. Linda: Could you tell me how to get to the bus stop?
 >
-> A. a – c – b  B. c – b – a  C. b – c – a  D. c – a – b
+> A. a – c – b &emsp; B. c – b – a &emsp; C. b – c – a &emsp; D. c – a – b
 
 ### Hội thoại 5 câu (C9–C15)
 
@@ -220,7 +255,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Sue: I'm going to use AI-powered tools.
 > - e. Sue: They help automate tasks, provide real-time data analysis, and can assist in making smarter decisions.
 >
-> A. b – d – a – e – c  B. d – b – a – e – c  C. c – e – d – b – a  D. c – b – a – e – d
+> A. b – d – a – e – c  
+> B. d – b – a – e – c  
+> C. c – e – d – b – a  
+> D. c – b – a – e – d
 
 **C10.** Đề 9 (Liên trường THPT Bắc Ninh, KSCL 2026), câu 14
 
@@ -230,7 +268,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Will: I'll do both so I can compare the features and make a smart choice.
 > - e. Will: That sounds good, although I also need strong battery life since I travel a lot.
 >
-> A. c – e – d – a – b  B. e – c – b – a – d  C. b – a – d – e – c  D. c – a – e – b – d
+> A. c – e – d – a – b  
+> B. e – c – b – a – d  
+> C. b – a – d – e – c  
+> D. c – a – e – b – d
 
 **C11.** Đề 10 (Sở GD-ĐT Ninh Bình, thi thử TN THPT 2026), câu 15
 
@@ -240,7 +281,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Mia: Hi Alex! Our cultural exchange trip is coming soon. Are you getting excited?
 > - e. Alex: Absolutely! I can't wait to try local food, visit historical sites, and join daily activities.
 >
-> A. c – d – a – b – e  B. c – a – b – e – d  C. d – e – b – a – c  D. d – e – a – c – b
+> A. c – d – a – b – e  
+> B. c – a – b – e – d  
+> C. d – e – b – a – c  
+> D. d – e – a – c – b
 
 **C12.** Đề 11 (Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026), câu 16
 
@@ -250,7 +294,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Ben: Great idea, and we can bring our digital pets to play there too.
 > - e. Ben: I got a new hover scooter yesterday, and it can fly two meters high.
 >
-> A. b – e – d – c – a  B. c – e – b – a – d  C. e – b – a – c – d  D. e – a – d – b – c
+> A. b – e – d – c – a  
+> B. c – e – b – a – d  
+> C. e – b – a – c – d  
+> D. e – a – d – b – c
 
 **C13.** Đề 12 (Sở GD-ĐT Phú Thọ, thi thử TN THPT 2026), câu 17
 
@@ -260,7 +307,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Ben: Absolutely! How about next Saturday?
 > - e. Anna: That sounds perfect!
 >
-> A. b – a – c – d – e  B. a – c – b – e – d  C. b – c – a – e – d  D. a – b – d – c – e
+> A. b – a – c – d – e  
+> B. a – c – b – e – d  
+> C. b – c – a – e – d  
+> D. a – b – d – c – e
 
 **C14.** Đề 16 (Liên trường THPT Hải Phòng, thi thử TN THPT 2026), câu 40
 
@@ -270,7 +320,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Hana: Yes, in Japan, people always take off their shoes before entering a house. It's a sign of respect and cleanliness.
 > - e. Liam: I've just moved to Japan, and I'm still trying to understand the culture here.
 >
-> A. e – a – d – c – b  B. e – a – d – b – c  C. a – c – d – e – b  D. e – b – a – d – c
+> A. e – a – d – c – b  
+> B. e – a – d – b – c  
+> C. a – c – d – e – b  
+> D. e – b – a – d – c
 
 **C15.** Đề 20 (Sở GD-ĐT Hưng Yên, KSCL HK1 2026, mã đề lẻ 1109), câu 2
 
@@ -280,7 +333,10 @@ Các câu dưới đây chép nguyên văn từ bộ đề thi thử chọn lọ
 > - d. Emma: I agree. Free time is important for our mental health.
 > - e. Jack: I enjoy cooking at home and trying out new recipes.
 >
-> A. c – a – e – b – d  B. e – a – c – b – d  C. c – e – a – b – d  D. a – c – e – b – d
+> A. c – a – e – b – d  
+> B. e – a – c – b – d  
+> C. c – e – a – b – d  
+> D. a – c – e – b – d
 
 ## Đáp án
 

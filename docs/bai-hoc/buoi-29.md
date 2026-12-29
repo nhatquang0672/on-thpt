@@ -55,8 +55,8 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 
 > Violent online content is now "unavoidable" for children in the UK. Research from the media watchdog has found that many kids are first exposed to **it** when they are still in primary school.
 >
-> The word "it" in paragraph 1 refers to _______ .
-> A. primary school  B. violent online content  C. research  D. the media
+> The word "it" in paragraph 1 refers to \_\_\_\_\_\_\_\_ .
+> A. primary school &emsp; B. violent online content &emsp; C. research &emsp; D. the media
 
 **Đáp án: B.** Đi ngược lên câu trước: danh từ số ít chính là *violent online content*. Thay thử: "trẻ em tiếp xúc với *nội dung bạo lực trên mạng* khi còn học tiểu học" → hợp nghĩa.
 
@@ -64,8 +64,8 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 
 > The results showed that biculturals were promoted more quickly and enjoyed stronger **reputations** among colleagues.
 >
-> The word "reputations" in paragraph 3 could be best replaced by _______ .
-> A. positions  B. awards  C. achievements  D. status
+> The word "reputations" in paragraph 3 could be best replaced by \_\_\_\_\_\_\_\_ .
+> A. positions &emsp; B. awards &emsp; C. achievements &emsp; D. status
 
 **Đáp án: D.** *reputation* = danh tiếng, uy tín trong mắt người khác (*among colleagues*). Gần nhất là *status* (địa vị, vị thế). *Positions* là chức vụ, *awards* là giải thưởng, không hợp nghĩa.
 
@@ -73,8 +73,8 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 
 > It is unacceptable that algorithms are continuing to push out harmful content that we know can have **pernicious** mental and emotional consequences for young people.
 >
-> The word "pernicious" in paragraph 2 is OPPOSITE in meaning to _______ .
-> A. beneficial  B. extensive  C. fascinating  D. supportive
+> The word "pernicious" in paragraph 2 is OPPOSITE in meaning to \_\_\_\_\_\_\_\_ .
+> A. beneficial &emsp; B. extensive &emsp; C. fascinating &emsp; D. supportive
 
 **Đáp án: A.** Dù không biết *pernicious*, câu có *harmful content* và *unacceptable*, nên đây là hậu quả **xấu** (có hại). Trái nghĩa với "có hại" là *beneficial* (có lợi).
 
@@ -104,18 +104,26 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 >
 > (2) Some schools have found a simple solution. **They** ask students to put their phones in a box before class. At first, many students complained about the rule. Later, most of them agreed that **it** helped them focus. A teacher in Da Nang said, "My students are more **attentive** now. They listen carefully and ask more questions."
 
-1. The word "them" in paragraph 1 refers to _______.
-   A. teenagers  B. phones  C. friends  D. videos
-2. The phrase "this habit" in paragraph 1 refers to _______.
-   A. chatting with friends  B. spending hours on phones  C. studying  D. warning doctors
-3. The word "They" in paragraph 2 refers to _______.
-   A. students  B. phones  C. some schools  D. boxes
-4. The word "it" in paragraph 2 refers to _______.
-   A. the rule  B. the box  C. class  D. the phone
-5. The word "harmful" in paragraph 1 is OPPOSITE in meaning to _______.
-   A. dangerous  B. useful  C. tiring  D. boring
-6. The word "attentive" in paragraph 2 could be best replaced by _______.
-   A. careless  B. focused  C. tired  D. noisy
+**1.** The word "them" in paragraph 1 refers to \_\_\_\_\_\_\_\_.  
+A. teenagers &emsp; B. phones &emsp; C. friends &emsp; D. videos
+
+**2.** The phrase "this habit" in paragraph 1 refers to \_\_\_\_\_\_\_\_.  
+A. chatting with friends  
+B. spending hours on phones  
+C. studying  
+D. warning doctors
+
+**3.** The word "They" in paragraph 2 refers to \_\_\_\_\_\_\_\_.  
+A. students &emsp; B. phones &emsp; C. some schools &emsp; D. boxes
+
+**4.** The word "it" in paragraph 2 refers to \_\_\_\_\_\_\_\_.  
+A. the rule &emsp; B. the box &emsp; C. class &emsp; D. the phone
+
+**5.** The word "harmful" in paragraph 1 is OPPOSITE in meaning to \_\_\_\_\_\_\_\_.  
+A. dangerous &emsp; B. useful &emsp; C. tiring &emsp; D. boring
+
+**6.** The word "attentive" in paragraph 2 could be best replaced by \_\_\_\_\_\_\_\_.  
+A. careless &emsp; B. focused &emsp; C. tired &emsp; D. noisy
 
 ## Đáp án
 

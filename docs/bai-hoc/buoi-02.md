@@ -83,17 +83,17 @@ Dùng khi người nghe biết đang nói cái nào:
 
 ### Ví dụ 1 (Liên trường THPT Bắc Ninh, đề KSCL khối 12 lần 1 năm học 2025–2026, câu 14)
 
-> The other option is to make your own meals, which helps reduce (14) ____________ amount of rubbish you produce and saves you money.
+> The other option is to make your own meals, which helps reduce (14) \_\_\_\_\_\_\_\_ amount of rubbish you produce and saves you money.
 >
-> A. an  B. No article  C. the  D. a
+> A. an &emsp; B. No article &emsp; C. the &emsp; D. a
 
 **Đáp án: C.** *amount* được xác định bởi cụm phía sau *of rubbish you produce* (lượng rác **mà bạn tạo ra**), nên dùng *the*. *a amount* sai vì *amount* bắt đầu bằng nguyên âm; *an amount* không hợp vì lượng rác ở đây đã xác định.
 
 ### Ví dụ 2 (Sở GD-ĐT Ninh Bình, đề thi thử TN THPT 2026, đề 19 trong bộ đề chọn lọc, câu 2)
 
-> They use basic equipment and must operate with a limited (2) ________ of water.
+> They use basic equipment and must operate with a limited (2) \_\_\_\_\_\_\_\_ of water.
 >
-> A. amount  B. range  C. multitude  D. variety
+> A. amount &emsp; B. range &emsp; C. multitude &emsp; D. variety
 
 **Đáp án: A.** *water* là danh từ không đếm được, nên đi với *amount of*. *range, multitude, variety* đi với danh từ số nhiều. Để ý cả *equipment* trong câu: không có *-s*, vì cũng không đếm được.
 
@@ -116,45 +116,35 @@ Dùng khi người nghe biết đang nói cái nào:
 
 Tất cả câu dưới đây là tự soạn.
 
-1. I need some ______ about the course.
+**1.** I need some \_\_\_\_\_\_\_\_ about the course.  
+A. informations &emsp; B. information &emsp; C. an information &emsp; D. a information
 
-   A. informations  B. information  C. an information  D. a information
+**2.** There are three \_\_\_\_\_\_\_\_ in the room.  
+A. child &emsp; B. childs &emsp; C. children &emsp; D. childrens
 
-2. There are three ______ in the room.
+**3.** She is \_\_\_\_\_\_\_\_ honest girl.  
+A. a &emsp; B. an &emsp; C. the &emsp; D. Ø (không mạo từ)
 
-   A. child  B. childs  C. children  D. childrens
+**4.** He studies at \_\_\_\_\_\_\_\_ university in Hanoi.  
+A. a &emsp; B. an &emsp; C. Ø &emsp; D. these
 
-3. She is ______ honest girl.
+**5.** \_\_\_\_\_\_\_\_ sun rises in the east.  
+A. A &emsp; B. An &emsp; C. The &emsp; D. Ø
 
-   A. a  B. an  C. the  D. Ø (không mạo từ)
+**6.** My father gave me some good \_\_\_\_\_\_\_\_.  
+A. advice &emsp; B. advices &emsp; C. an advice &emsp; D. a advice
 
-4. He studies at ______ university in Hanoi.
+**7.** I bought a book and a pen yesterday. \_\_\_\_\_\_\_\_ book is very interesting.  
+A. A &emsp; B. An &emsp; C. The &emsp; D. Ø
 
-   A. a  B. an  C. Ø  D. these
+**8.** The new gym has modern \_\_\_\_\_\_\_\_.  
+A. equipments &emsp; B. an equipment &emsp; C. equipment &emsp; D. a equipment
 
-5. ______ sun rises in the east.
+**9.** Two \_\_\_\_\_\_\_\_ were running in the kitchen.  
+A. mouse &emsp; B. mice &emsp; C. mouses &emsp; D. mices
 
-   A. A  B. An  C. The  D. Ø
-
-6. My father gave me some good ______.
-
-   A. advice  B. advices  C. an advice  D. a advice
-
-7. I bought a book and a pen yesterday. ______ book is very interesting.
-
-   A. A  B. An  C. The  D. Ø
-
-8. The new gym has modern ______.
-
-   A. equipments  B. an equipment  C. equipment  D. a equipment
-
-9. Two ______ were running in the kitchen.
-
-   A. mouse  B. mice  C. mouses  D. mices
-
-10. I usually have ______ breakfast at 6:30.
-
-    A. a  B. an  C. the  D. Ø
+**10.** I usually have \_\_\_\_\_\_\_\_ breakfast at 6:30.  
+A. a &emsp; B. an &emsp; C. the &emsp; D. Ø
 
 ## Đáp án
 

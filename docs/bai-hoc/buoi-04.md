@@ -6,7 +6,7 @@
 
 - Chọn đúng cụm chỉ lượng theo loại danh từ: *number, amount, deal, range, variety, plenty*.
 - Phân biệt *a number of* và *the number of*, chia đúng động từ phía sau.
-- Làm nhanh dạng "chọn một danh từ điền vào *a wide ___ of*" ở khối tờ rơi.
+- Làm nhanh dạng "chọn một danh từ điền vào *a wide \_\_\_\_\_\_\_\_ of*" ở khối tờ rơi.
 
 ## Kiến thức cần nhớ
 
@@ -58,25 +58,25 @@ Tính từ đi kèm hay gặp: *a **wide** range / variety*, *a **large / great*
 
 ### Ví dụ 1 ([TS2026.04] Sở GD&ĐT Bắc Ninh – mã đề chẵn, câu 9)
 
-> For example, the (9) __________ of social media users has dramatically increased over the past decade, with platforms like Facebook and Instagram leading the way.
+> For example, the (9) \_\_\_\_\_\_\_\_ of social media users has dramatically increased over the past decade, with platforms like Facebook and Instagram leading the way.
 >
-> A. portion  B. item  C. amount  D. number
+> A. portion &emsp; B. item &emsp; C. amount &emsp; D. number
 
 **Đáp án: D.** *social media users* là danh từ số nhiều → *the number of* (số lượng). Để ý động từ *has increased* chia số ít, đúng quy tắc *the number of* + động từ số ít. *amount* chỉ đi với danh từ không đếm được.
 
 ### Ví dụ 2 (Sở GD-ĐT Bắc Ninh, đề thi thử TN THPT 2026, mã đề 1147, câu 12)
 
-> (12) ________ exciting themed parties every night.
+> (12) \_\_\_\_\_\_\_\_ exciting themed parties every night.
 >
-> A. A wide variety of  B. A great deal of  C. A large amount of  D. A high degree of
+> A. A wide variety of &emsp; B. A great deal of &emsp; C. A large amount of &emsp; D. A high degree of
 
 **Đáp án: A.** *parties* là danh từ số nhiều → *A wide variety of*. Ba cụm còn lại đi với danh từ không đếm được.
 
 ### Ví dụ 3 (Cụm 8 trường THPT Hải Phòng, đề thi thử TN THPT 2026 lần 1, câu 12)
 
-> Finally, don't forget to drink lots of water and stay active with (12) _______ of exercise.
+> Finally, don't forget to drink lots of water and stay active with (12) \_\_\_\_\_\_\_\_ of exercise.
 >
-> A. number  B. level  C. amount  D. plenty
+> A. number &emsp; B. level &emsp; C. amount &emsp; D. plenty
 
 **Đáp án: D.** *exercise* (sự tập thể dục) ở đây không đếm được. *plenty of* không cần mạo từ và đi được với danh từ không đếm được. *amount* phải có *a/an/the* phía trước (*an amount of*), *number* đi với số nhiều.
 
@@ -100,45 +100,35 @@ Tính từ đi kèm hay gặp: *a **wide** range / variety*, *a **large / great*
 
 Tất cả câu dưới đây là tự soạn.
 
-1. ______ students in my class has increased this year.
+**1.** \_\_\_\_\_\_\_\_ students in my class has increased this year.  
+A. A number of &emsp; B. The number of &emsp; C. A great deal of &emsp; D. A large amount of
 
-   A. A number of  B. The number of  C. A great deal of  D. A large amount of
+**2.** A number of people \_\_\_\_\_\_\_\_ waiting outside the cinema.  
+A. is &emsp; B. are &emsp; C. was &emsp; D. has
 
-2. A number of people ______ waiting outside the cinema.
+**3.** She spent a great deal of \_\_\_\_\_\_\_\_ on the project.  
+A. times &emsp; B. hours &emsp; C. time &emsp; D. days
 
-   A. is  B. are  C. was  D. has
+**4.** The shop sells a wide \_\_\_\_\_\_\_\_ of shoes.  
+A. amount &emsp; B. deal &emsp; C. variety &emsp; D. level
 
-3. She spent a great deal of ______ on the project.
+**5.** There is \_\_\_\_\_\_\_\_ food in the fridge, so don't buy more.  
+A. plenty of &emsp; B. a number of &emsp; C. many &emsp; D. a few
 
-   A. times  B. hours  C. time  D. days
+**6.** A large amount of water \_\_\_\_\_\_\_\_ wasted every day.  
+A. are &emsp; B. were &emsp; C. is &emsp; D. have been
 
-4. The shop sells a wide ______ of shoes.
+**7.** \_\_\_\_\_\_\_\_ visitors come to Ha Long Bay every year.  
+A. A large number of &emsp; B. A great deal of &emsp; C. A large amount of &emsp; D. Much
 
-   A. amount  B. deal  C. variety  D. level
+**8.** The majority of students \_\_\_\_\_\_\_\_ the new timetable.  
+A. likes &emsp; B. like &emsp; C. liking &emsp; D. is liking
 
-5. There is ______ food in the fridge, so don't buy more.
+**9.** The number of cars in the city \_\_\_\_\_\_\_\_ grown quickly.  
+A. have &emsp; B. has &emsp; C. are &emsp; D. were
 
-   A. plenty of  B. a number of  C. many  D. a few
-
-6. A large amount of water ______ wasted every day.
-
-   A. are  B. were  C. is  D. have been
-
-7. ______ visitors come to Ha Long Bay every year.
-
-   A. A large number of  B. A great deal of  C. A large amount of  D. Much
-
-8. The majority of students ______ the new timetable.
-
-   A. likes  B. like  C. liking  D. is liking
-
-9. The number of cars in the city ______ grown quickly.
-
-   A. have  B. has  C. are  D. were
-
-10. Our school has received a large ______ of money from local businesses.
-
-    A. number  B. amount  C. range  D. variety
+**10.** Our school has received a large \_\_\_\_\_\_\_\_ of money from local businesses.  
+A. number &emsp; B. amount &emsp; C. range &emsp; D. variety
 
 Luyện thêm: trộn lại 10 câu bài tập buổi 3 với 10 câu trên; làm các câu *number / amount* trong file `50 TỜ RƠI - THÔNG BÁO` (Exercise 1 câu 11, Exercise 4 câu 8).
 

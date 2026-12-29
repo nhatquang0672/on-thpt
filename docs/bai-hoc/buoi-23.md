@@ -79,7 +79,10 @@ Lưu ý: *look forward to* + **V-ing** hoặc danh từ: *I look forward to hear
 > Best regards,
 > Jordan Smith
 >
-> A. c – a – b – d – e  B. d – a – e – c – b  C. a – e – c – d – b  D. e – a – d – c – b
+> A. c – a – b – d – e  
+> B. d – a – e – c – b  
+> C. a – e – c – d – b  
+> D. e – a – d – c – b
 
 **Đáp án: B.** Câu (d) có *I hope you are doing well. I am writing to…* → câu 1. Câu (b) có *Looking forward to…* → câu cuối. Chỉ B bắt đầu bằng d và kết thúc bằng b.
 
@@ -98,7 +101,10 @@ Lưu ý: *look forward to* + **V-ing** hoặc danh từ: *I look forward to hear
 > Yours faithfully,
 > Emily Jones
 >
-> A. c – d – e – a – b  B. c – e – d – a – b  C. c – d – a – b – e  D. c – e – a – b – d
+> A. c – d – e – a – b  
+> B. c – e – d – a – b  
+> C. c – d – a – b – e  
+> D. c – e – a – b – d
 
 **Đáp án: B.** (c) *I am writing to…* là câu 1. Sau đó giới thiệu bản thân (e: tuổi, trường). Kể kinh nghiệm (d), rồi (a) có *also* → kinh nghiệm **thêm**, phải đứng sau (d). Cuối cùng (b) tự nhận xét và nói mong muốn.
 
@@ -115,7 +121,10 @@ Lưu ý: *look forward to* + **V-ing** hoặc danh từ: *I look forward to hear
 > Yours sincerely,
 > The History Club
 >
-> A. c – a – d – b – e  B. c – b – e – d – a  C. b – e – c – a – d  D. e – b – c – d – a
+> A. c – a – d – b – e  
+> B. c – b – e – d – a  
+> C. b – e – c – a – d  
+> D. e – b – c – d – a
 
 **Đáp án: B.** (c) *We would like to introduce…* giới thiệu Dr. Le → câu 1. (b) *This remarkable man* thay cho Dr. Le → ngay sau (c). (e) nhận xét về câu chuyện, (d) và (a) là lời khuyên, đề nghị cho học sinh.
 
@@ -152,7 +161,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh (tự 
 > Yours sincerely,
 > Mai Anh
 >
-> A. b – d – a – e – c  B. d – b – a – e – c  C. b – a – d – c – e  D. b – e – a – d – c
+> A. b – d – a – e – c  
+> B. d – b – a – e – c  
+> C. b – a – d – c – e  
+> D. b – e – a – d – c
 
 **Câu 2.**
 
@@ -167,7 +179,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh (tự 
 > Best wishes,
 > Nam
 >
-> A. a – d – e – c – b  B. d – a – e – c – b  C. d – e – a – c – b  D. d – a – c – e – b
+> A. a – d – e – c – b  
+> B. d – a – e – c – b  
+> C. d – e – a – c – b  
+> D. d – a – c – e – b
 
 **Câu 3.**
 
@@ -182,7 +197,10 @@ Chọn cách sắp xếp đúng để tạo thành lá thư hoàn chỉnh (tự 
 > Yours faithfully,
 > Tran Minh
 >
-> A. b – a – d – e – c  B. d – b – a – e – c  C. b – d – a – e – c  D. b – d – e – c – a
+> A. b – a – d – e – c  
+> B. d – b – a – e – c  
+> C. b – d – a – e – c  
+> D. b – d – e – c – a
 
 Luyện thêm: câu "Sắp xếp lá thư" trong các đề thi thử số 9 (câu 16), 10 (câu 14), 12 (câu 16) trong `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`. Để dành đề 17 và 21 cho buổi 25.
 

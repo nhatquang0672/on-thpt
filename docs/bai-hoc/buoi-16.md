@@ -90,7 +90,7 @@ Nguồn: lời giải có nhãn "Kiến thức: Cụm động từ" và "Cụm t
 
 ### Ví dụ 1: Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 11), câu 5
 
-> Don't (5) \_\_\_ this fantastic opportunity to learn more about maintaining a healthy lifestyle and connect with health experts in a relaxed environment.
+> Don't (5) \_\_\_\_\_\_\_\_ this fantastic opportunity to learn more about maintaining a healthy lifestyle and connect with health experts in a relaxed environment.
 >
 > A. put up with
 > B. miss out on
@@ -101,7 +101,7 @@ Nguồn: lời giải có nhãn "Kiến thức: Cụm động từ" và "Cụm t
 
 ### Ví dụ 2: Sở GD&ĐT Bắc Ninh (mã đề chẵn, TS2026.04) (bộ đề chọn lọc, đề 1), câu 5
 
-> We aim (4) \_\_\_ the root of early burnout, why society continues to (5) \_\_\_ pressure on young people, and how you can create a healthier, slower life.
+> We aim (4) \_\_\_\_\_\_\_\_ the root of early burnout, why society continues to (5) \_\_\_\_\_\_\_\_ pressure on young people, and how you can create a healthier, slower life.
 >
 > A. set
 > B. put
@@ -112,7 +112,7 @@ Nguồn: lời giải có nhãn "Kiến thức: Cụm động từ" và "Cụm t
 
 ### Ví dụ 3: Cụm 8 trường THPT Hải Phòng, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 21), câu 5
 
-> Nick's dynamic and engaging approach has (5) \_\_\_ a lasting impact on audiences of all ages and backgrounds.
+> Nick's dynamic and engaging approach has (5) \_\_\_\_\_\_\_\_ a lasting impact on audiences of all ages and backgrounds.
 >
 > A. made
 > B. put
@@ -142,26 +142,35 @@ Nguồn: lời giải có nhãn "Kiến thức: Cụm động từ" và "Cụm t
 
 Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
 
-1. Please \_\_\_ the lights when you leave the room.
-   A. turn off  B. turn up  C. take up  D. put up
-2. I need to \_\_\_ what time the bus leaves.
-   A. carry out  B. find out  C. point out  D. hand out
-3. Students must \_\_\_ their essays before Friday.
-   A. hand in  B. hand out  C. check in  D. give up
-4. Good teachers can \_\_\_ a big difference in students' lives.
-   A. do  B. take  C. make  D. have
-5. Please \_\_\_ attention to the safety instructions.
-   A. make  B. pay  C. take  D. put
-6. The meeting was \_\_\_ until next week because of the storm.
-   A. put off  B. put up  C. taken on  D. gone over
-7. Our grandparents \_\_\_ these old stories to us.
-   A. passed away  B. passed down  C. passed out  D. took up
-8. Many students \_\_\_ part in the school festival every year.
-   A. make  B. do  C. take  D. pay
-9. It took her a long time to \_\_\_ her illness.
-   A. get over  B. look for  C. keep up  D. bring up
-10. You should do exercise regularly. It's good for you in the long \_\_\_.
-    A. way  B. run  C. time  D. road
+**1.** Please \_\_\_\_\_\_\_\_ the lights when you leave the room.  
+A. turn off &emsp; B. turn up &emsp; C. take up &emsp; D. put up
+
+**2.** I need to \_\_\_\_\_\_\_\_ what time the bus leaves.  
+A. carry out &emsp; B. find out &emsp; C. point out &emsp; D. hand out
+
+**3.** Students must \_\_\_\_\_\_\_\_ their essays before Friday.  
+A. hand in &emsp; B. hand out &emsp; C. check in &emsp; D. give up
+
+**4.** Good teachers can \_\_\_\_\_\_\_\_ a big difference in students' lives.  
+A. do &emsp; B. take &emsp; C. make &emsp; D. have
+
+**5.** Please \_\_\_\_\_\_\_\_ attention to the safety instructions.  
+A. make &emsp; B. pay &emsp; C. take &emsp; D. put
+
+**6.** The meeting was \_\_\_\_\_\_\_\_ until next week because of the storm.  
+A. put off &emsp; B. put up &emsp; C. taken on &emsp; D. gone over
+
+**7.** Our grandparents \_\_\_\_\_\_\_\_ these old stories to us.  
+A. passed away &emsp; B. passed down &emsp; C. passed out &emsp; D. took up
+
+**8.** Many students \_\_\_\_\_\_\_\_ part in the school festival every year.  
+A. make &emsp; B. do &emsp; C. take &emsp; D. pay
+
+**9.** It took her a long time to \_\_\_\_\_\_\_\_ her illness.  
+A. get over &emsp; B. look for &emsp; C. keep up &emsp; D. bring up
+
+**10.** You should do exercise regularly. It's good for you in the long \_\_\_\_\_\_\_\_.  
+A. way &emsp; B. run &emsp; C. time &emsp; D. road
 
 Luyện thêm câu thật trong bộ `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`: làm lại các câu ở cột "Đề, câu" của hai bảng trên (bản HS để làm, bản GV để chữa).
 

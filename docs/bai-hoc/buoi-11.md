@@ -76,7 +76,7 @@ Thấy **be (is/are/was/were/been/be) + V3** → hiểu là "được/bị".
 
 ### Ví dụ 1: Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 năm 2026 (bộ đề chọn lọc, đề 17), câu 4
 
-> Every story shared on stage is carefully (4) \_\_\_ to remind audiences that success means more than wealth or power.
+> Every story shared on stage is carefully (4) \_\_\_\_\_\_\_\_ to remind audiences that success means more than wealth or power.
 >
 > A. to select
 > B. selecting
@@ -87,7 +87,7 @@ Thấy **be (is/are/was/were/been/be) + V3** → hiểu là "được/bị".
 
 ### Ví dụ 2: Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 năm 2026, mã đề lẻ 1109 (bộ đề chọn lọc, đề 20), câu 25
 
-> The announcement (25) \_\_\_ on Wednesday during the UN cultural body's assembly in Delhi.
+> The announcement (25) \_\_\_\_\_\_\_\_ on Wednesday during the UN cultural body's assembly in Delhi.
 >
 > A. made
 > B. making
@@ -98,7 +98,7 @@ Thấy **be (is/are/was/were/been/be) + V3** → hiểu là "được/bị".
 
 ### Ví dụ 3: Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 11), câu 6
 
-> Up to now, all the preparations (6) \_\_\_ !
+> Up to now, all the preparations (6) \_\_\_\_\_\_\_\_ !
 >
 > A. will be made
 > B. have been made
@@ -129,26 +129,35 @@ Thấy **be (is/are/was/were/been/be) + V3** → hiểu là "được/bị".
 
 Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
 
-1. English \_\_\_ in many countries.
-   A. speaks  B. is spoken  C. is speaking  D. spoke
-2. This bridge \_\_\_ in 2005.
-   A. built  B. is built  C. was built  D. has built
-3. The winners \_\_\_ next Friday.
-   A. will announce  B. will be announced  C. are announcing  D. announced
-4. Many trees \_\_\_ in our school since last year.
-   A. have been planted  B. were planted  C. plant  D. are planting
-5. The concert tickets \_\_\_ online only.
-   A. sell  B. are sold  C. selling  D. is sold
-6. All rooms must \_\_\_ before 10 a.m.
-   A. clean  B. cleaned  C. be cleaned  D. be cleaning
-7. The products are \_\_\_ by our experts.
-   A. design  B. designing  C. designs  D. designed
-8. The letters \_\_\_ to all students last week.
-   A. was sent  B. were sent  C. are sent  D. sent
-9. Our team \_\_\_ a new project by the manager. It will start in May.
-   A. has been given  B. has given  C. giving  D. gives
-10. Visitors \_\_\_ to arrive early to get a good seat.
-    A. encourage  B. are encouraging  C. are encouraged  D. encouraged
+**1.** English \_\_\_\_\_\_\_\_ in many countries.  
+A. speaks &emsp; B. is spoken &emsp; C. is speaking &emsp; D. spoke
+
+**2.** This bridge \_\_\_\_\_\_\_\_ in 2005.  
+A. built &emsp; B. is built &emsp; C. was built &emsp; D. has built
+
+**3.** The winners \_\_\_\_\_\_\_\_ next Friday.  
+A. will announce &emsp; B. will be announced &emsp; C. are announcing &emsp; D. announced
+
+**4.** Many trees \_\_\_\_\_\_\_\_ in our school since last year.  
+A. have been planted &emsp; B. were planted &emsp; C. plant &emsp; D. are planting
+
+**5.** The concert tickets \_\_\_\_\_\_\_\_ online only.  
+A. sell &emsp; B. are sold &emsp; C. selling &emsp; D. is sold
+
+**6.** All rooms must \_\_\_\_\_\_\_\_ before 10 a.m.  
+A. clean &emsp; B. cleaned &emsp; C. be cleaned &emsp; D. be cleaning
+
+**7.** The products are \_\_\_\_\_\_\_\_ by our experts.  
+A. design &emsp; B. designing &emsp; C. designs &emsp; D. designed
+
+**8.** The letters \_\_\_\_\_\_\_\_ to all students last week.  
+A. was sent &emsp; B. were sent &emsp; C. are sent &emsp; D. sent
+
+**9.** Our team \_\_\_\_\_\_\_\_ a new project by the manager. It will start in May.  
+A. has been given &emsp; B. has given &emsp; C. giving &emsp; D. gives
+
+**10.** Visitors \_\_\_\_\_\_\_\_ to arrive early to get a good seat.  
+A. encourage &emsp; B. are encouraging &emsp; C. are encouraged &emsp; D. encouraged
 
 Luyện thêm theo outline: đọc lại các bài quảng cáo câu 1–6 của đề 17 và đề 20 (Sở GD-ĐT Hưng Yên) trong bộ `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`, gạch chân mọi cụm *be + V3*.
 

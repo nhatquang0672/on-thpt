@@ -73,7 +73,7 @@
 
 ### Ví dụ 1: Sở GD&ĐT Bắc Ninh (mã đề chẵn, TS2026.04) (bộ đề chọn lọc, đề 1), câu 2
 
-> They struggle to rest, feel dissatisfied (2) \_\_\_ what they've achieved, and are often (3) \_\_\_ when comparing themselves to others.
+> They struggle to rest, feel dissatisfied (2) \_\_\_\_\_\_\_\_ what they've achieved, and are often (3) \_\_\_\_\_\_\_\_ when comparing themselves to others.
 >
 > A. for
 > B. about
@@ -84,7 +84,7 @@
 
 ### Ví dụ 2: Cụm 8 trường THPT Hải Phòng, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 21), câu 4
 
-> He has spoken to millions of people around the globe, spreading messages of hope, and the courage to turn obstacles (4) \_\_\_ opportunities.
+> He has spoken to millions of people around the globe, spreading messages of hope, and the courage to turn obstacles (4) \_\_\_\_\_\_\_\_ opportunities.
 >
 > A. for
 > B. with
@@ -95,7 +95,7 @@
 
 ### Ví dụ 3: Cụm 8 trường THPT Hải Phòng, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 21), câu 10
 
-> But, now I try to eat brown bread and rice (10) \_\_\_ white.
+> But, now I try to eat brown bread and rice (10) \_\_\_\_\_\_\_\_ white.
 >
 > A. instead of
 > B. on account of
@@ -126,26 +126,35 @@
 
 Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
 
-1. The class starts \_\_\_ 7 a.m.
-   A. in  B. on  C. at  D. by
-2. We will have a party \_\_\_ Saturday evening.
-   A. in  B. on  C. at  D. for
-3. My brother is very good \_\_\_ maths.
-   A. in  B. on  C. at  D. with
-4. Who is responsible \_\_\_ cleaning the classroom today?
-   A. of  B. for  C. with  D. to
-5. You can contact us \_\_\_ `help@shop.com`.
-   A. in  B. on  C. at  D. to
-6. Your success depends \_\_\_ how hard you work.
-   A. in  B. of  C. at  D. on
-7. \_\_\_ the heavy rain, the football match was cancelled.
-   A. Because  B. Because of  C. Although  D. Instead of
-8. Let's walk to school \_\_\_ taking the bus.
-   A. instead of  B. because of  C. according to  D. in addition to
-9. The workshop will help you turn your ideas \_\_\_ real products.
-   A. into  B. with  C. for  D. at
-10. She is interested \_\_\_ joining the English club.
-    A. on  B. in  C. at  D. for
+**1.** The class starts \_\_\_\_\_\_\_\_ 7 a.m.  
+A. in &emsp; B. on &emsp; C. at &emsp; D. by
+
+**2.** We will have a party \_\_\_\_\_\_\_\_ Saturday evening.  
+A. in &emsp; B. on &emsp; C. at &emsp; D. for
+
+**3.** My brother is very good \_\_\_\_\_\_\_\_ maths.  
+A. in &emsp; B. on &emsp; C. at &emsp; D. with
+
+**4.** Who is responsible \_\_\_\_\_\_\_\_ cleaning the classroom today?  
+A. of &emsp; B. for &emsp; C. with &emsp; D. to
+
+**5.** You can contact us \_\_\_\_\_\_\_\_ `help@shop.com`.  
+A. in &emsp; B. on &emsp; C. at &emsp; D. to
+
+**6.** Your success depends \_\_\_\_\_\_\_\_ how hard you work.  
+A. in &emsp; B. of &emsp; C. at &emsp; D. on
+
+**7.** \_\_\_\_\_\_\_\_ the heavy rain, the football match was cancelled.  
+A. Because &emsp; B. Because of &emsp; C. Although &emsp; D. Instead of
+
+**8.** Let's walk to school \_\_\_\_\_\_\_\_ taking the bus.  
+A. instead of &emsp; B. because of &emsp; C. according to &emsp; D. in addition to
+
+**9.** The workshop will help you turn your ideas \_\_\_\_\_\_\_\_ real products.  
+A. into &emsp; B. with &emsp; C. for &emsp; D. at
+
+**10.** She is interested \_\_\_\_\_\_\_\_ joining the English club.  
+A. on &emsp; B. in &emsp; C. at &emsp; D. for
 
 Luyện thêm câu thật trong bộ `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`: đề 10 câu 12, đề 11 câu 12, đề 12 câu 3, đề 19 câu 8, đề 9 câu 4, đề 1 câu 7, đề 2 câu 4 và câu 9.
 

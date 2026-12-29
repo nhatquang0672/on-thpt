@@ -67,25 +67,25 @@ Công thức: **Câu 1. Trạng từ liên kết, câu 2.** (hoặc **Câu 1; tr
 
 ### Ví dụ 1: Sở GD-ĐT Bắc Ninh, đề thi thử TN THPT 2026 (đề lẻ), câu 4
 
-> ✔ Timing: Use the light shortly after waking up in the morning (4) ________ this is when the body is most responsive.
+> ✔ Timing: Use the light shortly after waking up in the morning (4) \_\_\_\_\_\_\_\_ this is when the body is most responsive.
 >
-> A. because  B. although  C. due to  D. despite
+> A. because &emsp; B. although &emsp; C. due to &emsp; D. despite
 
 **Đáp án: A.** Sau chỗ trống là mệnh đề *this is…* (S + V), nên loại *due to* và *despite* (chỉ đi với danh từ). Vế sau giải thích lý do dùng đèn buổi sáng, nên chọn *because* chứ không phải *although*.
 
 ### Ví dụ 2: Sở GD-ĐT Ninh Bình, đề thi thử TN THPT 2026 (đề số 19 trong bộ chọn lọc), câu 9
 
-> We believe a balanced lifestyle is rooted in traditional eating habits that combine lean proteins (8) ________ fresh, locally sourced ingredients. (9) ________ , guests are encouraged to explore shared culinary heritage through (10) ________ thoughtfully prepared recipes that reflect cultural identity.
+> We believe a balanced lifestyle is rooted in traditional eating habits that combine lean proteins (8) \_\_\_\_\_\_\_\_ fresh, locally sourced ingredients. (9) \_\_\_\_\_\_\_\_ , guests are encouraged to explore shared culinary heritage through (10) \_\_\_\_\_\_\_\_ thoughtfully prepared recipes that reflect cultural identity.
 >
-> A. However  B. Therefore  C. Subsequently  D. Whereas
+> A. However &emsp; B. Therefore &emsp; C. Subsequently &emsp; D. Whereas
 
 **Đáp án: B.** Câu trước nói nhà hàng tin vào thói quen ăn uống truyền thống, câu sau là kết quả: *vì vậy* khách được khuyến khích khám phá ẩm thực. Không có ý tương phản nên loại *However*. *Whereas* là liên từ nối hai vế trong một câu, không đứng đầu câu với dấu phẩy.
 
 ### Ví dụ 3: Sở GD-ĐT Ninh Bình, đề thi thử TN THPT 2026 (đề số 10 trong bộ chọn lọc), câu 5
 
-> ✦ Timeline: Deadline 31 Dec 2025; results announced early Feb 2026. (5) _______ , please note that all entries must remain authentic and easily recognizable to the public.
+> ✦ Timeline: Deadline 31 Dec 2025; results announced early Feb 2026. (5) \_\_\_\_\_\_\_\_ , please note that all entries must remain authentic and easily recognizable to the public.
 >
-> A. Meanwhile  B. Otherwise  C. Nevertheless  D. In addition
+> A. Meanwhile &emsp; B. Otherwise &emsp; C. Nevertheless &emsp; D. In addition
 
 **Đáp án: D.** Câu sau đưa thêm một lưu ý nữa cho người dự thi, nên dùng từ "thêm ý": *In addition* (ngoài ra).
 
@@ -110,26 +110,35 @@ Công thức: **Câu 1. Trạng từ liên kết, câu 2.** (hoặc **Câu 1; tr
 
 Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
 
-1. ______ it was raining, we went to school on time.
-   A. Despite  B. Although  C. Because of  D. However
-2. ______ the heavy rain, we went to school on time.
-   A. Although  B. Even though  C. In spite of  D. Because
-3. The football match was cancelled ______ the snow.
-   A. because  B. due to  C. although  D. so
-4. I was very tired, ______ I went to bed early.
-   A. so  B. but  C. because  D. although
-5. This phone is cheap. ______, its battery is very weak.
-   A. Therefore  B. Moreover  C. However  D. Because
-6. Lan practised speaking English every day. ______, she won the contest.
-   A. However  B. Therefore  C. Otherwise  D. Although
-7. Bring an umbrella. ______, you will get wet.
-   A. Otherwise  B. Moreover  C. Therefore  D. Meanwhile
-8. ______ taking the bus, ride a bike to save money.
-   A. Because of  B. Instead of  C. Despite  D. Although
-9. The club offers free lessons. ______, every member gets a free T-shirt.
-   A. However  B. Otherwise  C. In addition  D. Therefore
-10. ______ having a lot of homework, Nam still played football.
-    A. Although  B. Despite  C. Because  D. So
+**1.** \_\_\_\_\_\_\_\_ it was raining, we went to school on time.  
+A. Despite &emsp; B. Although &emsp; C. Because of &emsp; D. However
+
+**2.** \_\_\_\_\_\_\_\_ the heavy rain, we went to school on time.  
+A. Although &emsp; B. Even though &emsp; C. In spite of &emsp; D. Because
+
+**3.** The football match was cancelled \_\_\_\_\_\_\_\_ the snow.  
+A. because &emsp; B. due to &emsp; C. although &emsp; D. so
+
+**4.** I was very tired, \_\_\_\_\_\_\_\_ I went to bed early.  
+A. so &emsp; B. but &emsp; C. because &emsp; D. although
+
+**5.** This phone is cheap. \_\_\_\_\_\_\_\_, its battery is very weak.  
+A. Therefore &emsp; B. Moreover &emsp; C. However &emsp; D. Because
+
+**6.** Lan practised speaking English every day. \_\_\_\_\_\_\_\_, she won the contest.  
+A. However &emsp; B. Therefore &emsp; C. Otherwise &emsp; D. Although
+
+**7.** Bring an umbrella. \_\_\_\_\_\_\_\_, you will get wet.  
+A. Otherwise &emsp; B. Moreover &emsp; C. Therefore &emsp; D. Meanwhile
+
+**8.** \_\_\_\_\_\_\_\_ taking the bus, ride a bike to save money.  
+A. Because of &emsp; B. Instead of &emsp; C. Despite &emsp; D. Although
+
+**9.** The club offers free lessons. \_\_\_\_\_\_\_\_, every member gets a free T-shirt.  
+A. However &emsp; B. Otherwise &emsp; C. In addition &emsp; D. Therefore
+
+**10.** \_\_\_\_\_\_\_\_ having a lot of homework, Nam still played football.  
+A. Although &emsp; B. Despite &emsp; C. Because &emsp; D. So
 
 Luyện thêm: làm lại các câu liên từ trong 3 bài tờ rơi đầu của `50 TỜ RƠI - THÔNG BÁO` (bài 1, câu 10; bài 2, câu 8).
 

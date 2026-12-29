@@ -83,7 +83,7 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 > Đoạn 3: "…The results showed that biculturals were promoted more quickly and enjoyed stronger reputations among colleagues. Their adaptability and ability to use different perspectives helped them succeed at work…"
 >
 > In which paragraph does the author mention the success of multicultural individuals at work?
-> A. Paragraph 3  B. Paragraph 4  C. Paragraph 1  D. Paragraph 2
+> A. Paragraph 3 &emsp; B. Paragraph 4 &emsp; C. Paragraph 1 &emsp; D. Paragraph 2
 
 **Đáp án: A.** Từ khóa *success at work* → trong bài có *promoted*, *colleagues*, *succeed at work*, đều ở đoạn 3. Chú ý A ở đây là "Paragraph 3", không phải đoạn 1.
 
@@ -117,18 +117,29 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 >
 > (4) Many people believe that Hoi An can be a good example for other towns. If tourism is well managed, it can bring money to local people and still protect the old culture.
 
-1. According to paragraph 1, when did Hoi An become a World Heritage Site?
-   A. In 1990  B. In 1999  C. In 2009  D. In 1909
-2. Which of the following is NOT mentioned as something visitors love?
-   A. the old houses  B. the lanterns  C. the local food  D. the beaches
-3. Which of the following is TRUE according to the passage?
-   A. *Cao lau* is a type of soup.  B. Tourists can learn to cook traditional dishes.  C. Cars are not allowed anywhere in Quang Nam.  D. Visitors do not need a ticket.
-4. Which of the following is NOT TRUE according to the passage?
-   A. Hoi An is in Quang Nam Province.  B. More than four million tourists visit each year.  C. All the old buildings are in perfect condition.  D. Ticket money helps protect the buildings.
-5. In which paragraph does the writer mention problems caused by tourists?
-   A. Paragraph 1  B. Paragraph 4  C. Paragraph 3  D. Paragraph 2
-6. In which paragraph does the writer mention a famous dish?
-   A. Paragraph 2  B. Paragraph 3  C. Paragraph 4  D. Paragraph 1
+**1.** According to paragraph 1, when did Hoi An become a World Heritage Site?  
+A. In 1990 &emsp; B. In 1999 &emsp; C. In 2009 &emsp; D. In 1909
+
+**2.** Which of the following is NOT mentioned as something visitors love?  
+A. the old houses &emsp; B. the lanterns &emsp; C. the local food &emsp; D. the beaches
+
+**3.** Which of the following is TRUE according to the passage?  
+A. *Cao lau* is a type of soup.  
+B. Tourists can learn to cook traditional dishes.  
+C. Cars are not allowed anywhere in Quang Nam.  
+D. Visitors do not need a ticket.
+
+**4.** Which of the following is NOT TRUE according to the passage?  
+A. Hoi An is in Quang Nam Province.  
+B. More than four million tourists visit each year.  
+C. All the old buildings are in perfect condition.  
+D. Ticket money helps protect the buildings.
+
+**5.** In which paragraph does the writer mention problems caused by tourists?  
+A. Paragraph 1 &emsp; B. Paragraph 4 &emsp; C. Paragraph 3 &emsp; D. Paragraph 2
+
+**6.** In which paragraph does the writer mention a famous dish?  
+A. Paragraph 2 &emsp; B. Paragraph 3 &emsp; C. Paragraph 4 &emsp; D. Paragraph 1
 
 ## Đáp án
 

@@ -59,25 +59,25 @@ Ghi **cả cụm** (động từ + từ đi kèm), không ghi từ đơn lẻ.
 
 ### Ví dụ 1: THPT Chuyên Quang Trung – Bình Phước (bài 14 trong `50 TỜ RƠI - THÔNG BÁO`), câu 10
 
-> Focus on your strengths! (10) _______ dwelling on mistakes, concentrate on what you do well.
+> Focus on your strengths! (10) \_\_\_\_\_\_\_\_ dwelling on mistakes, concentrate on what you do well.
 >
-> A. In case of  B. On account of  C. Instead of  D. Because of
+> A. In case of &emsp; B. On account of &emsp; C. Instead of &emsp; D. Because of
 
 **Đáp án: C.** Cả 4 phương án đều + V-ing, nên phải xét nghĩa: "**Thay vì** nghĩ mãi về lỗi sai, hãy tập trung vào điều bạn làm tốt" → *Instead of*.
 
 ### Ví dụ 2: cùng bài, câu 7
 
-> Studies show that only 35% of people report feeling confident in their abilities, while (7) _______ struggle with self-doubt.
+> Studies show that only 35% of people report feeling confident in their abilities, while (7) \_\_\_\_\_\_\_\_ struggle with self-doubt.
 >
-> A. others  B. another  C. other  D. the other
+> A. others &emsp; B. another &emsp; C. other &emsp; D. the other
 
 **Đáp án: A.** Sau chỗ trống là động từ *struggle*, không có danh từ → *others* (những người khác).
 
 ### Ví dụ 3: bài 11 trong `50 TỜ RƠI - THÔNG BÁO` (không ghi nguồn đề), câu 6
 
-> Late applications submitted (6) _______ August 1 will not be accepted.
+> Late applications submitted (6) \_\_\_\_\_\_\_\_ August 1 will not be accepted.
 >
-> A. around  B. before  C. after  D. along
+> A. around &emsp; B. before &emsp; C. after &emsp; D. along
 
 **Đáp án: C.** Hồ sơ **muộn** (*late*) là hồ sơ nộp **sau** hạn → *after*. Đọc kỹ từ *late*: nếu không có từ này, *before* cũng có vẻ hợp.
 
@@ -105,23 +105,30 @@ Ghi **cả cụm** (động từ + từ đi kèm), không ghi từ đơn lẻ.
 >
 > Are you spending too much time on your phone? Join our "Reading Week" from May 5 to May 11.
 >
-> - (1) ______ scrolling social media before bed, read ten pages of a book.
-> - Visit the school library and (2) ______ a book you like. Our librarians can help you.
-> - Share your favourite book with (3) ______ in your class.
-> - (4) ______ you like stories or science, there is a book for you.
-> - Reading every day can (5) ______ your vocabulary and help you sleep better.
-> - Students (6) ______ finish five books will get a gift.
-> - (7) ______ you feel bored, try a shorter book.
-> - Forms handed in (8) ______ May 11 will not count, so finish on time!
+> - (1) \_\_\_\_\_\_\_\_ scrolling social media before bed, read ten pages of a book.
+> - Visit the school library and (2) \_\_\_\_\_\_\_\_ a book you like. Our librarians can help you.
+> - Share your favourite book with (3) \_\_\_\_\_\_\_\_ in your class.
+> - (4) \_\_\_\_\_\_\_\_ you like stories or science, there is a book for you.
+> - Reading every day can (5) \_\_\_\_\_\_\_\_ your vocabulary and help you sleep better.
+> - Students (6) \_\_\_\_\_\_\_\_ finish five books will get a gift.
+> - (7) \_\_\_\_\_\_\_\_ you feel bored, try a shorter book.
+> - Forms handed in (8) \_\_\_\_\_\_\_\_ May 11 will not count, so finish on time!
 
-1. A. Because of  B. Instead of  C. Although  D. In addition
-2. A. borrow  B. lend  C. take up  D. give up
-3. A. other  B. another  C. others  D. the other
-4. A. Whether  B. Unless  C. Because  D. Despite
-5. A. reduce  B. improve  C. avoid  D. lose
-6. A. which  B. whom  C. who  D. whose
-7. A. If  B. Unless  C. Whether  D. Despite
-8. A. before  B. after  C. on  D. by
+**1.** A. Because of &emsp; B. Instead of &emsp; C. Although &emsp; D. In addition
+
+**2.** A. borrow &emsp; B. lend &emsp; C. take up &emsp; D. give up
+
+**3.** A. other &emsp; B. another &emsp; C. others &emsp; D. the other
+
+**4.** A. Whether &emsp; B. Unless &emsp; C. Because &emsp; D. Despite
+
+**5.** A. reduce &emsp; B. improve &emsp; C. avoid &emsp; D. lose
+
+**6.** A. which &emsp; B. whom &emsp; C. who &emsp; D. whose
+
+**7.** A. If &emsp; B. Unless &emsp; C. Whether &emsp; D. Despite
+
+**8.** A. before &emsp; B. after &emsp; C. on &emsp; D. by
 
 Luyện thêm: bài 11–25 trong `50 TỜ RƠI - THÔNG BÁO`, mỗi bài 6 phút, chấm bằng `ĐÁP ÁN-.docx`. Mục tiêu đúng 4/6 câu mỗi bài. Ghi mọi từ mới vào flashcard theo mẫu ở mục 4. Lưu ý: bài 12, câu 5 trong file bị lỗi (phương án A và C giống nhau), bỏ qua câu đó.
 

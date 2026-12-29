@@ -52,7 +52,7 @@ Ví dụ: *Do you have a gym in mind?* (Bạn đã chọn được phòng gym n�
 > - b. Alex: Look! My plant cube grew tomatoes in just one day!
 > - c. Mia: Wow! How does it work? Is it magic?
 >
-> A. c – a – b  B. b – c – a  C. c – b – a  D. a – b – c
+> A. c – a – b &emsp; B. b – c – a &emsp; C. c – b – a &emsp; D. a – b – c
 
 **Đáp án: B.** *Look!* là câu gây chú ý → mở đầu (b). Mia hỏi *Is it magic?* (c), Alex trả lời *No, …* (a). Đúng luật A – B – A: Alex – Mia – Alex.
 
@@ -64,7 +64,10 @@ Ví dụ: *Do you have a gym in mind?* (Bạn đã chọn được phòng gym n�
 > - d. Sarah: Definitely. That way, I can go either before or after work, depending on my schedule.
 > - e. Mike: Perfect! It's always great to have a gym in a convenient location, especially when you're busy.
 >
-> A. a – e – c – b – d  B. c – b – a – e – d  C. a – b – d – e – c  D. c – d – e – a – b
+> A. a – e – c – b – d  
+> B. c – b – a – e – d  
+> C. a – b – d – e – c  
+> D. c – d – e – a – b
 
 **Đáp án: B.** Sarah có 3 câu (a, c, d), nên Sarah nói câu 1, 3, 5. Câu (c) kể dự định mới → mở đầu. Cặp chắc chắn: *Do you have a gym in mind?* (b) → *Yes, there's one…* (a). Chỉ B có c – b – a.
 
@@ -76,7 +79,10 @@ Ví dụ: *Do you have a gym in mind?* (Bạn đã chọn được phòng gym n�
 > - d. Mai: Oh, I heard about that! Was it the traditional food and music that you liked most?
 > - e. Mai: Hi Kevin! You look very happy. Did you go somewhere special today?
 >
-> A. c – d – a – b – e  B. e – c – a – d – b  C. e – a – d – b – c  D. e – c – d – a – b
+> A. c – d – a – b – e  
+> B. e – c – a – d – b  
+> C. e – a – d – b – c  
+> D. e – c – d – a – b
 
 **Đáp án: D.** *Hi Kevin!* (e) là lời chào → mở đầu; Mai nói câu 1, 3, 5. Mai hỏi *Did you go somewhere special?* → Kevin kể *I've just come back from an international fair* (c). Mai hỏi tiếp (d), Kevin đáp (a), Mai kết bằng *I agree* (b).
 
@@ -106,7 +112,7 @@ Chọn cách sắp xếp đúng (tự soạn).
 > - b. Lan: Hi Tom! Do you want to go to the book fair with me on Sunday?
 > - c. Lan: Great! See you then.
 >
-> A. a – b – c  B. b – a – c  C. c – a – b  D. b – c – a
+> A. a – b – c &emsp; B. b – a – c &emsp; C. c – a – b &emsp; D. b – c – a
 
 **Câu 2.**
 
@@ -114,7 +120,7 @@ Chọn cách sắp xếp đúng (tự soạn).
 > - b. Hoa: Congratulations on winning the singing contest, Minh!
 > - c. Hoa: Wow, your hard work really paid off.
 >
-> A. b – c – a  B. a – b – c  C. b – a – c  D. c – a – b
+> A. b – c – a &emsp; B. a – b – c &emsp; C. b – a – c &emsp; D. c – a – b
 
 **Câu 3.**
 
@@ -124,7 +130,10 @@ Chọn cách sắp xếp đúng (tự soạn).
 > - d. Linh: You should do one practice test every day. I can lend you my book.
 > - e. Nam: That would be great! Can you bring it tomorrow?
 >
-> A. b – d – e – a – c  B. b – a – e – d – c  C. d – b – e – a – c  D. b – e – d – a – c
+> A. b – d – e – a – c  
+> B. b – a – e – d – c  
+> C. d – b – e – a – c  
+> D. b – e – d – a – c
 
 **Câu 4.**
 
@@ -134,7 +143,10 @@ Chọn cách sắp xếp đúng (tự soạn).
 > - d. Anna: Is it open on Saturdays?
 > - e. Mr Hai: Yes, there's one on Le Loi Street. It's about five minutes on foot.
 >
-> A. c – a – d – e – b  B. c – e – d – a – b  C. d – e – c – a – b  D. c – e – b – a – d
+> A. c – a – d – e – b  
+> B. c – e – d – a – b  
+> C. d – e – c – a – b  
+> D. c – e – b – a – d
 
 Luyện thêm: câu hội thoại (3 câu và 5 câu) trong phần câu 13–17 của các đề thi thử số 10, 12, 18, 19 trong `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`.
 

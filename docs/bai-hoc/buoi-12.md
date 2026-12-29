@@ -64,7 +64,7 @@ Ví dụ thêm:
 
 ### Ví dụ 1: Sở GD-ĐT Ninh Bình, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 10), câu 7
 
-> This exhibition is inspired by the groundbreaking work of Howard E. Gardner, a developmental psychologist at Harvard University (7) \_\_\_ introduced the Theory of Multiple Intelligences.
+> This exhibition is inspired by the groundbreaking work of Howard E. Gardner, a developmental psychologist at Harvard University (7) \_\_\_\_\_\_\_\_ introduced the Theory of Multiple Intelligences.
 >
 > A. which
 > B. whom
@@ -75,7 +75,7 @@ Ví dụ thêm:
 
 ### Ví dụ 2: Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 năm 2026 (bộ đề chọn lọc, đề 17), câu 1
 
-> The Global Icons 2025 Ceremony, taking place in Singapore this November, aims to honor individuals (1) \_\_\_ contributions have changed millions of lives.
+> The Global Icons 2025 Ceremony, taking place in Singapore this November, aims to honor individuals (1) \_\_\_\_\_\_\_\_ contributions have changed millions of lives.
 >
 > A. whose
 > B. whom
@@ -86,7 +86,7 @@ Ví dụ thêm:
 
 ### Ví dụ 3: Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 11), câu 1
 
-> This year, our focus has been "Wellness for All", (1) \_\_\_ means we have aimed to provide valuable resources and services to every member of our community.
+> This year, our focus has been "Wellness for All", (1) \_\_\_\_\_\_\_\_ means we have aimed to provide valuable resources and services to every member of our community.
 >
 > A. who
 > B. which
@@ -117,26 +117,35 @@ Ví dụ thêm:
 
 Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
 
-1. A teacher is a person \_\_\_ helps students learn.
-   A. which  B. who  C. whose  D. where
-2. This is the phone \_\_\_ I bought last week.
-   A. who  B. whom  C. which  D. whose
-3. I have a friend \_\_\_ mother is a famous singer.
-   A. who  B. whom  C. which  D. whose
-4. Đà Lạt is the city \_\_\_ we spent our holiday.
-   A. which  B. where  C. when  D. who
-5. My father, \_\_\_ is 50 years old, still plays football.
-   A. that  B. who  C. which  D. whose
-6. The woman \_\_\_ you met yesterday is my aunt.
-   A. whom  B. which  C. whose  D. where
-7. I will never forget the day \_\_\_ I first went to school.
-   A. where  B. which  C. when  D. who
-8. She passed the exam, \_\_\_ made her parents very happy.
-   A. that  B. what  C. which  D. who
-9. We visited a museum \_\_\_ has over 5,000 old photos.
-   A. who  B. that  C. where  D. whose
-10. The students \_\_\_ projects won prizes will get a certificate.
-    A. who  B. whom  C. which  D. whose
+**1.** A teacher is a person \_\_\_\_\_\_\_\_ helps students learn.  
+A. which &emsp; B. who &emsp; C. whose &emsp; D. where
+
+**2.** This is the phone \_\_\_\_\_\_\_\_ I bought last week.  
+A. who &emsp; B. whom &emsp; C. which &emsp; D. whose
+
+**3.** I have a friend \_\_\_\_\_\_\_\_ mother is a famous singer.  
+A. who &emsp; B. whom &emsp; C. which &emsp; D. whose
+
+**4.** Đà Lạt is the city \_\_\_\_\_\_\_\_ we spent our holiday.  
+A. which &emsp; B. where &emsp; C. when &emsp; D. who
+
+**5.** My father, \_\_\_\_\_\_\_\_ is 50 years old, still plays football.  
+A. that &emsp; B. who &emsp; C. which &emsp; D. whose
+
+**6.** The woman \_\_\_\_\_\_\_\_ you met yesterday is my aunt.  
+A. whom &emsp; B. which &emsp; C. whose &emsp; D. where
+
+**7.** I will never forget the day \_\_\_\_\_\_\_\_ I first went to school.  
+A. where &emsp; B. which &emsp; C. when &emsp; D. who
+
+**8.** She passed the exam, \_\_\_\_\_\_\_\_ made her parents very happy.  
+A. that &emsp; B. what &emsp; C. which &emsp; D. who
+
+**9.** We visited a museum \_\_\_\_\_\_\_\_ has over 5,000 old photos.  
+A. who &emsp; B. that &emsp; C. where &emsp; D. whose
+
+**10.** The students \_\_\_\_\_\_\_\_ projects won prizes will get a certificate.  
+A. who &emsp; B. whom &emsp; C. which &emsp; D. whose
 
 Luyện thêm câu thật trong bộ `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026` (bản HS để làm, bản GV để chữa): đề 19 câu 1, đề 20 câu 24, đề 12 câu 7, đề 18 câu 1, đề 16 câu 15.
 

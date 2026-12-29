@@ -6,38 +6,94 @@
 
 Chọn câu có nghĩa gần nhất với câu cho sẵn (paraphrase).
 
-- **A1.** *The teacher began the lesson at 8 o'clock.* A. The teacher started the lesson at 8 o'clock. · B. The teacher finished the lesson at 8 o'clock. · C. The students began the lesson at 8 o'clock. · D. The teacher always begins lessons at 8 o'clock.
-- **A2.** *They built this school in 2005.* A. This school was built by students in 2005. · B. They will build this school in 2005. · C. This school was repaired in 2005. · D. This school was built in 2005.
-- **A3.** *He decided to study abroad.* A. He refused to study abroad. · B. His parents decided he should study abroad. · C. He made a decision to study abroad. · D. He studied abroad because he was rich.
-- **A4.** *She is too young to drive a car.* A. She is old enough to drive a car. · B. She is not old enough to drive a car. · C. She drives a car very well. · D. She is too old to drive a car.
-- **A5.** *Some people believe that cats bring good luck.* A. Everyone believes that cats bring good luck. · B. Nobody believes that cats bring good luck. · C. Cats are believed by some people to bring good luck. · D. Cats always bring good luck.
-- **A6.** *Not all students like homework.* A. No students like homework. · B. All students like homework. · C. Some students do not like homework. · D. Students never do homework.
-- **A7.** *Exercise can help you sleep better.* A. Exercise always makes you sleep better. · B. Doing exercise may improve your sleep. · C. Exercise is bad for sleep. · D. You should exercise because you are tired.
-- **A8.** *Mai passed the exam because she studied hard.* A. Mai studied hard, so she passed the exam. · B. Mai passed the exam, so she studied hard. · C. Mai failed the exam although she studied hard. · D. Mai did not study, but she passed the exam.
+**A1.** *The teacher began the lesson at 8 o'clock.*  
+A. The teacher started the lesson at 8 o'clock.  
+B. The teacher finished the lesson at 8 o'clock.  
+C. The students began the lesson at 8 o'clock.  
+D. The teacher always begins lessons at 8 o'clock.
+
+**A2.** *They built this school in 2005.*  
+A. This school was built by students in 2005.  
+B. They will build this school in 2005.  
+C. This school was repaired in 2005.  
+D. This school was built in 2005.
+
+**A3.** *He decided to study abroad.*  
+A. He refused to study abroad.  
+B. His parents decided he should study abroad.  
+C. He made a decision to study abroad.  
+D. He studied abroad because he was rich.
+
+**A4.** *She is too young to drive a car.*  
+A. She is old enough to drive a car.  
+B. She is not old enough to drive a car.  
+C. She drives a car very well.  
+D. She is too old to drive a car.
+
+**A5.** *Some people believe that cats bring good luck.*  
+A. Everyone believes that cats bring good luck.  
+B. Nobody believes that cats bring good luck.  
+C. Cats are believed by some people to bring good luck.  
+D. Cats always bring good luck.
+
+**A6.** *Not all students like homework.*  
+A. No students like homework.  
+B. All students like homework.  
+C. Some students do not like homework.  
+D. Students never do homework.
+
+**A7.** *Exercise can help you sleep better.*  
+A. Exercise always makes you sleep better.  
+B. Doing exercise may improve your sleep.  
+C. Exercise is bad for sleep.  
+D. You should exercise because you are tired.
+
+**A8.** *Mai passed the exam because she studied hard.*  
+A. Mai studied hard, so she passed the exam.  
+B. Mai passed the exam, so she studied hard.  
+C. Mai failed the exam although she studied hard.  
+D. Mai did not study, but she passed the exam.
 
 Phương án paraphrase sau sai ở điểm nào? Ghi một trong năm lỗi: **chủ thể**, **lượng**, **mức độ**, **phủ định**, **thêm ý**.
 
-- **A9.** Gốc: *Many tourists visit Hoi An in summer.* Phương án: *Most tourists visit Hoi An in summer.*
-- **A10.** Gốc: *Smartphones may damage your eyes.* Phương án: *Smartphones will damage your eyes.*
-- **A11.** Gốc: *My father cooks dinner on Sundays.* Phương án: *My mother cooks dinner on Sundays.*
-- **A12.** Gốc: *The park is popular with children.* Phương án: *The park is popular with children because it is free.*
-- **A13.** Gốc: *Lan does not eat meat.* Phương án: *Lan eats meat.*
+**A9.** Gốc: *Many tourists visit Hoi An in summer.* Phương án: *Most tourists visit Hoi An in summer.*
+
+**A10.** Gốc: *Smartphones may damage your eyes.* Phương án: *Smartphones will damage your eyes.*
+
+**A11.** Gốc: *My father cooks dinner on Sundays.* Phương án: *My mother cooks dinner on Sundays.*
+
+**A12.** Gốc: *The park is popular with children.* Phương án: *The park is popular with children because it is free.*
+
+**A13.** Gốc: *Lan does not eat meat.* Phương án: *Lan eats meat.*
 
 Chọn vị trí đúng cho câu cần chèn (A14–A16).
 
 > [I] My town has changed a lot in the last ten years. [II] There used to be only one small market. [III] Now there are two big supermarkets and a shopping mall. [IV]
 
-- **A14.** *They are always full of people at weekends.* A. [I] · B. [II] · C. [III] · D. [IV]
-- **A15.** *For example, the roads are wider and cleaner.* A. [I] · B. [II] · C. [III] · D. [IV]
+**A14.** *They are always full of people at weekends.*  
+A. [I] &emsp; B. [II] &emsp; C. [III] &emsp; D. [IV]
+
+**A15.** *For example, the roads are wider and cleaner.*  
+A. [I] &emsp; B. [II] &emsp; C. [III] &emsp; D. [IV]
 
 > [I] Bamboo is a very useful plant. [II] People use it to build houses, make furniture, and even cook food. [III] It also grows very fast. [IV]
 
-- **A16.** *In fact, some kinds can grow almost one metre in a day.* A. [I] · B. [II] · C. [III] · D. [IV]
+**A16.** *In fact, some kinds can grow almost one metre in a day.*  
+A. [I] &emsp; B. [II] &emsp; C. [III] &emsp; D. [IV]
 
 Suy luận và tóm tắt.
 
-- **A17.** *Nam always brings an umbrella when he goes out in July. In his city, it rains almost every afternoon in summer.* Which of the following can be inferred? A. Nam hates the rain. · B. July is a rainy month in Nam's city. · C. It never rains in winter in Nam's city. · D. Nam has many umbrellas.
-- **A18.** *Many students in my school now cycle to school. Cycling is cheap and good for their health. It also helps reduce air pollution in our town.* Which of the following best summarizes the text? A. Cycling to school is popular and has many benefits. · B. Bikes are cheap. · C. Air pollution is a big problem in every town. · D. Students should not walk to school.
+**A17.** *Nam always brings an umbrella when he goes out in July. In his city, it rains almost every afternoon in summer.* Which of the following can be inferred?  
+A. Nam hates the rain.  
+B. July is a rainy month in Nam's city.  
+C. It never rains in winter in Nam's city.  
+D. Nam has many umbrellas.
+
+**A18.** *Many students in my school now cycle to school. Cycling is cheap and good for their health. It also helps reduce air pollution in our town.* Which of the following best summarizes the text?  
+A. Cycling to school is popular and has many benefits.  
+B. Bikes are cheap.  
+C. Air pollution is a big problem in every town.  
+D. Students should not walk to school.
 
 ## Phần B: Dạng đề thi (tự soạn)
 
@@ -47,12 +103,38 @@ Suy luận và tóm tắt.
 >
 > (2) Part-time jobs can help students become more independent. They learn how to manage money and talk to customers. However, working too many hours can be a problem. Some students feel tired in class, and their marks may go down. Experts say that students should not work more than ten hours a week during the school year.
 
-- **B1.** Where in paragraph 1 does the following sentence best fit? *These jobs help them earn some pocket money.* A. [I] · B. [II] · C. [III] · D. [IV]
-- **B2.** Which of the following best paraphrases the sentence *"Part-time jobs can help students become more independent."*? A. Part-time jobs always make students independent. · B. Students may become more independent thanks to part-time jobs. · C. Independent students do not need part-time jobs. · D. Parents want students to find part-time jobs.
-- **B3.** Which of the following best paraphrases the sentence *"Some students feel tired in class, and their marks may go down."*? A. All students feel tired and get bad marks. · B. Students who work get better marks. · C. A number of students are tired in class and might get lower marks. · D. Tired students never get good marks.
-- **B4.** Which of the following best paraphrases the sentence *"Students should not work more than ten hours a week during the school year."*? A. During the school year, students should work at most ten hours a week. · B. Students must work ten hours a week. · C. Students should work more than ten hours a week in summer. · D. Students should never work during the school year.
-- **B5.** Which of the following can be inferred from the passage? A. All teenagers in Vietnam have part-time jobs. · B. Working after school is always bad. · C. Part-time jobs have both good and bad sides for students. · D. Students who work never feel tired.
-- **B6.** Which of the following best summarizes the passage? A. Part-time jobs are becoming common among Vietnamese students and bring benefits, but too much work can hurt their studies. · B. Students in Vietnam teach young children. · C. Teenagers should never work. · D. Coffee shops need more workers.
+**B1.** Where in paragraph 1 does the following sentence best fit? *These jobs help them earn some pocket money.*  
+A. [I] &emsp; B. [II] &emsp; C. [III] &emsp; D. [IV]
+
+**B2.** Which of the following best paraphrases the sentence *"Part-time jobs can help students become more independent."*?  
+A. Part-time jobs always make students independent.  
+B. Students may become more independent thanks to part-time jobs.  
+C. Independent students do not need part-time jobs.  
+D. Parents want students to find part-time jobs.
+
+**B3.** Which of the following best paraphrases the sentence *"Some students feel tired in class, and their marks may go down."*?  
+A. All students feel tired and get bad marks.  
+B. Students who work get better marks.  
+C. A number of students are tired in class and might get lower marks.  
+D. Tired students never get good marks.
+
+**B4.** Which of the following best paraphrases the sentence *"Students should not work more than ten hours a week during the school year."*?  
+A. During the school year, students should work at most ten hours a week.  
+B. Students must work ten hours a week.  
+C. Students should work more than ten hours a week in summer.  
+D. Students should never work during the school year.
+
+**B5.** Which of the following can be inferred from the passage?  
+A. All teenagers in Vietnam have part-time jobs.  
+B. Working after school is always bad.  
+C. Part-time jobs have both good and bad sides for students.  
+D. Students who work never feel tired.
+
+**B6.** Which of the following best summarizes the passage?  
+A. Part-time jobs are becoming common among Vietnamese students and bring benefits, but too much work can hurt their studies.  
+B. Students in Vietnam teach young children.  
+C. Teenagers should never work.  
+D. Coffee shops need more workers.
 
 ### Bài đọc 2 (B7–B12)
 
@@ -60,12 +142,38 @@ Suy luận và tóm tắt.
 >
 > (2) Every part of the lotus is useful. People eat its seeds and roots, make tea from its leaves, and use its flowers to decorate homes and temples. In some areas, farmers earn more money from growing lotus than from growing rice. As a result, lotus farming is becoming more popular in the countryside.
 
-- **B7.** Where in paragraph 1 does the following sentence best fit? *Surprisingly, the mud does not stick to its petals.* A. [I] · B. [II] · C. [III] · D. [IV]
-- **B8.** Which of the following best paraphrases the sentence *"It grows in muddy ponds, but its flowers are clean and beautiful."*? A. The lotus grows in clean ponds and has beautiful flowers. · B. Although it grows in muddy ponds, the lotus has clean, beautiful flowers. · C. The lotus is beautiful because it grows in muddy ponds. · D. All flowers in muddy ponds are clean and beautiful.
-- **B9.** Which of the following best paraphrases the sentence *"In some areas, farmers earn more money from growing lotus than from growing rice."*? A. Farmers everywhere earn more from lotus than from rice. · B. In certain places, growing lotus is more profitable than growing rice. · C. Rice farmers in some areas earn more money than lotus farmers. · D. Farmers in some areas have stopped growing rice.
-- **B10.** Which of the following can be inferred from paragraph 2? A. Nobody grows rice in the countryside anymore. · B. The lotus is only used in temples. · C. Lotus tea is more expensive than coffee. · D. Lotus farming can be a good way for some farmers to make money.
-- **B11.** Which of the following best summarizes paragraph 2? A. People eat lotus seeds. · B. The lotus is useful in many ways and can bring farmers a good income. · C. Lotus flowers are used to decorate temples. · D. Farmers should stop growing rice.
-- **B12.** Which of the following best summarizes the passage? A. The lotus grows in muddy ponds. · B. Farmers in Vietnam prefer rice to lotus. · C. The lotus is important in Vietnamese culture and useful in daily life. · D. Lotus flowers are the most beautiful flowers in the world.
+**B7.** Where in paragraph 1 does the following sentence best fit? *Surprisingly, the mud does not stick to its petals.*  
+A. [I] &emsp; B. [II] &emsp; C. [III] &emsp; D. [IV]
+
+**B8.** Which of the following best paraphrases the sentence *"It grows in muddy ponds, but its flowers are clean and beautiful."*?  
+A. The lotus grows in clean ponds and has beautiful flowers.  
+B. Although it grows in muddy ponds, the lotus has clean, beautiful flowers.  
+C. The lotus is beautiful because it grows in muddy ponds.  
+D. All flowers in muddy ponds are clean and beautiful.
+
+**B9.** Which of the following best paraphrases the sentence *"In some areas, farmers earn more money from growing lotus than from growing rice."*?  
+A. Farmers everywhere earn more from lotus than from rice.  
+B. In certain places, growing lotus is more profitable than growing rice.  
+C. Rice farmers in some areas earn more money than lotus farmers.  
+D. Farmers in some areas have stopped growing rice.
+
+**B10.** Which of the following can be inferred from paragraph 2?  
+A. Nobody grows rice in the countryside anymore.  
+B. The lotus is only used in temples.  
+C. Lotus tea is more expensive than coffee.  
+D. Lotus farming can be a good way for some farmers to make money.
+
+**B11.** Which of the following best summarizes paragraph 2?  
+A. People eat lotus seeds.  
+B. The lotus is useful in many ways and can bring farmers a good income.  
+C. Lotus flowers are used to decorate temples.  
+D. Farmers should stop growing rice.
+
+**B12.** Which of the following best summarizes the passage?  
+A. The lotus grows in muddy ponds.  
+B. Farmers in Vietnam prefer rice to lotus.  
+C. The lotus is important in Vietnamese culture and useful in daily life.  
+D. Lotus flowers are the most beautiful flowers in the world.
 
 ### Bài đọc 3 (B13–B18)
 
@@ -73,12 +181,38 @@ Suy luận và tóm tắt.
 >
 > (2) However, apps cannot do everything. Most apps focus on vocabulary and simple grammar, but they give students few chances to speak with real people. Teachers say that apps are a good way to practise, but students still need lessons in class and conversations with others. In other words, apps should be used together with, not instead of, traditional learning.
 
-- **B13.** Where in paragraph 1 does the following sentence best fit? *For example, students can practise for ten minutes on the bus or before going to bed.* A. [I] · B. [II] · C. [III] · D. [IV]
-- **B14.** Which of the following best paraphrases the sentence *"These apps are cheap, and some of them are even free."*? A. All of these apps are free. · B. These apps are expensive, but a few are free. · C. These apps do not cost much, and some cost nothing at all. · D. Some apps are cheap because they are free.
-- **B15.** Which of the following best paraphrases the sentence *"Most apps focus on vocabulary and simple grammar, but they give students few chances to speak with real people."*? A. All apps teach speaking with real people. · B. Most apps help students talk with real people every day. · C. Most apps teach words and basic grammar but offer little speaking practice with real people. · D. Apps do not teach vocabulary at all.
-- **B16.** Which of the following best paraphrases the sentence *"Apps should be used together with, not instead of, traditional learning."*? A. Apps should replace traditional learning. · B. Apps should be used in addition to traditional learning. · C. Traditional learning is not useful anymore. · D. Students should stop using apps.
-- **B17.** Which of the following can be inferred from the passage? A. Learning only with apps may not help students speak English well. · B. Apps are useless for learning English. · C. Teachers do not like apps. · D. Every student has a smartphone.
-- **B18.** Which of the following best summarizes the passage? A. Students like games. · B. Apps are better than teachers. · C. Students should only learn English in class. · D. English apps are cheap, convenient and fun, but they work best alongside classroom learning.
+**B13.** Where in paragraph 1 does the following sentence best fit? *For example, students can practise for ten minutes on the bus or before going to bed.*  
+A. [I] &emsp; B. [II] &emsp; C. [III] &emsp; D. [IV]
+
+**B14.** Which of the following best paraphrases the sentence *"These apps are cheap, and some of them are even free."*?  
+A. All of these apps are free.  
+B. These apps are expensive, but a few are free.  
+C. These apps do not cost much, and some cost nothing at all.  
+D. Some apps are cheap because they are free.
+
+**B15.** Which of the following best paraphrases the sentence *"Most apps focus on vocabulary and simple grammar, but they give students few chances to speak with real people."*?  
+A. All apps teach speaking with real people.  
+B. Most apps help students talk with real people every day.  
+C. Most apps teach words and basic grammar but offer little speaking practice with real people.  
+D. Apps do not teach vocabulary at all.
+
+**B16.** Which of the following best paraphrases the sentence *"Apps should be used together with, not instead of, traditional learning."*?  
+A. Apps should replace traditional learning.  
+B. Apps should be used in addition to traditional learning.  
+C. Traditional learning is not useful anymore.  
+D. Students should stop using apps.
+
+**B17.** Which of the following can be inferred from the passage?  
+A. Learning only with apps may not help students speak English well.  
+B. Apps are useless for learning English.  
+C. Teachers do not like apps.  
+D. Every student has a smartphone.
+
+**B18.** Which of the following best summarizes the passage?  
+A. Students like games.  
+B. Apps are better than teachers.  
+C. Students should only learn English in class.  
+D. English apps are cheap, convenient and fun, but they work best alongside classroom learning.
 
 ## Phần C: Câu hỏi thật trong đề thi thử
 
@@ -119,15 +253,59 @@ Chép nguyên văn từ đề thi thử. Hai bài đọc đầy đủ (chỉ gi�
 
 ### Câu paraphrase lẻ (C10–C18)
 
-- **C10.** Đề 1 (Sở GD&ĐT Bắc Ninh, mã đề chẵn TS2026.04), câu 23. Which of the following best paraphrases the underlined sentence in paragraph 3? *"The introduction of handwashing and sterilization in hospitals greatly reduced infection rates."* A. Promoting handwashing and sterilization in hospitals gradually decreased infection rates. · B. Discouraging the use of handwashing and sterilization in hospitals slightly increased infection rates. · C. Implementing handwashing and sterilization in hospitals significantly lowered infection rates. · D. Imposing a ban on handwashing and sterilization in hospitals dramatically increased infection rates.
-- **C11.** Đề 1 (Sở GD&ĐT Bắc Ninh, mã đề chẵn TS2026.04), câu 36. Which of the following best paraphrases the underlined sentence in paragraph 3? *"By embracing even the smallest goals, individuals can overcome the numbness of survival and experience life more fully."* A. Embracing bigger challenges doesn't mean that people can live with purpose. · B. Focusing on short-term tasks helps people feel more connected to other people. · C. The key to living lies in achieving goals helping people overcome survival mode. · D. By setting achievable goals, people can escape the feeling of merely existing.
-- **C12.** Đề 10 (Sở GD Ninh Bình, thi thử TN THPT 2026), câu 28. Which of the following best paraphrases the underlined sentence in paragraph 4? *These contextual differences are easy to see in the business world.* A. These situational differences are quite visible in business contexts. · B. These contextual differences make business communication easy to see. · C. These situational differences have little effect on business communication. · D. All business practices are likely to be the same in contextual differences.
-- **C13.** Đề 11 (Sở GD Bắc Ninh, thi thử TN THPT 2026), câu 36. Which of the following best paraphrases the underlined sentence in paragraph 3? *In the future, primary-care doctors could act more as expert consultants rather than paternalistic bosses to patients.* A. In the future, patients will likely take on the primary responsibility for their own healthcare decisions, with minimal interference from primary-care doctors · B. Future primary doctors will serve as knowledgeable guides, controlling patients instead of directing their healthcare process. · C. Future primary-care doctors might guide patients like knowledgeable advisors, instead of making all decisions for them. · D. In the future, primary-care doctors will likely maintain their traditional role as authoritative figures, directing all aspects of patient care.
-- **C14.** Đề 12 (Sở GD Phú Thọ, thi thử TN THPT 2026), câu 36. Which of the following best paraphrases the underlined sentence in paragraph 4? *Whether the SAT endures or diminishes in influence, one principle remains clear: education must evolve not to measure conformity, but to open doors to possibility.* A. Education will only truly evolve if it focuses on standardizing learning outcomes to open more doors for students. · B. For education to progress, it must prioritize the measurement of students' ability to conform over their potential for innovation. · C. Education's primary goal should be to ensure students adhere to established norms rather than explore new avenues. · D. The purpose of education is to adapt and create opportunities, not merely to assess how well individuals fit predefined standards.
-- **C15.** Đề 18 (Sở GD Bắc Ninh, thi thử TN THPT 2026, đề lẻ), câu 27. Which of the following best paraphrases the underlined sentence in paragraph 4? *As we navigate through the complexities of global communication, let's remember that it's not just about overcoming barriers; it's about building bridges of understanding that can lead to greater success and innovation.* A. Success and innovation in global workplaces depend on building cultural understanding rather than dealing with communication difficulties. · B. Greater success and innovation are more likely to be achieved when all communication barriers in the global workplace have been completely removed. · C. Successfully handling global communication focuses on eliminating barriers in order to promote understanding that results in success and innovation. · D. The process of global communication is not merely about overcoming obstacles but about fostering mutual understanding that helps drive success and innovation.
-- **C16.** Đề 18 (Sở GD Bắc Ninh, thi thử TN THPT 2026, đề lẻ), câu 36. Which of the following best paraphrases the underlined sentence in paragraph 3? *This lack of nuance raises concerns about whether cancel culture truly promotes justice or simply fuels polarization.* A. The absence of careful judgment leads people to question whether cancel culture achieves fairness or deepens social divisions. · B. The complexity of cancel culture proves that polarization is unavoidable within modern online debates and social movements. · C. A lack of contextual understanding leads some to see cancel culture as either ineffective or socially divisive. · D. Without clear nuances, cancel culture causes injustice in digital communities and undermines trust in public accountability.
-- **C17.** Đề 19 (Sở GD Ninh Bình, thi thử TN THPT 2026), câu 28. Which of the following best paraphrases the underlined sentence in paragraph 4? *By restricting vehicles to perimeter roads, cities can transform interior streets into communal spaces without throwing accessibility out of the window.* A. If vehicles are restricted to inner streets, perimeter roads will likely become more accessible as communal spaces for urban citizens. · B. Restricting vehicles to outer roads enables cities to turn inner streets into shared spaces while maintaining accessibility. · C. More and more cities are turning outer roads into communal spaces with a view to restricting vehicular accessibility to interior streets. · D. Directing vehicles to communal spaces allows cities to make perimeter roads more accessible to city dwellers.
-- **C18.** Đề 19 (Sở GD Ninh Bình, thi thử TN THPT 2026), câu 37. Which of the following best paraphrases the underlined sentence in paragraph 4? *Tales of enlightenment beneath a tree or forbidden wisdom plucked from one recur across traditions, implying that knowledge is a double-edged sword.* A. In mythological accounts, trees frequently function as barriers to human advancement by obstructing access to progress and rational understanding. · B. Across different cultures, wisdom acquired from trees is presented as both enlightening and risky, offering insight while carrying potential consequences. · C. Many cultural narratives use trees as symbols to warn against the pursuit of knowledge that challenges established moral or social boundaries. · D. Knowledge derived from trees is consistently portrayed as a wholly positive force that is celebrated across cultures and historical traditions.
+**C10.** Đề 1 (Sở GD&ĐT Bắc Ninh, mã đề chẵn TS2026.04), câu 23. Which of the following best paraphrases the underlined sentence in paragraph 3? *"The introduction of handwashing and sterilization in hospitals greatly reduced infection rates."*  
+A. Promoting handwashing and sterilization in hospitals gradually decreased infection rates.  
+B. Discouraging the use of handwashing and sterilization in hospitals slightly increased infection rates.  
+C. Implementing handwashing and sterilization in hospitals significantly lowered infection rates.  
+D. Imposing a ban on handwashing and sterilization in hospitals dramatically increased infection rates.
+
+**C11.** Đề 1 (Sở GD&ĐT Bắc Ninh, mã đề chẵn TS2026.04), câu 36. Which of the following best paraphrases the underlined sentence in paragraph 3? *"By embracing even the smallest goals, individuals can overcome the numbness of survival and experience life more fully."*  
+A. Embracing bigger challenges doesn't mean that people can live with purpose.  
+B. Focusing on short-term tasks helps people feel more connected to other people.  
+C. The key to living lies in achieving goals helping people overcome survival mode.  
+D. By setting achievable goals, people can escape the feeling of merely existing.
+
+**C12.** Đề 10 (Sở GD Ninh Bình, thi thử TN THPT 2026), câu 28. Which of the following best paraphrases the underlined sentence in paragraph 4? *These contextual differences are easy to see in the business world.*  
+A. These situational differences are quite visible in business contexts.  
+B. These contextual differences make business communication easy to see.  
+C. These situational differences have little effect on business communication.  
+D. All business practices are likely to be the same in contextual differences.
+
+**C13.** Đề 11 (Sở GD Bắc Ninh, thi thử TN THPT 2026), câu 36. Which of the following best paraphrases the underlined sentence in paragraph 3? *In the future, primary-care doctors could act more as expert consultants rather than paternalistic bosses to patients.*  
+A. In the future, patients will likely take on the primary responsibility for their own healthcare decisions, with minimal interference from primary-care doctors  
+B. Future primary doctors will serve as knowledgeable guides, controlling patients instead of directing their healthcare process.  
+C. Future primary-care doctors might guide patients like knowledgeable advisors, instead of making all decisions for them.  
+D. In the future, primary-care doctors will likely maintain their traditional role as authoritative figures, directing all aspects of patient care.
+
+**C14.** Đề 12 (Sở GD Phú Thọ, thi thử TN THPT 2026), câu 36. Which of the following best paraphrases the underlined sentence in paragraph 4? *Whether the SAT endures or diminishes in influence, one principle remains clear: education must evolve not to measure conformity, but to open doors to possibility.*  
+A. Education will only truly evolve if it focuses on standardizing learning outcomes to open more doors for students.  
+B. For education to progress, it must prioritize the measurement of students' ability to conform over their potential for innovation.  
+C. Education's primary goal should be to ensure students adhere to established norms rather than explore new avenues.  
+D. The purpose of education is to adapt and create opportunities, not merely to assess how well individuals fit predefined standards.
+
+**C15.** Đề 18 (Sở GD Bắc Ninh, thi thử TN THPT 2026, đề lẻ), câu 27. Which of the following best paraphrases the underlined sentence in paragraph 4? *As we navigate through the complexities of global communication, let's remember that it's not just about overcoming barriers; it's about building bridges of understanding that can lead to greater success and innovation.*  
+A. Success and innovation in global workplaces depend on building cultural understanding rather than dealing with communication difficulties.  
+B. Greater success and innovation are more likely to be achieved when all communication barriers in the global workplace have been completely removed.  
+C. Successfully handling global communication focuses on eliminating barriers in order to promote understanding that results in success and innovation.  
+D. The process of global communication is not merely about overcoming obstacles but about fostering mutual understanding that helps drive success and innovation.
+
+**C16.** Đề 18 (Sở GD Bắc Ninh, thi thử TN THPT 2026, đề lẻ), câu 36. Which of the following best paraphrases the underlined sentence in paragraph 3? *This lack of nuance raises concerns about whether cancel culture truly promotes justice or simply fuels polarization.*  
+A. The absence of careful judgment leads people to question whether cancel culture achieves fairness or deepens social divisions.  
+B. The complexity of cancel culture proves that polarization is unavoidable within modern online debates and social movements.  
+C. A lack of contextual understanding leads some to see cancel culture as either ineffective or socially divisive.  
+D. Without clear nuances, cancel culture causes injustice in digital communities and undermines trust in public accountability.
+
+**C17.** Đề 19 (Sở GD Ninh Bình, thi thử TN THPT 2026), câu 28. Which of the following best paraphrases the underlined sentence in paragraph 4? *By restricting vehicles to perimeter roads, cities can transform interior streets into communal spaces without throwing accessibility out of the window.*  
+A. If vehicles are restricted to inner streets, perimeter roads will likely become more accessible as communal spaces for urban citizens.  
+B. Restricting vehicles to outer roads enables cities to turn inner streets into shared spaces while maintaining accessibility.  
+C. More and more cities are turning outer roads into communal spaces with a view to restricting vehicular accessibility to interior streets.  
+D. Directing vehicles to communal spaces allows cities to make perimeter roads more accessible to city dwellers.
+
+**C18.** Đề 19 (Sở GD Ninh Bình, thi thử TN THPT 2026), câu 37. Which of the following best paraphrases the underlined sentence in paragraph 4? *Tales of enlightenment beneath a tree or forbidden wisdom plucked from one recur across traditions, implying that knowledge is a double-edged sword.*  
+A. In mythological accounts, trees frequently function as barriers to human advancement by obstructing access to progress and rational understanding.  
+B. Across different cultures, wisdom acquired from trees is presented as both enlightening and risky, offering insight while carrying potential consequences.  
+C. Many cultural narratives use trees as symbols to warn against the pursuit of knowledge that challenges established moral or social boundaries.  
+D. Knowledge derived from trees is consistently portrayed as a wholly positive force that is celebrated across cultures and historical traditions.
 
 ### Luyện thêm (chỉ ghi nguồn)
 

@@ -53,25 +53,25 @@ Cặp hay gặp: *bored / boring, tired / tiring, excited / exciting, disappoint
 
 ### Ví dụ 1 (Liên trường THPT Hải Phòng, đề thi thử TN THPT 2026 lần 1, câu 2)
 
-> SmartMove helps you travel (2) _______, save time, and protect the environment.
+> SmartMove helps you travel (2) \_\_\_\_\_\_\_\_, save time, and protect the environment.
 >
-> A. rapidity  B. rapidly  C. rapids  D. rapid
+> A. rapidity &emsp; B. rapidly &emsp; C. rapids &emsp; D. rapid
 
 **Đáp án: B.** Trước chỗ trống là động từ *travel*, sau là dấu phẩy. Cần trạng từ bổ nghĩa cho động từ → *rapidly* (nhanh chóng).
 
 ### Ví dụ 2 (Sở GD-ĐT Ninh Bình, đề thi thử TN THPT 2026, đề 10 trong bộ đề chọn lọc, câu 11)
 
-> These tasks cover all eight areas, including language, logic, music, visual skills, (11) _______ coordination, social interaction, self-reflection, and nature-based recognition.
+> These tasks cover all eight areas, including language, logic, music, visual skills, (11) \_\_\_\_\_\_\_\_ coordination, social interaction, self-reflection, and nature-based recognition.
 >
-> A. physically  B. physical  C. physics  D. physician
+> A. physically &emsp; B. physical &emsp; C. physics &emsp; D. physician
 
 **Đáp án: B.** Sau chỗ trống là danh từ *coordination* → cần tính từ. *physical* (thuộc về thể chất). Để ý các cụm cùng hàng cũng là tính từ + danh từ: *visual skills, social interaction*.
 
 ### Ví dụ 3 ([TS2026.04] Sở GD&ĐT Bắc Ninh – mã đề chẵn, câu 3)
 
-> They struggle to rest, feel dissatisfied (2) __________ what they've achieved, and are often (3) __________ when comparing themselves to others.
+> They struggle to rest, feel dissatisfied (2) \_\_\_\_\_\_\_\_ what they've achieved, and are often (3) \_\_\_\_\_\_\_\_ when comparing themselves to others.
 >
-> A. disappointed  B. disappoint  C. disappoints  D. disappointing
+> A. disappointed &emsp; B. disappoint &emsp; C. disappoints &emsp; D. disappointing
 
 **Đáp án: A.** Sau *are often* cần tính từ (loại B, C là động từ). Chủ ngữ *They* (người trẻ) là người **cảm thấy** thất vọng → đuôi *-ed*: *disappointed*.
 
@@ -95,45 +95,35 @@ Cặp hay gặp: *bored / boring, tired / tiring, excited / exciting, disappoint
 
 Tất cả câu dưới đây là tự soạn.
 
-1. She sings ______.
+**1.** She sings \_\_\_\_\_\_\_\_.  
+A. beautiful &emsp; B. beautifully &emsp; C. beauty &emsp; D. beautify
 
-   A. beautiful  B. beautifully  C. beauty  D. beautify
+**2.** This is an \_\_\_\_\_\_\_\_ book. I read it twice.  
+A. interest &emsp; B. interested &emsp; C. interesting &emsp; D. interestingly
 
-2. This is an ______ book. I read it twice.
+**3.** I am very \_\_\_\_\_\_\_\_ in science.  
+A. interest &emsp; B. interested &emsp; C. interesting &emsp; D. interestingly
 
-   A. interest  B. interested  C. interesting  D. interestingly
+**4.** The \_\_\_\_\_\_\_\_ of the plan depends on all of us.  
+A. succeed &emsp; B. successful &emsp; C. success &emsp; D. successfully
 
-3. I am very ______ in science.
+**5.** He looks \_\_\_\_\_\_\_\_ today.  
+A. happy &emsp; B. happily &emsp; C. happiness &emsp; D. happen
 
-   A. interest  B. interested  C. interesting  D. interestingly
+**6.** The children played \_\_\_\_\_\_\_\_ in the park.  
+A. happy &emsp; B. happily &emsp; C. happiness &emsp; D. happier
 
-4. The ______ of the plan depends on all of us.
+**7.** We need to make a \_\_\_\_\_\_\_\_ decision.  
+A. quick &emsp; B. quickly &emsp; C. quickness &emsp; D. quicken
 
-   A. succeed  B. successful  C. success  D. successfully
+**8.** This app is \_\_\_\_\_\_\_\_ useful for students.  
+A. extreme &emsp; B. extremely &emsp; C. extremity &emsp; D. extremes
 
-5. He looks ______ today.
+**9.** Many \_\_\_\_\_\_\_\_ joined the clean-up event last Sunday.  
+A. volunteer &emsp; B. volunteers &emsp; C. voluntary &emsp; D. voluntarily
 
-   A. happy  B. happily  C. happiness  D. happen
-
-6. The children played ______ in the park.
-
-   A. happy  B. happily  C. happiness  D. happier
-
-7. We need to make a ______ decision.
-
-   A. quick  B. quickly  C. quickness  D. quicken
-
-8. This app is ______ useful for students.
-
-   A. extreme  B. extremely  C. extremity  D. extremes
-
-9. Many ______ joined the clean-up event last Sunday.
-
-   A. volunteer  B. volunteers  C. voluntary  D. voluntarily
-
-10. The new rules will ______ affect our school.
-
-    A. direct  B. directly  C. direction  D. director
+**10.** The new rules will \_\_\_\_\_\_\_\_ affect our school.  
+A. direct &emsp; B. directly &emsp; C. direction &emsp; D. director
 
 Luyện thêm: các câu từ loại trong khối quảng cáo, tờ rơi (câu 1–12) của các đề thi thử trong thư mục `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`. Trước khi dịch, viết ra từ đứng trước và sau chỗ trống.
 

@@ -47,7 +47,7 @@ Bẫy hay gặp: phương án **đúng ngữ pháp nhưng nghĩa ngược** vớ
 
 ### Ví dụ 1: Sở GD&ĐT Bắc Ninh (mã đề chẵn, TS2026.04), câu 19
 
-> If stress becomes persistent and low-level, however, the brain, heart, lungs, vessels and muscles become chronically over or under-activated. (19) __________. Acute stress can also be harmful in certain situations.
+> If stress becomes persistent and low-level, however, the brain, heart, lungs, vessels and muscles become chronically over or under-activated. (19) \_\_\_\_\_\_\_\_. Acute stress can also be harmful in certain situations.
 >
 > A. This is not necessarily harmful to people's physical and psychological conditions
 > B. This may produce physical or psychological damage over time
@@ -58,7 +58,7 @@ Bẫy hay gặp: phương án **đúng ngữ pháp nhưng nghĩa ngược** vớ
 
 ### Ví dụ 2: Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 năm 2026, câu 20
 
-> Selfies serve various purposes beyond just capturing images. (20) _______ . Additionally, selfies can be a form of self-expression…
+> Selfies serve various purposes beyond just capturing images. (20) \_\_\_\_\_\_\_\_ . Additionally, selfies can be a form of self-expression…
 >
 > A. A visual diary of significant life events is a typical example of many people's vacations and celebrations
 > B. Using them to create a visual diary, vacations and celebrations are significant life events for many people
@@ -69,7 +69,7 @@ Bẫy hay gặp: phương án **đúng ngữ pháp nhưng nghĩa ngược** vớ
 
 ### Ví dụ 3: Sở GD-ĐT Ninh Bình, đề thi thử TN THPT năm 2026 (đề số 19), câu 21
 
-> …they continued their research and eventually succeeded in isolating radium in its pure form after four years of strenuous effort. (21) ________ .
+> …they continued their research and eventually succeeded in isolating radium in its pure form after four years of strenuous effort. (21) \_\_\_\_\_\_\_\_ .
 >
 > A. On the contrary, many of the element's unique properties were identified during this period
 > B. Besides, they also identified many of the element's unique properties during this period
@@ -102,19 +102,45 @@ Bẫy hay gặp: phương án **đúng ngữ pháp nhưng nghĩa ngược** vớ
 
 > **SCHOOL GARDENS**
 >
-> Many schools in Vietnam now have small gardens. Students, (1) ______, grow vegetables and flowers there. (2) ______. For example, they learn how plants grow and why water is important. Working in the garden, (3) ______. Teachers say that the garden helps students relax, make friends, and (4) ______. (5) ______.
+> Many schools in Vietnam now have small gardens. Students, (1) \_\_\_\_\_\_\_\_, grow vegetables and flowers there. (2) \_\_\_\_\_\_\_\_. For example, they learn how plants grow and why water is important. Working in the garden, (3) \_\_\_\_\_\_\_\_. Teachers say that the garden helps students relax, make friends, and (4) \_\_\_\_\_\_\_\_. (5) \_\_\_\_\_\_\_\_.
 
-1. A. who work in groups every week  B. work in groups every week  C. they work in groups  D. are working in groups
-2. A. However, gardening is a waste of time for students  B. Gardening teaches students many useful lessons  C. Students never go to the garden  D. Because gardening is fun
-3. A. the vegetables grow very fast  B. students also become more active and healthy  C. healthy food is important  D. the garden looks beautiful
-4. A. to feel happier  B. feeling happier  C. feel happier  D. happiness
-5. A. As a result, more schools are planning to build their own gardens  B. On the contrary, schools want to close their gardens  C. Although many schools have gardens  D. Students who grow vegetables
-6. The festival, ______, attracts thousands of visitors.
-   A. held every spring in Hue  B. is held every spring in Hue  C. it is held every spring  D. holding every spring in Hue
-7. Living in a big city, ______.
-   A. traffic jams are a problem for Nam  B. Nam often gets stuck in traffic jams  C. it is noisy for Nam  D. the noise annoys Nam
-8. The club offers free lessons in English, maths, and ______.
-   A. to study science  B. science  C. scientific  D. studying science
+**1.** A. who work in groups every week  
+B. work in groups every week  
+C. they work in groups  
+D. are working in groups
+
+**2.** A. However, gardening is a waste of time for students  
+B. Gardening teaches students many useful lessons  
+C. Students never go to the garden  
+D. Because gardening is fun
+
+**3.** A. the vegetables grow very fast  
+B. students also become more active and healthy  
+C. healthy food is important  
+D. the garden looks beautiful
+
+**4.**  
+A. to feel happier &emsp; B. feeling happier &emsp; C. feel happier &emsp; D. happiness
+
+**5.** A. As a result, more schools are planning to build their own gardens  
+B. On the contrary, schools want to close their gardens  
+C. Although many schools have gardens  
+D. Students who grow vegetables
+
+**6.** The festival, \_\_\_\_\_\_\_\_, attracts thousands of visitors.  
+A. held every spring in Hue  
+B. is held every spring in Hue  
+C. it is held every spring  
+D. holding every spring in Hue
+
+**7.** Living in a big city, \_\_\_\_\_\_\_\_.  
+A. traffic jams are a problem for Nam  
+B. Nam often gets stuck in traffic jams  
+C. it is noisy for Nam  
+D. the noise annoys Nam
+
+**8.** The club offers free lessons in English, maths, and \_\_\_\_\_\_\_\_.  
+A. to study science &emsp; B. science &emsp; C. scientific &emsp; D. studying science
 
 **Luyện thêm:** file `29 BÀI TẬP ĐIỀN TỪ (145 CÂU)` trong thư mục `60 bài đọc hiểu…`, làm EXERCISE 1–6. File này điền từ đơn lẻ (kiểu đề cũ), nhưng vẫn áp dụng đúng quy trình: xem câu thiếu gì trước, rồi mới xét nghĩa.
 

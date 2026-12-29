@@ -69,7 +69,7 @@ Công thức: **The + so sánh hơn + S + V, the + so sánh hơn + S + V**
 
 ### Ví dụ 1: Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 11), câu 4
 
-> Furthermore, there will be interactive workshops on stress management and basic first aid; the more you participate, (4) \_\_\_ equipped you will become.
+> Furthermore, there will be interactive workshops on stress management and basic first aid; the more you participate, (4) \_\_\_\_\_\_\_\_ equipped you will become.
 >
 > A. the best
 > B. the better
@@ -80,7 +80,7 @@ Công thức: **The + so sánh hơn + S + V, the + so sánh hơn + S + V**
 
 ### Ví dụ 2: Liên trường THPT Hải Phòng, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 16), câu 4
 
-> (4) \_\_\_ people have used SmartMove, the cleaner and quieter the city has become.
+> (4) \_\_\_\_\_\_\_\_ people have used SmartMove, the cleaner and quieter the city has become.
 >
 > A. The much
 > B. The more
@@ -91,7 +91,7 @@ Công thức: **The + so sánh hơn + S + V, the + so sánh hơn + S + V**
 
 ### Ví dụ 3: Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026, đề lẻ (bộ đề chọn lọc, đề 18), câu 2
 
-> This therapy utilizes devices (1) \_\_\_ emit light approximately 20 times (2) \_\_\_ standard indoor lighting, measured at about 10,000 lux.
+> This therapy utilizes devices (1) \_\_\_\_\_\_\_\_ emit light approximately 20 times (2) \_\_\_\_\_\_\_\_ standard indoor lighting, measured at about 10,000 lux.
 >
 > A. as brighter than
 > B. so bright as
@@ -122,26 +122,35 @@ Công thức: **The + so sánh hơn + S + V, the + so sánh hơn + S + V**
 
 Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
 
-1. My house is \_\_\_ than yours.
-   A. big  B. bigger  C. biggest  D. more big
-2. This book is \_\_\_ than that one.
-   A. interestinger  B. most interesting  C. more interesting  D. as interesting
-3. Nam is \_\_\_ student in my class.
-   A. tall  B. taller  C. the tallest  D. the most tall
-4. Today is \_\_\_ than yesterday. It's freezing!
-   A. bad  B. worse  C. worst  D. the worst
-5. My sister is as \_\_\_ as my mother.
-   A. beautiful  B. more beautiful  C. most beautiful  D. beautifuler
-6. The more you exercise, \_\_\_ you feel.
-   A. the good  B. better  C. the better  D. the best
-7. \_\_\_ you study, the more you learn.
-   A. More  B. The most  C. The more  D. Most
-8. Living in the city is \_\_\_ than living in the countryside.
-   A. expensive  B. more expensive  C. expensiver  D. the most expensive
-9. This room is three times \_\_\_ that room.
-   A. as big as  B. bigger as  C. as bigger than  D. big than
-10. This is \_\_\_ film I have ever seen.
-    A. good  B. better  C. the best  D. the better
+**1.** My house is \_\_\_\_\_\_\_\_ than yours.  
+A. big &emsp; B. bigger &emsp; C. biggest &emsp; D. more big
+
+**2.** This book is \_\_\_\_\_\_\_\_ than that one.  
+A. interestinger &emsp; B. most interesting &emsp; C. more interesting &emsp; D. as interesting
+
+**3.** Nam is \_\_\_\_\_\_\_\_ student in my class.  
+A. tall &emsp; B. taller &emsp; C. the tallest &emsp; D. the most tall
+
+**4.** Today is \_\_\_\_\_\_\_\_ than yesterday. It's freezing!  
+A. bad &emsp; B. worse &emsp; C. worst &emsp; D. the worst
+
+**5.** My sister is as \_\_\_\_\_\_\_\_ as my mother.  
+A. beautiful &emsp; B. more beautiful &emsp; C. most beautiful &emsp; D. beautifuler
+
+**6.** The more you exercise, \_\_\_\_\_\_\_\_ you feel.  
+A. the good &emsp; B. better &emsp; C. the better &emsp; D. the best
+
+**7.** \_\_\_\_\_\_\_\_ you study, the more you learn.  
+A. More &emsp; B. The most &emsp; C. The more &emsp; D. Most
+
+**8.** Living in the city is \_\_\_\_\_\_\_\_ than living in the countryside.  
+A. expensive &emsp; B. more expensive &emsp; C. expensiver &emsp; D. the most expensive
+
+**9.** This room is three times \_\_\_\_\_\_\_\_ that room.  
+A. as big as &emsp; B. bigger as &emsp; C. as bigger than &emsp; D. big than
+
+**10.** This is \_\_\_\_\_\_\_\_ film I have ever seen.  
+A. good &emsp; B. better &emsp; C. the best &emsp; D. the better
 
 **Kiểm tra giữa giai đoạn (45 phút còn lại của buổi):**
 

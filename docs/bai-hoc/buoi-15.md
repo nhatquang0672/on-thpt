@@ -68,7 +68,7 @@ Nhóm này thường nói về **mong muốn, kế hoạch, quyết định** (h
 
 ### Ví dụ 1: Sở GD&ĐT Bắc Ninh (mã đề chẵn, TS2026.04) (bộ đề chọn lọc, đề 1), câu 4
 
-> We aim (4) \_\_\_ the root of early burnout, why society continues to (5) \_\_\_ pressure on young people, and how you can create a healthier, slower life.
+> We aim (4) \_\_\_\_\_\_\_\_ the root of early burnout, why society continues to (5) \_\_\_\_\_\_\_\_ pressure on young people, and how you can create a healthier, slower life.
 >
 > A. exploring
 > B. to exploring
@@ -79,7 +79,7 @@ Nhóm này thường nói về **mong muốn, kế hoạch, quyết định** (h
 
 ### Ví dụ 2: THPT Chuyên Bắc Giang, lần 1 năm 2026 (bộ đề chọn lọc, đề 2), câu 11
 
-> Finally, travelers should consider (11) \_\_\_ local events or small group activities, which enables them to engage (12) \_\_\_ with other people while still uncovering hidden gems off the beaten path.
+> Finally, travelers should consider (11) \_\_\_\_\_\_\_\_ local events or small group activities, which enables them to engage (12) \_\_\_\_\_\_\_\_ with other people while still uncovering hidden gems off the beaten path.
 >
 > A. join
 > B. joining
@@ -90,7 +90,7 @@ Nhóm này thường nói về **mong muốn, kế hoạch, quyết định** (h
 
 ### Ví dụ 3: Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026, đề lẻ (bộ đề chọn lọc, đề 18), câu 5
 
-> Positioning: Sit at the manufacturer's recommended distance, allowing light (5) \_\_\_ your eyes indirectly without staring directly into the lamp.
+> Positioning: Sit at the manufacturer's recommended distance, allowing light (5) \_\_\_\_\_\_\_\_ your eyes indirectly without staring directly into the lamp.
 >
 > A. reach
 > B. to reach
@@ -103,7 +103,7 @@ Nhóm này thường nói về **mong muốn, kế hoạch, quyết định** (h
 
 - Nhìn **động từ ngay trước** chỗ trống: thuộc nhóm to V hay nhóm V-ing?
 - Trước chỗ trống là **giới từ** → chọn V-ing.
-- Có cấu trúc *allow/encourage/ask + người/vật + \_\_\_* → chọn to V.
+- Có cấu trúc *allow/encourage/ask + người/vật + \_\_\_\_\_\_\_\_* → chọn to V.
 - Phương án *to + V-ing* (*to exploring, to joining*) chỉ đúng khi *to* là giới từ (*look forward to, be used to*); còn lại loại ngay.
 - Câu đã đủ nghĩa, chỗ trống trả lời câu hỏi "để làm gì?" → to V.
 
@@ -121,26 +121,35 @@ Nhóm này thường nói về **mong muốn, kế hoạch, quyết định** (h
 
 Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
 
-1. I hope \_\_\_ my grandparents this summer.
-   A. visit  B. visiting  C. to visit  D. to visiting
-2. She enjoys \_\_\_ to music in the evening.
-   A. listen  B. listening  C. to listen  D. listened
-3. You should avoid \_\_\_ your phone before bed.
-   A. use  B. to use  C. using  D. used
-4. We decided \_\_\_ a new club at school.
-   A. start  B. to start  C. starting  D. started
-5. Thank you for \_\_\_ me with my homework.
-   A. help  B. to help  C. helped  D. helping
-6. The teacher encouraged us \_\_\_ more English books.
-   A. read  B. to read  C. reading  D. reads
-7. I'm looking forward to \_\_\_ you soon.
-   A. see  B. seeing  C. to see  D. saw
-8. Have you considered \_\_\_ a part-time job?
-   A. get  B. to get  C. getting  D. got
-9. He saves money \_\_\_ a new laptop.
-   A. buy  B. buying  C. to buy  D. bought
-10. \_\_\_ every morning helps you stay healthy.
-    A. Run  B. Running  C. To running  D. Ran
+**1.** I hope \_\_\_\_\_\_\_\_ my grandparents this summer.  
+A. visit &emsp; B. visiting &emsp; C. to visit &emsp; D. to visiting
+
+**2.** She enjoys \_\_\_\_\_\_\_\_ to music in the evening.  
+A. listen &emsp; B. listening &emsp; C. to listen &emsp; D. listened
+
+**3.** You should avoid \_\_\_\_\_\_\_\_ your phone before bed.  
+A. use &emsp; B. to use &emsp; C. using &emsp; D. used
+
+**4.** We decided \_\_\_\_\_\_\_\_ a new club at school.  
+A. start &emsp; B. to start &emsp; C. starting &emsp; D. started
+
+**5.** Thank you for \_\_\_\_\_\_\_\_ me with my homework.  
+A. help &emsp; B. to help &emsp; C. helped &emsp; D. helping
+
+**6.** The teacher encouraged us \_\_\_\_\_\_\_\_ more English books.  
+A. read &emsp; B. to read &emsp; C. reading &emsp; D. reads
+
+**7.** I'm looking forward to \_\_\_\_\_\_\_\_ you soon.  
+A. see &emsp; B. seeing &emsp; C. to see &emsp; D. saw
+
+**8.** Have you considered \_\_\_\_\_\_\_\_ a part-time job?  
+A. get &emsp; B. to get &emsp; C. getting &emsp; D. got
+
+**9.** He saves money \_\_\_\_\_\_\_\_ a new laptop.  
+A. buy &emsp; B. buying &emsp; C. to buy &emsp; D. bought
+
+**10.** \_\_\_\_\_\_\_\_ every morning helps you stay healthy.  
+A. Run &emsp; B. Running &emsp; C. To running &emsp; D. Ran
 
 Luyện thêm câu thật trong bộ `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`: đề 9 câu 6 (*want to create*), đề 21 câu 6 (*be organized to foster*).
 
