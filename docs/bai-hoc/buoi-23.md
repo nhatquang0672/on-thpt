@@ -10,59 +10,51 @@
 
 ## Kiến thức cần nhớ
 
-### 1. Bố cục lá thư: 5 bước cố định
+### 1. Bố cục 5 bước
 
-Đề thường cho sẵn **lời chào** (*Dear …*) ở trên và **lời ký** (*Best regards, …*) ở dưới. Học sinh chỉ xếp 5 câu ở giữa theo thứ tự này:
+Đề cho sẵn lời chào (*Dear …*) và lời ký (*Best regards, …*). Chỉ xếp 5 câu giữa:
 
-| Bước | Phần                          | Câu thường bắt đầu bằng                                      |
-| ---- | ----------------------------- | ------------------------------------------------------------ |
-| 1    | Hỏi thăm / lý do viết thư     | *I hope you are doing well. I am writing to …*               |
-| 2    | Giới thiệu, bối cảnh          | *I am eighteen years old … / We have completed …*            |
-| 3    | Nội dung chính, thêm chi tiết | *I also … / In addition, … / This remarkable man …*          |
-| 4    | Đề nghị, yêu cầu              | *I am available on … / Could you …? / Please let me know …*  |
-| 5    | Câu kết                       | *I look forward to hearing from you. / Looking forward to …* |
+| Bước | Phần                     | Câu thường bắt đầu bằng                                      |
+| ---- | ------------------------ | ------------------------------------------------------------ |
+| 1    | Hỏi thăm, lý do viết thư | *I hope you are doing well. / I am writing to …*             |
+| 2    | Giới thiệu, bối cảnh     | *I am eighteen years old … / We have completed …*            |
+| 3    | Nội dung chính, thêm ý   | *I also … / In addition, … / This remarkable man …*          |
+| 4    | Đề nghị, yêu cầu         | *Could you …? / I would be grateful if … / I am available …* |
+| 5    | Câu kết                  | *I look forward to hearing from you. / Please let me know …* |
 
-### 2. Cụm mở đầu thư (câu 1)
+### 2. Cụm hay gặp
 
-| Cụm                                        | Nghĩa                                                       |
-| ------------------------------------------ | ----------------------------------------------------------- |
-| *I hope you are doing well.*               | Mong bạn/anh/chị vẫn khỏe.                                  |
-| *Thank you for your letter/email.*         | Cảm ơn thư của bạn.                                         |
-| *I am writing to + V …*                    | Tôi viết thư này để …                                       |
-| *I am writing to express my interest in …* | Tôi viết thư để bày tỏ mong muốn được … (xin việc, xin học) |
-| *I am writing to complain about …*         | Tôi viết thư để phàn nàn về …                               |
-| *We would like to introduce …*             | Chúng tôi xin giới thiệu …                                  |
+| Cụm                                                        | Nghĩa                                       | Vị trí  |
+| ---------------------------------------------------------- | ------------------------------------------- | ------- |
+| *I am writing to + V / to express my interest in …*        | Tôi viết thư để … / bày tỏ mong muốn được … | Câu 1   |
+| *I am writing to complain about …*                         | Tôi viết thư để phàn nàn về …               | Câu 1   |
+| *We would like to introduce …*                             | Chúng tôi xin giới thiệu …                  | Câu 1   |
+| *Could you please …? / I would be grateful if you could …* | Anh/chị vui lòng … / Tôi rất biết ơn nếu …  | Câu 4   |
+| *Please find attached my CV.*                              | Xin gửi kèm CV của tôi.                     | Câu 4–5 |
 
-Ví dụ: *I am writing to ask about your summer course.* (Tôi viết thư để hỏi về khóa học hè của quý trung tâm.)
+### 3. So sánh: thư trang trọng và thư bạn bè
 
-### 3. Cụm đề nghị và kết thư (câu 4, câu 5)
+|          | Trang trọng                                              | Bạn bè                                  |
+| -------- | -------------------------------------------------------- | --------------------------------------- |
+| Lời chào | *Dear Sir or Madam,* (không biết tên) / *Dear Mr Brown,* | *Hi Jack, / Dear Lan,*                  |
+| Lời ký   | *Yours faithfully,* / *Yours sincerely, Best regards,*   | *Best wishes, / Love,*                  |
+| Câu 1    | *I am writing to …*                                      | *Thanks for your email. / How are you?* |
+| Câu cuối | *I look forward to hearing from you.*                    | *Write back soon!*                      |
 
-| Cụm                                            | Nghĩa                                   |
-| ---------------------------------------------- | --------------------------------------- |
-| *Could you please …?*                          | Anh/chị có thể vui lòng …?              |
-| *I would be grateful if you could …*           | Tôi sẽ rất biết ơn nếu anh/chị có thể … |
-| *Please let me know …*                         | Vui lòng cho tôi biết …                 |
-| *Please find attached my CV.*                  | Xin gửi kèm CV của tôi.                 |
-| *I look forward to hearing from you.*          | Tôi mong nhận được hồi âm.              |
-| *Looking forward to our discussion / meeting.* | Rất mong chờ buổi thảo luận / gặp mặt.  |
-| *Write back soon!*                             | Viết thư lại sớm nhé! (thư bạn bè)      |
+*Dear Sir or Madam* → *Yours faithfully*; biết tên → *Yours sincerely*.
 
-Lưu ý: *look forward to* + **V-ing** hoặc danh từ: *I look forward to hearing from you* (không viết *to hear*).
+### 4. So sánh: *look forward to* + V-ing và *want to* + V
 
-### 4. Lời chào và lời ký đi theo cặp
+|           | *look forward to* (mong chờ)              | *want to, hope to* (muốn, mong)     |
+| --------- | ----------------------------------------- | ----------------------------------- |
+| *to* là   | giới từ                                   | một phần của to V                   |
+| Công thức | + V-ing / danh từ                         | + V nguyên mẫu                      |
+| Ví dụ     | *I look forward to **hearing** from you.* | *I hope to **hear** from you soon.* |
 
-| Lời chào                     | Lời ký                             | Khi nào                                  |
-| ---------------------------- | ---------------------------------- | ---------------------------------------- |
-| *Dear Sir or Madam,*         | *Yours faithfully,*                | Không biết tên người nhận                |
-| *Dear Mr Brown / Ms Taylor,* | *Yours sincerely, / Best regards,* | Biết tên, thư trang trọng                |
-| *Dear Students,*             | *Yours sincerely,*                 | Thư thông báo của câu lạc bộ, nhà trường |
-| *Hi Jack, / Dear Lan,*       | *Best wishes, / Love,*             | Thư, email cho bạn bè                    |
+### 5. Từ nối và đại từ xếp câu giữa
 
-### 5. Từ nối và đại từ giúp xếp câu giữa
-
-- *also, In addition, Moreover* → câu đó đứng **sau** một câu cùng ý.
-- *this, these, his, them* → câu đó đứng **sau** câu có danh từ mà nó thay thế.
-  - *We would like to introduce Dr. Le.* → *This remarkable man spent his life…* (Chúng tôi xin giới thiệu bác sĩ Lê. → Người đàn ông đáng kính này …)
+- *also, In addition, Moreover* → đứng **sau** câu cùng ý.
+- *this, these, his, them* → đứng **sau** câu có danh từ được thay: *We would like to introduce Dr. Le.* → *This remarkable man …* (Người đàn ông đáng kính này …). Xem thêm bảng it/they/this/these ở buổi 24.
 
 ## Ví dụ trong đề thi
 
@@ -130,19 +122,16 @@ Lưu ý: *look forward to* + **V-ing** hoặc danh từ: *I look forward to hear
 
 ## Mẹo làm bài
 
-- Tìm câu có *I am writing to / I hope you are well / We would like to introduce* → câu 1. Loại ngay phương án không bắt đầu bằng câu đó.
-- Tìm câu có *look forward to / Please let me know / Write back soon* → câu cuối.
-- Câu có *also, In addition* không bao giờ là câu 1.
-- Câu có *this, his, them* phải đứng sau câu nhắc đến người/vật đó.
+- Tìm câu 1 (*I am writing to, I hope you are well, We would like to introduce*) và câu cuối (*look forward to, Please let me know, Write back soon*); thường đã đủ loại 3 phương án.
+- Câu có *also, In addition, this, his, them* không bao giờ là câu 1.
 
 ## Lỗi hay gặp
 
-| Sai                                                      | Đúng                                         |
-| -------------------------------------------------------- | -------------------------------------------- |
-| Đặt câu kể kinh nghiệm lên đầu, trước *I am writing to…* | *I am writing to…* luôn là câu 1             |
-| Đặt câu có *also* ngay sau câu mở đầu                    | Câu *also* đứng sau câu cùng ý mà nó bổ sung |
-| *I look forward to hear from you.*                       | *I look forward to hearing from you.*        |
-| *Dear Sir or Madam, … Yours sincerely,*                  | *Dear Sir or Madam, … Yours faithfully,*     |
+| Sai                                             | Đúng                                     |
+| ----------------------------------------------- | ---------------------------------------- |
+| Đặt câu kể kinh nghiệm trước *I am writing to…* | *I am writing to…* luôn là câu 1         |
+| *I look forward to hear from you.*              | *I look forward to hearing from you.*    |
+| *Dear Sir or Madam, … Yours sincerely,*         | *Dear Sir or Madam, … Yours faithfully,* |
 
 ## Bài tập
 

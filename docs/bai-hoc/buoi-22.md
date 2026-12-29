@@ -12,37 +12,38 @@
 
 ### 1. Quy trình 4 bước
 
-1. **Tìm câu mở đầu:** lời chào, câu gây chú ý, hoặc câu kể một chuyện mới (bảng ở mục 2). Xem phương án nào bắt đầu bằng câu đó, loại các phương án còn lại.
-2. **Dùng luật xen kẽ:** hai người nói lần lượt. Hội thoại 3 câu: **A – B – A**. Hội thoại 5 câu: **A – B – A – B – A**. Người nói câu mở đầu cũng nói câu 3 và câu 5.
-3. **Tìm một cặp chắc chắn:** câu hỏi và câu trả lời của nó (mục 3). Phương án nào không đặt cặp này liền nhau → loại.
-4. **Kiểm tra câu kết:** thường là cảm ơn, đồng ý, hẹn gặp, chúc.
+1. **Tìm câu 1:** lời chào, *Look!*, *Excuse me*, hoặc kể chuyện mới. Loại phương án không bắt đầu bằng câu đó.
+2. **Luật xen kẽ:** 3 câu = A – B – A; 5 câu = A – B – A – B – A. Người nói câu 1 nói cả câu 3 và 5.
+3. **Tìm một cặp hỏi – đáp:** loại phương án tách cặp đó ra.
+4. **Kiểm tra câu cuối:** cảm ơn, đồng ý, hẹn gặp, chúc.
 
-### 2. Câu mở đầu và câu kết hay gặp
+### 2. So sánh: câu mở đầu và câu kết
 
-| Câu mở đầu (câu 1)                                       | Câu kết (câu cuối)                                                       |
-| -------------------------------------------------------- | ------------------------------------------------------------------------ |
-| *Hi / Hello + tên!*                                      | *Thanks a lot! / Thank you for your help.*                               |
-| *Look! …* (Nhìn này!) / *Guess what!* (Đoán xem!)        | *See you then! / See you tomorrow.*                                      |
-| *Excuse me, …* (Xin lỗi, cho tôi hỏi…)                   | *Great idea! / That sounds perfect!*                                     |
-| *I've just … / I got a new … yesterday.* (kể chuyện mới) | *Good luck! / Have fun!*                                                 |
-| *Have you heard about …?* (Bạn nghe chuyện … chưa?)      | *I think we'll make a real difference together.* (câu cảm xúc, tổng kết) |
+|              | Câu mở đầu (câu 1)                                                                          | Câu kết (câu cuối)                                       |
+| ------------ | ------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| Dấu hiệu     | *Hi/Hello + tên, Look!, Guess what!, Excuse me, …*                                          | *Thanks a lot, See you then, Great idea!, Good luck!*    |
+| Kể, tổng kết | *I've just … / Have you heard about …?* (nghe chưa?)                                        | Câu tổng kết cảm xúc: *I think we'll make a difference.* |
+| Không thể là | Câu mở bằng *Yes, No, Sure, Of course, That's, I agree*; câu có *it/that* chỉ thứ chưa nhắc | Câu mở ra chuyện mới, chưa ai đáp                        |
 
-Dấu hiệu **không thể** là câu mở đầu: câu bắt đầu bằng *Yes, No, Sure, Of course, Really?, That's…, Thank you…*, hoặc có *it, that, there* chỉ một thứ chưa được nhắc tới.
+### 3. Cặp hỏi – đáp đi liền nhau
 
-### 3. Các cặp hỏi – đáp đi liền nhau
+| Câu trước                                 | Câu sau                                        |
+| ----------------------------------------- | ---------------------------------------------- |
+| Yes/No: *Have you signed up yet?*         | *Yes, I signed up last week!* / *Not really.*  |
+| Wh-: *How does it work?*                  | Thông tin: *It uses special light and water.*  |
+| Gợi ý: *Why don't we …? / Let's …*        | *Great idea!* / *Sorry, I can't.*              |
+| Mời: *Do you want …? / Would you like …?* | *Yes, please!* / *I'd love to.*                |
+| Tin vui / tin buồn                        | *Congratulations!* / *I'm sorry to hear that.* |
+| Ý kiến: *These events are useful.*        | *I agree.* / *That's true.*                    |
+| Cảm ơn: *Thank you for your help.*        | *You're welcome.* / *No problem.*              |
 
-| Câu trước                                          | Câu sau (đáp lại)                             |
-| -------------------------------------------------- | --------------------------------------------- |
-| Câu hỏi Yes/No: *Have you signed up yet?*          | *Yes, I signed up last week!* / *Not really.* |
-| Câu hỏi Wh-: *How does it work?*                   | Thông tin: *It uses special light and water.* |
-| Gợi ý: *Why don't we …? / Let's …*                 | *Great idea!* / *Sorry, I can't.*             |
-| Mời, đề nghị: *Do you want …? / Would you like …?* | *Yes, please!* / *I'd love to.*               |
-| Tin vui: *I won the contest!*                      | *Congratulations!* / *That's awesome!*        |
-| Tin buồn: *I failed my test.*                      | *I'm sorry to hear that.*                     |
-| Ý kiến: *These events are useful.*                 | *I agree.* / *That's true.*                   |
-| Cảm ơn: *Thank you for your help.*                 | *You're welcome.* / *No problem.*             |
+### 4. So sánh: hội thoại, lá thư, đoạn văn
 
-Ví dụ: *Do you have a gym in mind?* (Bạn đã chọn được phòng gym nào chưa?) → *Yes, there's one near my office.* (Có, có một chỗ gần văn phòng tôi.)
+|              | Hội thoại (buổi này)             | Lá thư (buổi 23)                   | Đoạn văn (buổi 24)                  |
+| ------------ | -------------------------------- | ---------------------------------- | ----------------------------------- |
+| Câu 1        | Lời chào, *Look!*, kể chuyện mới | *I am writing to … / I hope you …* | Câu nói chung, không có *this/they* |
+| Dấu hiệu nối | Cặp hỏi – đáp, luật xen kẽ       | *also*, *this/his* + bố cục 5 bước | Từ nối, *this/these + N*, chuỗi ý   |
+| Câu cuối     | *Thanks, See you, Great idea*    | *I look forward to …, Let me know* | *Overall, In short*, ý mở rộng      |
 
 ## Ví dụ trong đề thi
 
@@ -88,19 +89,17 @@ Ví dụ: *Do you have a gym in mind?* (Bạn đã chọn được phòng gym n�
 
 ## Mẹo làm bài
 
-- Đếm số câu của mỗi người trước: ai có 3 câu (trong bài 5 câu) thì người đó nói câu 1, 3, 5.
-- Câu bắt đầu bằng *Yes, No, Sure, Of course, That's…, I agree* **không bao giờ** đứng đầu.
-- Tìm dấu chấm hỏi: câu hỏi nào cũng phải có câu trả lời ngay sau.
-- Thường chỉ cần xác định câu 1 và một cặp hỏi – đáp là đủ loại 3 phương án.
+- Bài 5 câu: ai có 3 câu thì người đó nói câu 1, 3, 5.
+- Câu hỏi nào (trừ câu cuối) cũng có câu trả lời ngay sau.
+- Chỉ cần câu 1 và một cặp hỏi – đáp là loại được 3 phương án.
 
 ## Lỗi hay gặp
 
-| Sai                                               | Đúng                                                    |
-| ------------------------------------------------- | ------------------------------------------------------- |
-| Chọn câu có *Yes, …* làm câu mở đầu               | Câu mở đầu là lời chào, *Look!*, hoặc kể chuyện mới     |
-| Để một người nói hai câu liền nhau                | Hai người nói xen kẽ: A – B – A – B – A                 |
-| Đặt *Thank you* ở giữa khi sau đó còn câu hỏi mới | *Thank you*, *See you* thường là câu cuối               |
-| Dịch hết 5 câu rồi mới nhìn phương án             | Tìm câu 1 → loại phương án → kiểm tra một cặp hỏi – đáp |
+| Sai                                   | Đúng                                          |
+| ------------------------------------- | --------------------------------------------- |
+| Chọn câu *Yes, …* làm câu 1           | Câu 1 là lời chào, *Look!*, kể chuyện mới     |
+| Để một người nói hai câu liền nhau    | Xen kẽ: A – B – A – B – A                     |
+| Dịch hết 5 câu rồi mới nhìn phương án | Tìm câu 1 → loại → kiểm tra một cặp hỏi – đáp |
 
 ## Bài tập
 
@@ -158,7 +157,7 @@ Làm xong mới xem đáp án: [đáp án buổi này](../dap-an/bai-hoc/buoi-22
 
 - Câu 1 = lời chào, *Look!*, *Excuse me*, hoặc kể chuyện mới.
 - Hai người nói xen kẽ: A – B – A (3 câu), A – B – A – B – A (5 câu).
-- Câu hỏi nào cũng có câu trả lời ngay sau nó.
+- Câu hỏi nào (trừ câu cuối) cũng có câu trả lời ngay sau.
 - *Yes, Sure, Of course, I agree* không bao giờ đứng đầu.
 - *Thanks, See you, Great idea* thường đứng cuối.
 

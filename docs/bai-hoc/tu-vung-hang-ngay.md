@@ -10,13 +10,13 @@
 
 ## Vì sao phải học từ mỗi ngày
 
-- "Từ vựng" và "Từ vựng theo ngữ cảnh" là nhãn xuất hiện nhiều nhất trong lời giải các đề thi thử.
-- Các câu đọc hiểu (23–40) cũng cần vốn từ: không biết từ thì không dò được từ khóa.
-- Học 15 phút mỗi ngày nhớ lâu hơn học dồn 2 tiếng một lần.
+- "Từ vựng", "Từ vựng theo ngữ cảnh" là nhãn gặp nhiều nhất trong lời giải đề thi thử.
+- Đọc hiểu (câu 23–40) cần vốn từ để dò từ khóa.
+- 15 phút mỗi ngày nhớ lâu hơn học dồn 2 tiếng một lần.
 
 ## Lịch ôn lặp lại giãn cách
 
-Mỗi thẻ được ôn lại sau những khoảng cách **dài dần**. Nhớ thì đẩy lịch xa hơn, quên thì quay về đầu.
+Mỗi thẻ được ôn sau khoảng cách **dài dần**: nhớ thì đẩy xa hơn, quên thì lùi lại như bảng.
 
 | Lần ôn | Sau khi học | Nếu nhớ          | Nếu quên        |
 | ------ | ----------- | ---------------- | --------------- |
@@ -26,22 +26,22 @@ Mỗi thẻ được ôn lại sau những khoảng cách **dài dần**. Nhớ 
 | Lần 4  | 14 ngày     | chuyển lần 5     | quay về lần 2   |
 | Lần 5  | 30 ngày     | coi như đã thuộc | quay về lần 2   |
 
-Dùng Anki (miễn phí trên máy tính và Android) thì phần mềm tự xếp lịch. Không dùng app thì làm hộp thẻ giấy chia 5 ngăn theo bảng trên.
+Anki (miễn phí trên máy tính và Android) tự xếp lịch. Không dùng app: hộp thẻ giấy 5 ngăn theo bảng.
 
 ### 15 phút mỗi ngày
 
-1. **5 phút đầu:** ôn hết các thẻ đến hạn hôm nay (luôn ôn thẻ cũ trước).
-2. **5 phút tiếp:** thêm **tối đa 10 thẻ mới**. Quá nhiều thẻ mới thì vài ngày sau sẽ bị ngợp.
-3. **5 phút cuối:** đọc to lại 3–5 câu gốc có từ mới, gạch chân từ đó.
+1. **5 phút đầu:** ôn hết thẻ đến hạn hôm nay (thẻ cũ trước).
+2. **5 phút tiếp:** thêm **tối đa 10 thẻ mới**.
+3. **5 phút cuối:** đọc to 3–5 câu gốc có từ mới.
 
-Quy tắc: thà 10 thẻ mỗi ngày đều đặn còn hơn 50 thẻ một ngày rồi bỏ cả tuần.
+Thà 10 thẻ mỗi ngày đều đặn còn hơn 50 thẻ một ngày rồi bỏ cả tuần.
 
 ## Cách làm một thẻ từ câu trong đề
 
-Lấy từ mới **ngay sau khi chữa** một bài tờ rơi hoặc một đề. Mỗi thẻ có 2 mặt:
+Lấy từ mới **ngay sau khi chữa** bài. Mỗi thẻ 2 mặt:
 
-- **Mặt trước:** nguyên câu trong đề, từ cần học được in đậm hoặc che đi.
-- **Mặt sau:** nghĩa tiếng Việt, loại từ, từ hay đi kèm, một câu ví dụ tự đặt, nguồn.
+- **Mặt trước:** nguyên câu trong đề, từ cần học in đậm hoặc che đi.
+- **Mặt sau:** nghĩa, loại từ, từ đi kèm, một câu tự đặt, nguồn.
 
 Ví dụ thẻ làm từ một câu trong file `50 TỜ RƠI - THÔNG BÁO`:
 
@@ -51,14 +51,14 @@ Ví dụ thẻ làm từ một câu trong file `50 TỜ RƠI - THÔNG BÁO`:
 
 Mẹo làm thẻ:
 
-- Học **cả cụm**, không học từ đơn lẻ: *rely **on***, *contribute **to***, *prevent somebody **from** V-ing*.
-- Ghi loại từ (n, v, adj, adv), vì đề hay hỏi từ loại (buổi 5–6).
-- Trong Anki, dùng kiểu thẻ **Cloze**: gõ **&#123;&#123;c1::raise awareness&#125;&#125;** để che cụm từ ở mặt trước.
+- Học **cả cụm**: *rely **on***, *contribute **to***, *prevent somebody **from** V-ing*.
+- Ghi loại từ (n, v, adj, adv): đề hay hỏi từ loại (buổi 5–6).
+- Anki: kiểu thẻ **Cloze**, gõ **&#123;&#123;c1::raise awareness&#125;&#125;** để che cụm từ.
 - Một thẻ chỉ một từ hoặc một cụm.
 
 ## Danh sách khởi đầu (khoảng 60 từ và cụm từ)
 
-Các từ dưới đây đều có trong các đề thi thử và tờ rơi của bộ tài liệu Drive. Làm thẻ cho 10 từ mỗi ngày trong tuần đầu, sau đó chuyển sang lấy từ mới từ chính các bài mình làm.
+Các từ dưới đây đều có trong đề thi thử và tờ rơi của bộ tài liệu Drive. Tuần đầu làm 10 thẻ mỗi ngày từ danh sách này, sau đó lấy từ chính các bài mình làm.
 
 ### Sức khỏe
 
@@ -163,13 +163,13 @@ Các từ dưới đây đều có trong các đề thi thử và tờ rơi củ
 
 ## Ôn từ cùng bài học
 
-- Buổi nào có cụm từ mới (buổi 14–16: giới từ, V-ing/to V, cụm động từ), làm thẻ ngay trong ngày học.
-- Đầu mỗi buổi học, 10 phút kiểm tra bài cũ có cả từ vựng trong tuần.
-- Giai đoạn luyện đề (buổi 32–41): mỗi đề chọn 10 từ mới đáng học nhất, ưu tiên từ nằm trong câu hỏi hoặc phương án.
+- Buổi có cụm từ mới (buổi 14–16) → làm thẻ ngay trong ngày.
+- Đầu mỗi buổi: 10 phút kiểm tra bài cũ, có cả từ vựng trong tuần.
+- Luyện đề (buổi 32–41): mỗi đề chọn 10 từ mới, ưu tiên từ trong câu hỏi và phương án.
 
 ## Ghi nhớ
 
 - 15 phút mỗi ngày: ôn thẻ cũ trước, thêm tối đa 10 thẻ mới.
-- Lịch ôn: 1 – 3 – 7 – 14 – 30 ngày; quên thì quay về đầu.
-- Mặt trước là câu thật trong đề, mặt sau là nghĩa + loại từ + từ đi kèm.
+- Lịch ôn: 1 – 3 – 7 – 14 – 30 ngày; quên thì lùi về lần 1 hoặc 2.
+- Mặt trước: câu thật trong đề; mặt sau: nghĩa + loại từ + từ đi kèm.
 - Học cả cụm (*rely on*, *prevent from*), không học từ đơn lẻ.

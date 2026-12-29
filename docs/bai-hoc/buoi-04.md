@@ -5,8 +5,8 @@
 ## Mục tiêu
 
 - Chọn đúng cụm chỉ lượng theo loại danh từ: *number, amount, deal, range, variety, plenty*.
-- Phân biệt *a number of* và *the number of*, chia đúng động từ phía sau.
-- Làm nhanh dạng "chọn một danh từ điền vào *a wide \_\_\_\_\_\_\_\_ of*" ở khối tờ rơi.
+- Phân biệt *a number of* và *the number of*, chia đúng động từ.
+- Làm nhanh dạng "*a wide \_\_\_\_\_\_\_\_ of*" ở khối tờ rơi.
 
 ## Kiến thức cần nhớ
 
@@ -14,45 +14,42 @@ Giống buổi 3: **nhìn danh từ sau *of*** trước, rồi mới chọn cụ
 
 ### Bảng cụm từ chỉ lượng
 
-| Cụm từ                              | Đi với                       | Nghĩa                   |
-| ----------------------------------- | ---------------------------- | ----------------------- |
-| a (large / great) number of         | danh từ số nhiều             | nhiều, một số lượng lớn |
-| a wide range of / a wide variety of | danh từ số nhiều             | nhiều loại, đa dạng     |
-| a large amount of                   | danh từ không đếm được       | một lượng lớn           |
-| a great deal of                     | danh từ không đếm được       | rất nhiều               |
-| a lot of / lots of / plenty of      | số nhiều hoặc không đếm được | nhiều                   |
-| the majority of                     | danh từ số nhiều             | phần lớn, đa số         |
+| Đi với                     | Cụm từ                              | Nghĩa                        |
+| -------------------------- | ----------------------------------- | ---------------------------- |
+| Danh từ **số nhiều**       | a (large / great / vast) number of  | nhiều, số lượng lớn          |
+| Danh từ **số nhiều**       | a wide range of / a wide variety of | nhiều loại, đa dạng          |
+| Danh từ **số nhiều**       | the majority of                     | phần lớn, đa số (V số nhiều) |
+| Danh từ **không đếm được** | a large / limited amount of         | một lượng lớn / có hạn       |
+| Danh từ **không đếm được** | a great / good deal of              | rất nhiều                    |
+| **Cả hai**                 | a lot of / lots of / plenty of      | nhiều                        |
 
-Ví dụ:
+### So sánh: number và amount
 
-- *There is a large amount of water in the tank.* (Có một lượng lớn nước trong bể.)
-- *The shop sells a wide range of shoes.* (Cửa hàng bán nhiều loại giày.)
-- *She spent a great deal of time on the project.* (Cô ấy dành rất nhiều thời gian cho dự án.)
+|         | number                                            | amount                                         |
+| ------- | ------------------------------------------------- | ---------------------------------------------- |
+| Đi với  | danh từ đếm được **số nhiều**                     | danh từ **không đếm được**                     |
+| Giống   | *many* (buổi 3)                                   | *much* (buổi 3)                                |
+| Động từ | *a large number of* + V số nhiều                  | *a large amount of* + V số ít                  |
+| Ví dụ   | *a large number of visitors* (rất nhiều du khách) | *a large amount of water* (một lượng lớn nước) |
 
-Tính từ đi kèm hay gặp: *a **wide** range / variety*, *a **large / great** number*, *a **large** amount*, *a **great / good** deal*, *a **limited** amount*, *a **vast** number*.
+### So sánh: a number of và the number of
 
-### a number of và the number of
+|           | a number of                                                   | the number of                                                            |
+| --------- | ------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| Nghĩa     | **nhiều**                                                     | **con số**, số lượng                                                     |
+| Công thức | a number of + N số nhiều + V **số nhiều**                     | the number of + N số nhiều + V **số ít**                                 |
+| Dấu hiệu  | động từ *are, have*                                           | động từ *is, has*                                                        |
+| Ví dụ     | *A number of people **are** waiting.* (Nhiều người đang đợi.) | *The number of tourists **has** increased.* (Số lượng du khách đã tăng.) |
 
-| Cụm                        | Nghĩa                | Động từ chia                | Ví dụ                                      |
-| -------------------------- | -------------------- | --------------------------- | ------------------------------------------ |
-| a number of + N số nhiều   | nhiều, một số        | **số nhiều** (theo danh từ) | A number of students **are** absent today. |
-| the number of + N số nhiều | **con số**, số lượng | **số ít** (theo *number*)   | The number of students **is** 40.          |
+### So sánh: a lot of và plenty of
 
-- *A number of people are waiting.* (Nhiều người đang đợi.)
-- *The number of tourists has increased.* (Số lượng du khách đã tăng.)
-
-### Chia động từ sau cụm chỉ lượng
-
-| Cụm                                     | Động từ                    |
-| --------------------------------------- | -------------------------- |
-| a large amount of / a great deal of + N | số ít: *is, has, was*      |
-| a number of / a large number of + N     | số nhiều: *are, have*      |
-| the number of + N                       | số ít: *is, has*           |
-| a lot of / plenty of + N                | chia theo danh từ phía sau |
-| the majority of + N số nhiều            | số nhiều: *are, like*      |
-
-- *A lot of water **is** wasted.* (Nhiều nước bị lãng phí.) → *water* không đếm được.
-- *A lot of students **are** here.* (Nhiều học sinh ở đây.) → *students* số nhiều.
+|         | a lot of / lots of                        | plenty of                                   |
+| ------- | ----------------------------------------- | ------------------------------------------- |
+| Đi với  | số nhiều hoặc không đếm được              | số nhiều hoặc không đếm được                |
+| Nghĩa   | nhiều                                     | nhiều, **dư dả**                            |
+| Động từ | theo danh từ: *A lot of water **is**…*    | theo danh từ: *Plenty of students **are**…* |
+| Lưu ý   | *a lot of* có *a*; *lots of* không có *a* | **không** có *a* phía trước                 |
+| Ví dụ   | *a lot of students* (nhiều học sinh)      | *plenty of food* (nhiều đồ ăn, đủ dùng)     |
 
 ## Ví dụ trong đề thi
 
@@ -62,7 +59,7 @@ Tính từ đi kèm hay gặp: *a **wide** range / variety*, *a **large / great*
 >
 > A. portion &emsp; B. item &emsp; C. amount &emsp; D. number
 
-**Đáp án: D.** *social media users* là danh từ số nhiều → *the number of* (số lượng). Để ý động từ *has increased* chia số ít, đúng quy tắc *the number of* + động từ số ít. *amount* chỉ đi với danh từ không đếm được.
+**Đáp án: D.** *users* số nhiều → *the number of*; động từ *has increased* số ít, đúng quy tắc. *amount* + không đếm được.
 
 ### Ví dụ 2 (Sở GD-ĐT Bắc Ninh, đề thi thử TN THPT 2026, mã đề 1147, câu 12)
 
@@ -70,7 +67,7 @@ Tính từ đi kèm hay gặp: *a **wide** range / variety*, *a **large / great*
 >
 > A. A wide variety of &emsp; B. A great deal of &emsp; C. A large amount of &emsp; D. A high degree of
 
-**Đáp án: A.** *parties* là danh từ số nhiều → *A wide variety of*. Ba cụm còn lại đi với danh từ không đếm được.
+**Đáp án: A.** *parties* số nhiều → *A wide variety of*. Ba cụm còn lại + không đếm được.
 
 ### Ví dụ 3 (Cụm 8 trường THPT Hải Phòng, đề thi thử TN THPT 2026 lần 1, câu 12)
 
@@ -78,23 +75,23 @@ Tính từ đi kèm hay gặp: *a **wide** range / variety*, *a **large / great*
 >
 > A. number &emsp; B. level &emsp; C. amount &emsp; D. plenty
 
-**Đáp án: D.** *exercise* (sự tập thể dục) ở đây không đếm được. *plenty of* không cần mạo từ và đi được với danh từ không đếm được. *amount* phải có *a/an/the* phía trước (*an amount of*), *number* đi với số nhiều.
+**Đáp án: D.** *exercise* (sự tập thể dục) không đếm được; trước chỗ trống không có mạo từ → *plenty of*. *amount* cần *a/an/the* phía trước; *number* + số nhiều.
 
 ## Mẹo làm bài
 
-- Đếm số chữ trước chỗ trống: có *a wide* → *range / variety*; có *a great / good* → *deal* (không đếm được) hoặc *number* (số nhiều).
-- Danh từ sau *of* có *-s* (số nhiều) → loại ngay *amount, deal*.
-- Danh từ sau *of* không đếm được (*water, time, money, interest*) → loại ngay *number, range, variety*.
-- Không có mạo từ trước chỗ trống → nghĩ đến *plenty of, lots of*.
-- Gặp *a/the number of*: nhìn động từ phía sau. *has/is* → *the number*; *have/are* → *a number*.
+- Có *a wide* trước chỗ trống → *range / variety*.
+- Danh từ sau *of* số nhiều → loại *amount, deal*.
+- Danh từ sau *of* không đếm được (*water, time, money*) → loại *number, range, variety*.
+- Không có mạo từ trước chỗ trống → *plenty of, lots of*.
+- *a* hay *the number of*: nhìn động từ. *is/has* → *the*; *are/have* → *a*.
 
 ## Lỗi hay gặp
 
 - Sai: *a large amount of students.* Đúng: *a large number of students.*
-- Sai: *a great deal of books.* Đúng: *a great deal of time / money.*
+- Sai: *a great deal of books.* Đúng: *a great deal of time.*
 - Sai: *The number of cars are growing.* Đúng: *The number of cars **is** growing.*
 - Sai: *A number of people is waiting.* Đúng: *A number of people **are** waiting.*
-- Sai: *a plenty of food.* Đúng: *plenty of food* (không có *a*).
+- Sai: *a plenty of food.* Đúng: *plenty of food.*
 
 ## Bài tập
 

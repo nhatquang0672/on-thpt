@@ -1,149 +1,158 @@
-# Buổi 10: Tương lai; ôn tập thì
+# Buổi 10: Hiện tại hoàn thành, tương lai; ôn tập thì
 
 [← Outline](../outline-buoi-hoc.md)
 
 ## Mục tiêu
 
-- Dùng đúng *will*, *be going to* và hiện tại tiếp diễn để nói về tương lai.
-- Nhìn dấu hiệu thời gian (*since*, *up to now*, *yesterday*, *tomorrow*…) là chọn được thì đúng trong 6 thì đã học.
-- Đọc một bài tờ rơi và gọi tên được thì của từng động từ.
+- Dùng đúng hiện tại hoàn thành với *for, since, already, yet, just, ever, never*; phân biệt với quá khứ đơn.
+- Chọn đúng *will*, *be going to* hay hiện tại tiếp diễn khi nói về tương lai.
+- Nhìn dấu hiệu thời gian là chọn được 1 trong 8 thì đã học.
 
 ## Kiến thức cần nhớ
 
-### 1. Ba cách nói về tương lai
+### Hiện tại hoàn thành
 
-| Cách nói           | Công thức                      | Dùng khi                                       |
-| ------------------ | ------------------------------ | ---------------------------------------------- |
-| Tương lai đơn      | S + **will** + V nguyên mẫu    | Quyết định ngay lúc nói, dự đoán, lời hứa      |
-| Be going to        | S + **am/is/are going to** + V | Kế hoạch đã định trước; dự đoán có dấu hiệu rõ |
-| Hiện tại tiếp diễn | S + **am/is/are** + V-ing      | Lịch hẹn đã sắp xếp chắc chắn (có giờ, ngày)   |
+Công thức: **S + have / has + V3**. Phủ định: *haven't / hasn't + V3*. Nghi vấn: ***Has** she **finished**?*
 
-Ví dụ:
+Dùng cho:
 
-- *The phone is ringing. I **will answer** it.* (Điện thoại reo. Để tôi nghe.) → quyết định ngay lúc nói.
-- *I think robots **will do** many jobs in the future.* (Tôi nghĩ robot sẽ làm nhiều việc trong tương lai.) → dự đoán.
-- *We **are going to visit** Đà Lạt this summer.* (Hè này chúng tôi định đi Đà Lạt.) → kế hoạch có sẵn.
-- *Look at those dark clouds! It **is going to rain**.* (Nhìn mây đen kìa! Trời sắp mưa.) → có dấu hiệu.
-- *I **am meeting** my teacher at 3 p.m. tomorrow.* (3 giờ chiều mai tôi gặp cô giáo.) → đã hẹn.
+- Việc bắt đầu trong quá khứ, **còn kéo dài đến nay**: *I have lived here for five years.* (Tôi sống ở đây được năm năm rồi.)
+- Việc đã xảy ra, **không nói lúc nào**, kết quả còn đến nay: *She has lost her key.* (Cô ấy làm mất chìa khóa, giờ vẫn chưa có.)
+- Kinh nghiệm: *Have you ever been to Da Nang?* (Bạn đã bao giờ đến Đà Nẵng chưa?)
 
-Phủ định và câu hỏi:
+### for, since, already, yet, just, ever, never
 
-- *will not = won't*: *I **won't** be late.* (Tôi sẽ không trễ.)
-- *Will you come?* / *Are you going to come?*
+| Từ      | Nghĩa          | Vị trí / đi với                   | Ví dụ                             |
+| ------- | -------------- | --------------------------------- | --------------------------------- |
+| for     | được (bao lâu) | + **khoảng** thời gian            | *for two years, for a long time*  |
+| since   | kể từ          | + **mốc** thời gian, + S + V2     | *since 2020, since I was ten*     |
+| already | rồi            | giữa *have* và V3, câu khẳng định | *I have **already** eaten.*       |
+| yet     | chưa / chưa…à? | cuối câu phủ định, câu hỏi        | *She hasn't finished **yet**.*    |
+| just    | vừa mới        | giữa *have* và V3                 | *They have **just** left.*        |
+| ever    | đã bao giờ     | câu hỏi, giữa chủ ngữ và V3       | *Have you **ever** seen snow?*    |
+| never   | chưa bao giờ   | giữa *have* và V3                 | *I have **never** been to Japan.* |
 
-### 2. Dấu hiệu tương lai
+*been to* = đã đến và đã về; *gone to* = đã đi, chưa về: *He **has gone** to Hà Nội.* (Anh ấy đi Hà Nội rồi, giờ không ở đây.)
 
-Hay gặp: *tomorrow, next week/month/year, soon, in 2030, in the future, tonight, I think…, I'm sure…, probably*
+### So sánh: quá khứ đơn và hiện tại hoàn thành
 
-### 3. Quy tắc quan trọng: sau *when, if, before, after, as soon as* không dùng *will*
+|           | Quá khứ đơn                                                    | Hiện tại hoàn thành                                                        |
+| --------- | -------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| Dùng khi  | Việc đã xong, **có thời điểm cụ thể** trong quá khứ            | Không nói thời điểm, hoặc kéo dài / còn kết quả đến nay                    |
+| Công thức | S + V2 / V-ed                                                  | S + have / has + V3                                                        |
+| Dấu hiệu  | *yesterday, last…, … ago, in 2020, when I was a child*         | *for, since, already, yet, just, ever, never, so far, up to now, recently* |
+| Ví dụ     | *I **met** him two years ago.* (Tôi gặp anh ấy hai năm trước.) | *I **have known** him for two years.* (Tôi quen anh ấy được hai năm.)      |
+| Ví dụ     | *I **lived** in Huế for 5 years.* (Giờ không còn sống ở đó.)   | *I **have lived** in Huế for 5 years.* (Giờ vẫn đang sống ở đó.)           |
 
-- *When you **get** home, call me.* (Khi về đến nhà thì gọi mình nhé.) → không viết *When you will get*.
-- *If it **rains** tomorrow, we will stay at home.* (Nếu mai mưa, chúng tôi sẽ ở nhà.)
+Câu có *since*: vế *since* dùng quá khứ đơn, vế chính dùng hiện tại hoàn thành: *She **has learned** English since she **was** ten.*
 
-### 4. Bảng tổng hợp 6 thì đã học
+### So sánh: will, be going to và hiện tại tiếp diễn
 
-| Thì                 | Công thức (khẳng định)     | Dùng khi                                          | Dấu hiệu                                    |
-| ------------------- | -------------------------- | ------------------------------------------------- | ------------------------------------------- |
-| Hiện tại đơn        | S + V(s/es)                | Thói quen, sự thật, lịch trình                    | always, usually, every day, often           |
-| Hiện tại tiếp diễn  | S + am/is/are + V-ing      | Đang xảy ra lúc nói; lịch hẹn tương lai           | now, at the moment, Look!, Listen!          |
-| Quá khứ đơn         | S + V2/ed                  | Việc đã xong, có thời điểm trong quá khứ          | yesterday, last year, ago, in 2010          |
-| Hiện tại hoàn thành | S + have/has + V3/ed       | Bắt đầu trong quá khứ, kéo dài/có kết quả đến nay | since, for, up to now, so far, already, yet |
-| Tương lai đơn       | S + will + V               | Quyết định tức thì, dự đoán, hứa                  | tomorrow, next…, I think, soon              |
-| Be going to         | S + am/is/are going to + V | Kế hoạch, dự đoán có dấu hiệu                     | next…, tonight, dấu hiệu trước mắt          |
+|           | will                                                         | be going to                                                     | Hiện tại tiếp diễn                                                              |
+| --------- | ------------------------------------------------------------ | --------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Dùng khi  | Quyết định ngay lúc nói, dự đoán, lời hứa                    | Kế hoạch đã định trước; dự đoán có dấu hiệu trước mắt           | Lịch hẹn đã sắp xếp (có giờ, ngày)                                              |
+| Công thức | S + will + V                                                 | S + am / is / are going to + V                                  | S + am / is / are + V-ing                                                       |
+| Dấu hiệu  | *I think, I'm sure, probably, in the future*                 | đã chuẩn bị (mua vé…), *Look!* + dấu hiệu                       | *at 3 p.m. tomorrow, tonight* + lịch hẹn                                        |
+| Ví dụ     | *The phone is ringing. I **will answer** it.* (Để tôi nghe.) | *Look at those clouds! It **is going to rain**.* (Sắp mưa rồi.) | *I **am meeting** my teacher at 3 p.m. tomorrow.* (3 giờ chiều mai tôi gặp cô.) |
 
-Ví dụ ngắn cho từng thì:
+Dấu hiệu chung của tương lai: *tomorrow, next week, soon, in 2030, tonight*. Phủ định *will not = won't*.
 
-- *She **goes** to school by bike every day.* (Ngày nào cô ấy cũng đi học bằng xe đạp.)
-- *She **is reading** a book now.* (Bây giờ cô ấy đang đọc sách.)
-- *She **visited** Huế last year.* (Năm ngoái cô ấy đến Huế.)
-- *She **has lived** here since 2020.* (Cô ấy sống ở đây từ năm 2020.)
-- *She **will call** you tomorrow.* (Mai cô ấy sẽ gọi bạn.)
+### Sau when, if, before, after, as soon as: không dùng will
 
-### 5. Cách chọn thì trong 3 bước
+- *When you **get** home, call me.* (không viết *When you will get*)
+- *If it **rains** tomorrow, we will stay at home.*
 
-1. Tìm **dấu hiệu thời gian** trong câu (since, ago, tomorrow…).
-2. Xem **chủ ngữ** số ít hay số nhiều (has/have, is/are, was/were).
-3. Xem chủ ngữ **tự làm** hay **được làm** (nếu được làm thì dùng bị động, học ở buổi 11).
+### Bảng tổng hợp 8 thì
+
+| Thì                 | Công thức (khẳng định)     | Dấu hiệu                                   | Ví dụ                                                               |
+| ------------------- | -------------------------- | ------------------------------------------ | ------------------------------------------------------------------- |
+| Hiện tại đơn        | S + V(s/es)                | always, usually, every day                 | *She **goes** to school by bike.* (Cô ấy đi học bằng xe đạp.)       |
+| Hiện tại tiếp diễn  | S + am/is/are + V-ing      | now, at the moment, Look!                  | *She **is reading** now.* (Cô ấy đang đọc sách.)                    |
+| Hiện tại hoàn thành | S + have/has + V3          | for, since, already, yet, so far           | *She **has lived** here since 2020.* (Cô ấy sống ở đây từ 2020.)    |
+| Quá khứ đơn         | S + V2/-ed                 | yesterday, last…, ago, in 2010             | *She **visited** Huế last year.* (Năm ngoái cô ấy đến Huế.)         |
+| Quá khứ tiếp diễn   | S + was/were + V-ing       | at 8 p.m. yesterday, while                 | *She **was sleeping** when I called.* (Tôi gọi lúc cô ấy đang ngủ.) |
+| Quá khứ hoàn thành  | S + had + V3               | by the time, before, after, by + năm qua   | *She **had left** before I came.* (Cô ấy đi trước khi tôi đến.)     |
+| Tương lai đơn       | S + will + V               | tomorrow, I think, soon                    | *She **will call** you tomorrow.* (Mai cô ấy sẽ gọi bạn.)           |
+| Tương lai gần       | S + am/is/are going to + V | next…, kế hoạch có sẵn, dấu hiệu trước mắt | *She **is going to** study abroad.* (Cô ấy định đi du học.)         |
+
+### Cách chọn thì trong 3 bước
+
+1. Tìm **dấu hiệu thời gian** (*since, ago, by the time, tomorrow…*).
+2. Xem **chủ ngữ** số ít hay số nhiều (*has/have, is/are, was/were*).
+3. Xem chủ ngữ **tự làm** hay **được làm** (được làm → bị động, buổi 11).
 
 ## Ví dụ trong đề thi
 
-Trong 12 đề thi thử có bản giáo viên, không có câu nào hỏi riêng về *will* hay *be going to*. Đề hỏi thì qua dấu hiệu thời gian, và *will* xuất hiện như phương án gây nhiễu. Vì vậy các ví dụ dưới đây là câu ôn tập thì.
+Đề hỏi thì qua dấu hiệu thời gian; *will* thường là phương án nhiễu.
 
 ### Ví dụ 1: Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 11), câu 6
 
 > Up to now, all the preparations (6) \_\_\_\_\_\_\_\_ !
 >
-> A. will be made
-> B. have been made
-> C. were being made
-> D. were made
+> A. will be made &emsp; B. have been made &emsp; C. were being made &emsp; D. were made
 
-**Đáp án: B.** *Up to now* (cho đến nay) là dấu hiệu của hiện tại hoàn thành. Chủ ngữ *all the preparations* số nhiều nên dùng *have*. Sự chuẩn bị "được làm" nên là *have been made*. A là tương lai, sai vì việc chuẩn bị đã xong.
+**Đáp án: B.** *Up to now* → hiện tại hoàn thành; *preparations* số nhiều → *have*; sự chuẩn bị "được làm" → *have been made*. A sai vì việc đã xong.
 
 ### Ví dụ 2: Liên trường THPT Hải Phòng, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 16), câu 5
 
 > Since its launch, SmartMove (5) \_\_\_\_\_\_\_\_ excellent reviews for comfort, safety, and design.
 >
-> A. has received
-> B. did receive
-> C. received
-> D. had received
+> A. has received &emsp; B. did receive &emsp; C. received &emsp; D. had received
 
-**Đáp án: A.** *Since* (kể từ khi) là dấu hiệu của hiện tại hoàn thành. Chủ ngữ *SmartMove* số ít nên dùng *has* + V3.
+**Đáp án: A.** *Since its launch* (kể từ khi ra mắt) → hiện tại hoàn thành; *SmartMove* số ít → *has received*.
 
 ## Mẹo làm bài
 
-- Thấy *since, for, up to now, so far* → chọn *have/has + V3* ngay.
-- Thấy *yesterday, last…, ago, in + năm đã qua* → chọn quá khứ đơn.
-- Thấy *tomorrow, next…, soon* → chọn *will* hoặc *be going to*; nếu là kế hoạch có sẵn thì *be going to*.
-- Sau *when, if, as soon as* mà nói về tương lai → dùng hiện tại đơn, loại phương án có *will*.
-- Khi đọc tờ rơi, động từ tương lai thường nằm ở phần "sự kiện sẽ diễn ra" (*will be held*, *will offer*); dấu hiệu là ngày tháng sắp tới.
+- *since, for, up to now, so far* → *have / has + V3*; *ago, last, yesterday* → V2.
+- *tomorrow, next…, soon* → *will* hoặc *be going to*; kế hoạch có sẵn → *be going to*.
+- Sau *when, if, as soon as* nói về tương lai → hiện tại đơn, loại *will*.
+- Có *have / has*: chủ ngữ số ít → *has*, số nhiều → *have*.
 
 ## Lỗi hay gặp
 
-| Sai                                  | Đúng                                | Lý do                                     |
-| ------------------------------------ | ----------------------------------- | ----------------------------------------- |
-| *I will **to go** tomorrow.*         | *I will **go** tomorrow.*           | Sau *will* là V nguyên mẫu, không có *to* |
-| *She **is go to** study abroad.*     | *She **is going to** study abroad.* | Phải có *going to*                        |
-| *When you **will arrive**, call me.* | *When you **arrive**, call me.*     | Sau *when* dùng hiện tại đơn              |
-| *I **have visited** Huế last year.*  | *I **visited** Huế last year.*      | *last year* đi với quá khứ đơn            |
-| *He **lives** here since 2020.*      | *He **has lived** here since 2020.* | *since* đi với hiện tại hoàn thành        |
+| Sai                                  | Đúng                                 | Lý do                         |
+| ------------------------------------ | ------------------------------------ | ----------------------------- |
+| *I **have seen** him yesterday.*     | *I **saw** him yesterday.*           | *yesterday* → quá khứ đơn     |
+| *She **lives** here since 2020.*     | *She **has lived** here since 2020.* | *since* → hiện tại hoàn thành |
+| *for 2020, since three years*        | *since 2020, for three years*        | *since* + mốc, *for* + khoảng |
+| *I will **to go** tomorrow.*         | *I will **go** tomorrow.*            | Sau *will* là V nguyên mẫu    |
+| *When you **will arrive**, call me.* | *When you **arrive**, call me.*      | Sau *when* dùng hiện tại đơn  |
 
 ## Bài tập
 
-Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
+Tất cả câu dưới đây là tự soạn.
 
-**1.** Look at those dark clouds! It \_\_\_\_\_\_\_\_ rain.  
+**1.** She \_\_\_\_\_\_\_\_ in this city since 2020.  
+A. lived &emsp; B. lives &emsp; C. has lived &emsp; D. is living
+
+**2.** \_\_\_\_\_\_\_\_ you ever \_\_\_\_\_\_\_\_ to Da Nang?  
+A. Did / go &emsp; B. Have / been &emsp; C. Have / went &emsp; D. Do / go
+
+**3.** He \_\_\_\_\_\_\_\_ his homework yet.  
+A. didn't finish &emsp; B. hasn't finished &emsp; C. doesn't finish &emsp; D. not finished
+
+**4.** I \_\_\_\_\_\_\_\_ him two years ago, and we \_\_\_\_\_\_\_\_ friends since then.  
+A. met / have been &emsp; B. have met / were &emsp; C. met / were &emsp; D. have met / have been
+
+**5.** I have just \_\_\_\_\_\_\_\_ lunch, so I'm not hungry.  
+A. eat &emsp; B. ate &emsp; C. eaten &emsp; D. eating
+
+**6.** Look at those dark clouds! It \_\_\_\_\_\_\_\_ rain.  
 A. is going to &emsp; B. rains &emsp; C. rained &emsp; D. has rained
 
-**2.** "The phone is ringing." "OK, I \_\_\_\_\_\_\_\_ it."  
+**7.** "The phone is ringing." "OK, I \_\_\_\_\_\_\_\_ it."  
 A. am answering &emsp; B. will answer &emsp; C. answered &emsp; D. have answered
 
-**3.** We \_\_\_\_\_\_\_\_ our grandparents next Sunday. We have already bought the train tickets.  
+**8.** We \_\_\_\_\_\_\_\_ our grandparents next Sunday. We have already bought the train tickets.  
 A. visited &emsp; B. have visited &emsp; C. are going to visit &emsp; D. were visiting
 
-**4.** My aunt \_\_\_\_\_\_\_\_ in Đà Nẵng since 2019.  
-A. lives &emsp; B. has lived &emsp; C. lived &emsp; D. will live
-
-**5.** Yesterday, I \_\_\_\_\_\_\_\_ a new phone.  
-A. buy &emsp; B. have bought &emsp; C. bought &emsp; D. will buy
-
-**6.** Water \_\_\_\_\_\_\_\_ at 100°C.  
-A. boils &emsp; B. is boiling &emsp; C. boiled &emsp; D. will be boiling
-
-**7.** Be quiet! The baby \_\_\_\_\_\_\_\_.  
-A. sleeps &emsp; B. is sleeping &emsp; C. slept &emsp; D. has slept
-
-**8.** When you \_\_\_\_\_\_\_\_ home tomorrow, please call me.  
+**9.** When you \_\_\_\_\_\_\_\_ home tomorrow, please call me.  
 A. will get &emsp; B. get &emsp; C. got &emsp; D. are going to get
 
-**9.** I think people \_\_\_\_\_\_\_\_ more electric cars in the future.  
-A. use &emsp; B. used &emsp; C. will use &emsp; D. have used
+**10.** By the time I got home, my parents \_\_\_\_\_\_\_\_ dinner.  
+A. have eaten &emsp; B. had eaten &emsp; C. eat &emsp; D. will eat
 
-**10.** The festival \_\_\_\_\_\_\_\_ place next month, so book your tickets now!  
-A. took &emsp; B. has taken &emsp; C. will take &emsp; D. was taking
-
-Luyện thêm theo outline: đọc bài tờ rơi khối câu 7–12 của đề 11 (Sở GD-ĐT Bắc Ninh) trong bộ `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`, gạch chân mọi động từ và ghi tên thì bên cạnh.
+Luyện thêm: đọc bài tờ rơi khối câu 7–12 của đề 11 (Sở GD-ĐT Bắc Ninh) trong bộ `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`, gạch chân mọi động từ và ghi tên thì bên cạnh.
 
 ## Đáp án
 
@@ -151,10 +160,10 @@ Làm xong mới xem đáp án: [đáp án buổi này](../dap-an/bai-hoc/buoi-10
 
 ## Ghi nhớ
 
-- *will* + V: quyết định tức thì, dự đoán. *be going to* + V: kế hoạch có sẵn, dấu hiệu trước mắt.
+- *for, since, already, yet, just, ever, up to now* → *have / has + V3*; *ago, last, yesterday* → V2.
+- *will*: quyết định tức thì, dự đoán. *be going to*: kế hoạch có sẵn, dấu hiệu trước mắt. HTTD: lịch hẹn.
 - Sau *when, if, as soon as*: không dùng *will*.
-- *since, for, up to now* → *have/has + V3*. *ago, last, yesterday* → V2/ed.
-- Chọn thì: dấu hiệu thời gian → số ít/số nhiều → chủ động hay bị động.
+- Chọn thì: dấu hiệu thời gian → số ít / số nhiều → chủ động hay bị động.
 
 ## Bài tập ôn thêm
 

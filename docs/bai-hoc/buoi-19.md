@@ -12,9 +12,9 @@
 
 ### 1. Quy trình 3 bước cho mỗi chỗ trống
 
-1. **Nhìn 4 phương án trước, chưa đọc bài.** Hỏi: 4 phương án khác nhau ở đâu? (bảng ở mục 2)
-2. **Đọc từ đứng ngay trước và ngay sau chỗ trống.** Thường chỉ cần 3–5 từ quanh chỗ trống.
-3. **Loại phương án sai ngữ pháp trước**, rồi mới so nghĩa các phương án còn lại.
+1. **Nhìn 4 phương án trước**: chúng khác nhau ở đâu? (bảng mục 2)
+2. **Đọc 3–5 từ ngay trước và sau chỗ trống.**
+3. **Loại phương án sai ngữ pháp**, rồi mới so nghĩa.
 
 ### 2. Nhìn 4 phương án, biết ngay dạng câu hỏi
 
@@ -29,7 +29,7 @@
 | *put up with, miss out on, look after…*                 | Cụm động từ             | Nghĩa của cả cụm                                                        | 16      |
 | *in, on, at, of*                                        | Giới từ                 | Cụm cố định đi với từ trước/sau                                         | 14      |
 
-### 3. Vị trí từ loại: chỉ cần nhớ 4 dòng
+### 3. Vị trí từ loại (xem buổi 6)
 
 | Vị trí                                        | Cần từ loại    | Ví dụ                                                        |
 | --------------------------------------------- | -------------- | ------------------------------------------------------------ |
@@ -38,7 +38,37 @@
 | Sau *be, become, look, feel*                  | Tính từ        | *The trip was **wonderful**.* (Chuyến đi thật tuyệt.)        |
 | Bổ nghĩa cho động từ hoặc tính từ             | Trạng từ (-ly) | *She speaks **clearly**.* (Cô ấy nói rõ ràng.)               |
 
-### 4. Mẫu câu quen thuộc trong quảng cáo, thông báo
+### 4. So sánh: who, whom, which, that, whose, where (xem buổi 12)
+
+| Từ        | Thay cho           | Theo sau        | Sau dấu phẩy? | Ví dụ                                                           |
+| --------- | ------------------ | --------------- | ------------- | --------------------------------------------------------------- |
+| **who**   | người (chủ ngữ)    | động từ         | được          | *students **who** join* (học sinh tham gia)                     |
+| **whom**  | người (tân ngữ)    | S + V           | được          | *the man **whom** I met* (người đàn ông tôi gặp)                |
+| **which** | vật, cả một ý      | động từ / S + V | được          | *the camp, **which** starts in July* (trại hè, bắt đầu tháng 7) |
+| **that**  | người hoặc vật     | động từ / S + V | **không**     | *the book **that** I read* (cuốn sách tôi đọc)                  |
+| **whose** | của ai, của cái gì | danh từ         | được          | *the girl **whose** mother is a doctor* (cô bé có mẹ là bác sĩ) |
+| **where** | nơi chốn           | S + V           | được          | *the school **where** I study* (ngôi trường tôi học)            |
+
+### 5. So sánh: rút gọn bằng V-ing và V3 (xem buổi 13)
+
+|              | **V-ing** (chủ động)                             | **V3** (bị động)                                            |
+| ------------ | ------------------------------------------------ | ----------------------------------------------------------- |
+| **Dùng khi** | danh từ **tự làm** hành động                     | danh từ **bị/được** làm                                     |
+| **Gốc**      | *students **who join*** → *students **joining*** | *the cake **which was made*** → *the cake **made***         |
+| **Ví dụ**    | *people **living** here* (người sống ở đây)      | *a book **written** in 1990* (cuốn sách được viết năm 1990) |
+
+### 6. So sánh: quá khứ đơn và hiện tại hoàn thành (xem buổi 10)
+
+|               | Quá khứ đơn                                      | Hiện tại hoàn thành                                               |
+| ------------- | ------------------------------------------------ | ----------------------------------------------------------------- |
+| **Dùng khi**  | việc xong ở mốc quá khứ rõ                       | việc từ quá khứ kéo đến nay                                       |
+| **Công thức** | V2 / was, were + V3                              | have/has + V3 / have/has been + V3                                |
+| **Dấu hiệu**  | *ago, in 2018, last year, yesterday*             | *up to now, so far, since, for*                                   |
+| **Ví dụ**     | *It **started** in 2018.* (Nó bắt đầu năm 2018.) | *It **has been** popular since 2018.* (Nó nổi tiếng từ năm 2018.) |
+
+Câu *since*: vế chính dùng HTHT, vế sau *since* + mệnh đề dùng QKĐ: *It has been popular since it **started** in 2018.*
+
+### 7. Mẫu câu quen thuộc trong quảng cáo, thông báo
 
 | Mẫu câu                                    | Nghĩa                                                    |
 | ------------------------------------------ | -------------------------------------------------------- |
@@ -60,7 +90,7 @@ Cả 3 ví dụ lấy từ cùng một bài quảng cáo: **Sở GD-ĐT Bắc Ni
 >
 > A. who &emsp; B. which &emsp; C. whom &emsp; D. that
 
-**Đáp án: B.** Bước 1: 4 phương án là đại từ quan hệ. Bước 2: trước chỗ trống là dấu phẩy và cả một ý (vật), sau là động từ *means*. Bước 3: loại *who, whom* (chỉ người), loại *that* (không đứng sau dấu phẩy) → *which*.
+**Đáp án: B.** (1) Đại từ quan hệ. (2) Trước là dấu phẩy + cả một ý, sau là động từ *means*. (3) Loại *who, whom* (người), *that* (không sau dấu phẩy) → *which*.
 
 ### Ví dụ 2: câu 3 (từ loại)
 
@@ -68,7 +98,7 @@ Cả 3 ví dụ lấy từ cùng một bài quảng cáo: **Sở GD-ĐT Bắc Ni
 >
 > A. professions &emsp; B. professionally &emsp; C. professionals &emsp; D. professionalize
 
-**Đáp án: C.** Cùng gốc từ → câu từ loại. Sau *several local healthcare* cần danh từ số nhiều. Còn A và C; người *đưa ra lời khuyên* phải là người → *professionals* (chuyên gia), không phải *professions* (nghề).
+**Đáp án: C.** Cùng gốc từ → từ loại. Sau *several … healthcare* cần danh từ số nhiều (A hoặc C); người *đưa lời khuyên* → *professionals* (chuyên gia), không phải *professions* (nghề).
 
 ### Ví dụ 3: câu 6 (thì của động từ)
 
@@ -76,25 +106,23 @@ Cả 3 ví dụ lấy từ cùng một bài quảng cáo: **Sở GD-ĐT Bắc Ni
 >
 > A. will be made &emsp; B. have been made &emsp; C. were being made &emsp; D. were made
 
-**Đáp án: B.** Cùng động từ *make*, khác thì → tìm dấu hiệu thời gian. *Up to now* (cho đến nay) là dấu hiệu của hiện tại hoàn thành → *have been made*.
+**Đáp án: B.** Cùng động từ, khác thì → dấu hiệu *Up to now* (cho đến nay) → HTHT bị động *have been made*.
 
 ## Mẹo làm bài
 
-- Luôn nhìn phương án trước: 10 giây là biết dạng câu, đỡ phải dịch cả đoạn.
-- Câu từ loại và trật tự từ thường **không cần dịch**: chỉ cần vị trí và quy tắc.
-- Câu cụm động từ, từ vựng mới cần đọc cả câu để hiểu nghĩa; làm sau cùng nếu chưa chắc.
-- Thấy dấu phẩy trước chỗ trống và 4 đại từ quan hệ → loại *that* ngay.
-- Bấm giờ: mỗi câu tối đa 1 phút. Câu nào quá 1 phút thì khoanh tạm một đáp án và đi tiếp.
+1. Nhìn phương án trước (10 giây) để biết dạng câu.
+2. Từ loại, trật tự từ: không cần dịch, chỉ xét vị trí.
+3. Cụm động từ, từ vựng: đọc cả câu; chưa chắc thì làm sau cùng.
+4. Mỗi câu tối đa 1 phút; quá giờ thì khoanh tạm và đi tiếp.
 
 ## Lỗi hay gặp
 
 | Sai                                                      | Đúng                                                      |
 | -------------------------------------------------------- | --------------------------------------------------------- |
-| Đọc và dịch cả bài trước rồi mới nhìn phương án          | Nhìn phương án trước, chỉ đọc quanh chỗ trống             |
+| Dịch cả bài trước rồi mới nhìn phương án                 | Nhìn phương án trước, chỉ đọc quanh chỗ trống             |
 | *several healthcare professions* (chọn theo "nghe quen") | *several healthcare professionals* (người đưa lời khuyên) |
 | *…"Wellness for All", that means…*                       | *…"Wellness for All", which means…*                       |
 | *Up to now, all the preparations were made.*             | *Up to now, all the preparations have been made.*         |
-| *You will enjoy to make new friends.*                    | *You will enjoy making new friends.*                      |
 
 ## Bài tập
 

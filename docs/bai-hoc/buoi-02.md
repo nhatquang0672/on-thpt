@@ -4,80 +4,76 @@
 
 ## Mục tiêu
 
-- Phân biệt danh từ đếm được và không đếm được, nhớ các danh từ không đếm được hay gặp trong đề.
-- Viết đúng dạng số nhiều của danh từ.
-- Chọn đúng *a / an / the* hoặc không dùng mạo từ trong các trường hợp cơ bản.
+- Phân biệt danh từ đếm được và không đếm được, nhớ các từ không đếm được hay gặp.
+- Viết đúng số nhiều của danh từ.
+- Chọn đúng *a / an / the* hoặc không dùng mạo từ.
 
 ## Kiến thức cần nhớ
 
-### Danh từ đếm được và không đếm được
+### So sánh: đếm được và không đếm được
 
-| Loại           | Đặc điểm                                                                  | Ví dụ                        |
-| -------------- | ------------------------------------------------------------------------- | ---------------------------- |
-| Đếm được       | Đếm 1, 2, 3 được; có số ít và số nhiều                                    | a book, two books; a student |
-| Không đếm được | Không đếm trực tiếp; không có *a/an*, không thêm *-s*; động từ chia số ít | water, money, information    |
-
-- *I have two books.* (Tôi có hai quyển sách.)
-- *Water is important.* (Nước rất quan trọng.) → động từ *is*, không phải *are*.
+|          | Đếm được                     | Không đếm được                        |
+| -------- | ---------------------------- | ------------------------------------- |
+| Dùng khi | đếm 1, 2, 3 được             | không đếm trực tiếp được              |
+| Số nhiều | có: *book → books*           | không thêm *-s*                       |
+| Mạo từ   | *a/an* (số ít)               | không có *a/an*                       |
+| Động từ  | theo số ít/số nhiều          | luôn số ít: *Water **is** important.* |
+| Ví dụ    | *two books* (hai quyển sách) | *some money* (một ít tiền)            |
 
 ### Danh từ không đếm được hay gặp trong đề
 
-Nhóm này người Việt hay thêm *-s* sai. Học thuộc:
+Học thuộc, vì người Việt hay thêm *-s* sai:
 
-| Danh từ     | Nghĩa          | Danh từ   | Nghĩa       |
-| ----------- | -------------- | --------- | ----------- |
-| information | thông tin      | equipment | thiết bị    |
-| advice      | lời khuyên     | research  | nghiên cứu  |
-| news        | tin tức        | knowledge | kiến thức   |
-| homework    | bài tập về nhà | furniture | đồ nội thất |
-| money       | tiền           | traffic   | giao thông  |
-| water       | nước           | pollution | sự ô nhiễm  |
-| luggage     | hành lý        | rubbish   | rác         |
-| time        | thời gian      | progress  | sự tiến bộ  |
+| Danh từ     | Nghĩa                        | Danh từ   | Nghĩa       |
+| ----------- | ---------------------------- | --------- | ----------- |
+| information | thông tin                    | equipment | thiết bị    |
+| advice      | lời khuyên                   | research  | nghiên cứu  |
+| news        | tin tức                      | knowledge | kiến thức   |
+| homework    | bài tập về nhà               | furniture | đồ nội thất |
+| money       | tiền                         | traffic   | giao thông  |
+| water       | nước                         | pollution | sự ô nhiễm  |
+| luggage     | hành lý                      | rubbish   | rác         |
+| time        | thời gian (*times* = số lần) | progress  | sự tiến bộ  |
 
-- *She gave me some useful advice.* (Cô ấy cho tôi vài lời khuyên hữu ích.) → không viết *advices*.
-- *The news is good.* (Tin tức thì tốt.) → *news* có *-s* nhưng vẫn không đếm được, chia *is*.
-
-Muốn đếm, dùng từ chỉ đơn vị: *a piece of advice* (một lời khuyên), *a piece of information* (một thông tin).
+Muốn đếm, dùng đơn vị: *a piece of advice* (một lời khuyên).
 
 ### Cách tạo số nhiều
 
-| Quy tắc                                     | Ví dụ                                                                                                 |
-| ------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| Thông thường: thêm *-s*                     | book → books, student → students                                                                      |
-| Tận cùng *-s, -x, -ch, -sh, -o*: thêm *-es* | bus → buses, box → boxes, watch → watches, tomato → tomatoes                                          |
-| Phụ âm + *y*: đổi *y* → *ies*               | city → cities, study → studies                                                                        |
-| Nguyên âm + *y*: thêm *-s*                  | day → days, boy → boys                                                                                |
-| Tận cùng *-f, -fe*: đổi thành *-ves*        | leaf → leaves, knife → knives                                                                         |
-| Bất quy tắc (học thuộc)                     | man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice |
+| Quy tắc                                 | Ví dụ                                                                                                 |
+| --------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| Thông thường: thêm *-s*                 | book → books                                                                                          |
+| Tận cùng *-s, -x, -ch, -sh*: thêm *-es* | bus → buses, box → boxes, watch → watches                                                             |
+| Một số từ tận cùng *-o*: thêm *-es*     | tomato → tomatoes, potato → potatoes (nhưng photo → photos)                                           |
+| Phụ âm + *y* → *-ies*                   | city → cities, study → studies                                                                        |
+| Nguyên âm + *y*: thêm *-s*              | day → days, boy → boys                                                                                |
+| Nhiều từ tận cùng *-f, -fe* → *-ves*    | leaf → leaves, knife → knives                                                                         |
+| Bất quy tắc                             | man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice |
 
-### Mạo từ a / an
+### So sánh: a và an
 
-Dùng với danh từ đếm được **số ít**, nói lần đầu hoặc chưa xác định.
+|          | a                                            | an                                         |
+| -------- | -------------------------------------------- | ------------------------------------------ |
+| Đi với   | danh từ đếm được **số ít**                   | danh từ đếm được **số ít**                 |
+| Dùng khi | trước **âm** phụ âm                          | trước **âm** nguyên âm                     |
+| Dấu hiệu | đọc to, nghe âm đầu (không nhìn chữ cái)     | đọc to, nghe âm đầu                        |
+| Ví dụ    | *a book, a university* (/juː/), *a European* | *an apple, an hour, an honest man* (h câm) |
 
-- *a* + từ bắt đầu bằng **âm** phụ âm: *a book, a university* (/juː/), *a European country*.
-- *an* + từ bắt đầu bằng **âm** nguyên âm: *an apple, an hour* (h câm), *an honest man*.
+### So sánh: a/an và the
 
-Ví dụ: *I saw a cat in the garden.* (Tôi thấy một con mèo trong vườn.)
+|          | a / an                                           | the                                                                                                                                  |
+| -------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Dùng khi | người nghe **chưa biết** cái nào                 | người nghe **biết** cái nào                                                                                                          |
+| Đi với   | danh từ đếm được số ít                           | mọi danh từ                                                                                                                          |
+| Dấu hiệu | nhắc lần đầu                                     | đã nhắc; có cụm xác định phía sau; duy nhất (*the sun*); so sánh nhất, số thứ tự (*the best, the first*); nhạc cụ (*play the piano*) |
+| Ví dụ    | *I bought **a** book.* (Tôi mua một quyển sách.) | ***The** book is good.* (Quyển sách đó hay.)                                                                                         |
 
-Lưu ý: xét theo **âm đọc**, không theo chữ cái viết.
+### So sánh: the và không mạo từ
 
-### Mạo từ the
-
-Dùng khi người nghe biết đang nói cái nào:
-
-| Trường hợp                     | Ví dụ                                       |
-| ------------------------------ | ------------------------------------------- |
-| Đã nhắc ở trước                | I bought a book. **The** book is very good. |
-| Được xác định bởi cụm phía sau | **the** amount of rubbish you produce       |
-| Duy nhất                       | **the** sun, **the** Earth, **the** world   |
-| So sánh nhất, số thứ tự        | **the** best student, **the** first time    |
-| Nhạc cụ                        | play **the** piano, play **the** guitar     |
-
-### Không dùng mạo từ
-
-- Danh từ số nhiều hoặc không đếm được nói chung: *I like music.* (Tôi thích âm nhạc.) *Dogs are friendly.*
-- Bữa ăn, môn thể thao, môn học, ngôn ngữ: *have breakfast, play football, study English*.
+|          | the                                                            | Không mạo từ (Ø)                                                                       |
+| -------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Dùng khi | nói cái **cụ thể**                                             | nói **chung chung** (số nhiều, không đếm được)                                         |
+| Dấu hiệu | có cụm xác định: *of…, you produce, that I bought*             | bữa ăn, thể thao, môn học, ngôn ngữ                                                    |
+| Ví dụ    | ***the** amount of rubbish you produce* (lượng rác bạn tạo ra) | *Life is beautiful.* (Cuộc sống đẹp.) / *have breakfast, play football, study English* |
 
 ## Ví dụ trong đề thi
 
@@ -87,7 +83,7 @@ Dùng khi người nghe biết đang nói cái nào:
 >
 > A. an &emsp; B. No article &emsp; C. the &emsp; D. a
 
-**Đáp án: C.** *amount* được xác định bởi cụm phía sau *of rubbish you produce* (lượng rác **mà bạn tạo ra**), nên dùng *the*. *a amount* sai vì *amount* bắt đầu bằng nguyên âm; *an amount* không hợp vì lượng rác ở đây đã xác định.
+**Đáp án: C.** *amount* được xác định bởi *of rubbish you produce* → *the*. *a amount* sai âm; *an amount* không hợp vì lượng rác đã xác định.
 
 ### Ví dụ 2 (Sở GD-ĐT Ninh Bình, đề thi thử TN THPT 2026, đề 19 trong bộ đề chọn lọc, câu 2)
 
@@ -95,21 +91,20 @@ Dùng khi người nghe biết đang nói cái nào:
 >
 > A. amount &emsp; B. range &emsp; C. multitude &emsp; D. variety
 
-**Đáp án: A.** *water* là danh từ không đếm được, nên đi với *amount of*. *range, multitude, variety* đi với danh từ số nhiều. Để ý cả *equipment* trong câu: không có *-s*, vì cũng không đếm được.
+**Đáp án: A.** *water* không đếm được → *amount of*. *range, multitude, variety* + số nhiều. *equipment* cũng không có *-s*.
 
 ## Mẹo làm bài
 
-- Gặp chỗ trống trước danh từ, việc đầu tiên: hỏi "danh từ này đếm được không, số ít hay số nhiều?".
-- Danh từ số ít đếm được **không đứng một mình**: phải có *a/an/the/my/this…* phía trước.
-- Sau chỗ trống có *of + cụm xác định* hoặc mệnh đề (*you produce, that I bought*) → nghĩ đến *the*.
-- Chọn *a* hay *an*: đọc to từ phía sau, nghe âm đầu (*an hour*, *a university*).
+- Gặp chỗ trống trước danh từ: hỏi "đếm được không, số ít hay số nhiều?".
+- Danh từ đếm được số ít không đứng một mình: cần *a/an/the/my/this…*.
+- Sau chỗ trống có *of + cụm* hoặc mệnh đề (*you produce*) → nghĩ đến *the*.
 
 ## Lỗi hay gặp
 
-- Sai: *informations, advices, equipments.* Đúng: *information, advice, equipment* (không thêm *-s*).
-- Sai: *I am student.* Đúng: *I am **a** student.* (danh từ số ít đếm được cần mạo từ)
-- Sai: *a hour, an university.* Đúng: *an hour, a university* (theo âm đọc).
-- Sai: *The life is beautiful.* (nói chung) Đúng: *Life is beautiful.*
+- Sai: *informations, advices, equipments.* Đúng: *information, advice, equipment.*
+- Sai: *I am student.* Đúng: *I am **a** student.*
+- Sai: *a hour, an university.* Đúng: *an hour, a university.*
+- Sai: *The life is beautiful.* Đúng: *Life is beautiful.*
 - Sai: *The news are good.* Đúng: *The news **is** good.*
 
 ## Bài tập

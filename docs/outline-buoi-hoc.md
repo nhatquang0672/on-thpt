@@ -106,17 +106,17 @@ Lưu ý về số liệu: các nhãn do người soạn đề gắn, và 12 đ�
 - **Lý do học:** đề chỉ hỏi thì 4 lần, nhưng không nắm thì thì không đọc hiểu được.
 - **Nội dung:** công thức khẳng định, phủ định, nghi vấn; dấu hiệu nhận biết (always, usually, now, at the moment).
 
-### Buổi 9: Quá khứ đơn và hiện tại hoàn thành
+### Buổi 9: Quá khứ đơn, quá khứ tiếp diễn, quá khứ hoàn thành
 
 [→ Bài học chi tiết](bai-hoc/buoi-09.md)
 
-- **Nội dung:** động từ bất quy tắc thông dụng (học dần 10 từ mỗi buổi); for và since, already, yet, just; phân biệt quá khứ đơn với hiện tại hoàn thành.
+- **Nội dung:** ba thì quá khứ trên một trục thời gian; động từ bất quy tắc thông dụng (học dần 10 từ mỗi buổi); so sánh quá khứ đơn với quá khứ tiếp diễn (when, while, việc bị xen vào) và với quá khứ hoàn thành (before, after, by the time + had V3).
 
-### Buổi 10: Tương lai; ôn tập thì
+### Buổi 10: Hiện tại hoàn thành, tương lai; ôn tập thì
 
 [→ Bài học chi tiết](bai-hoc/buoi-10.md)
 
-- **Nội dung:** will, be going to, hiện tại tiếp diễn chỉ tương lai; bảng tổng hợp 6 thì đã học.
+- **Nội dung:** hiện tại hoàn thành (for, since, already, yet, just, ever, never); so sánh quá khứ đơn với hiện tại hoàn thành; will, be going to, hiện tại tiếp diễn chỉ tương lai; bảng tổng hợp 8 thì.
 - **Luyện tập:** đọc một bài tờ rơi, gạch chân động từ và nói thì của nó.
 
 ### Buổi 11: Câu bị động cơ bản

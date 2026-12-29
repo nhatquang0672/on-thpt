@@ -10,47 +10,51 @@
 
 ## Kiến thức cần nhớ
 
-### 1. Tờ rơi hỏi gì?
-
-Trong 12 đề thi thử, câu 7–12 thường hỏi 4 nhóm sau:
+### 1. Câu 7–12 thường hỏi gì?
 
 | Nhóm                  | Phương án trông như thế nào                     | Ôn lại ở buổi |
 | --------------------- | ----------------------------------------------- | ------------- |
 | Lượng từ              | *other, others, another, the other*             | 3             |
 | Cụm từ chỉ lượng      | *number, amount, range, deal*                   | 4             |
-| Liên từ, cụm giới từ  | *Instead of, Despite, Although, In addition to* | 18            |
+| Liên từ, cụm giới từ  | *Instead of, Despite, Although, In addition to* | 14, 18        |
 | Từ vựng theo ngữ cảnh | 4 danh từ hoặc 4 động từ khác nghĩa             | Flashcard     |
 
 ### 2. Quy trình làm một tờ rơi
 
-1. **Đọc tiêu đề + các đề mục in đậm** (Facts, Tips, Positive action…) → biết tờ rơi nói về gì, đang khuyên hay đang cảnh báo.
-2. **Nhìn 4 phương án** từng câu → xếp vào 1 trong 4 nhóm ở bảng trên.
-3. Câu lượng từ, liên từ: dùng **quy tắc** (mục 3, 4). Câu từ vựng: đọc **cả câu**, thử từng từ vào chỗ trống.
+1. **Đọc tiêu đề + đề mục in đậm** → tờ rơi nói về gì, khuyên hay cảnh báo.
+2. **Nhìn 4 phương án** từng câu → xếp vào 1 trong 4 nhóm trên.
+3. Lượng từ, liên từ: dùng **quy tắc** (mục 3–5). Từ vựng: đọc **cả câu**, thử từng từ.
 
-### 3. other / others / another / the other
+### 3. So sánh: other, others, another, the other
 
-| Từ                     | Đi với                         | Ví dụ                                                                                                     |
-| ---------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------- |
-| other                  | + danh từ số nhiều             | *insects and **other** animals* (côn trùng và các loài vật khác)                                          |
-| others                 | đứng một mình (= other people) | *help **others*** (giúp đỡ người khác)                                                                    |
-| another                | + danh từ số ít                | ***another** cup of tea* (thêm một tách trà nữa)                                                          |
-| the other / the others | phần còn lại đã xác định       | *I have two pens. One is red; **the other** is blue.* (Tôi có hai cây bút. Một cây đỏ, cây còn lại xanh.) |
+|              | **other**                                                        | **others**                          | **another**                                  | **the other(s)**                                                                        |
+| ------------ | ---------------------------------------------------------------- | ----------------------------------- | -------------------------------------------- | --------------------------------------------------------------------------------------- |
+| **Theo sau** | danh từ số nhiều                                                 | không có danh từ                    | danh từ số ít                                | (danh từ) phần còn lại đã xác định                                                      |
+| **Nghĩa**    | (những) … khác                                                   | những người/cái khác                | một … khác, thêm một …                       | cái/những cái còn lại                                                                   |
+| **Ví dụ**    | *insects and **other** animals* (côn trùng và các loài vật khác) | *help **others*** (giúp người khác) | ***another** cup of tea* (thêm một tách trà) | *Two pens: one is red, **the other** is blue.* (Hai cây bút: một đỏ, cây còn lại xanh.) |
 
-Mẹo: sau chỗ trống **có danh từ số nhiều** → *other*; **không có danh từ** (động từ, dấu chấm, giới từ) → *others*.
+Mẹo: sau chỗ trống là danh từ số nhiều → *other*; là động từ, giới từ, dấu chấm → *others*.
 
-### 4. Cụm từ chỉ lượng hay gặp
+### 4. So sánh: amount và number
 
-| Cụm                            | Đi với                    | Ví dụ                                          |
-| ------------------------------ | ------------------------- | ---------------------------------------------- |
-| a (large) number of            | danh từ đếm được số nhiều | *a number of students* (nhiều học sinh)        |
-| a wide range of                | danh từ đếm được số nhiều | *a wide range of activities* (nhiều hoạt động) |
-| an amount of / a great deal of | danh từ không đếm được    | *the amount of rubbish* (lượng rác)            |
-| many / few / a few             | danh từ đếm được số nhiều | *a few tips* (vài mẹo)                         |
-| much / little / a little       | danh từ không đếm được    | *much time* (nhiều thời gian)                  |
+|               | **amount**                                | **number**                                 |
+| ------------- | ----------------------------------------- | ------------------------------------------ |
+| **Đi với**    | danh từ không đếm được                    | danh từ đếm được số nhiều                  |
+| **Ví dụ**     | *the amount of **rubbish*** (lượng rác)   | *the number of **students*** (số học sinh) |
+| **Cùng nhóm** | *much, little, a little, a great deal of* | *many, few, a few, a wide range of*        |
 
-Danh từ không đếm được hay gặp trong tờ rơi: *rubbish, waste, water, energy, money, time, information, advice, equipment*.
+- *A number of* + N số nhiều + **động từ số nhiều** (nhiều …): *A number of students **are** absent.* (Nhiều học sinh vắng.)
+- *The number of* + N số nhiều + **động từ số ít** (số lượng …): *The number of students **is** 40.* (Số học sinh là 40.)
+- Danh từ không đếm được hay gặp: *rubbish, waste, water, energy, money, time, information, advice, equipment*.
 
-### 5. Mẫu câu đặc trưng của tờ rơi
+### 5. So sánh: a few / few, a little / little (xem buổi 3)
+
+|                    | Có *a*: **một ít, đủ dùng**          | Không *a*: **rất ít, gần như không có** |
+| ------------------ | ------------------------------------ | --------------------------------------- |
+| **Đếm được**       | *a few tips* (vài mẹo)               | *few friends* (rất ít bạn)              |
+| **Không đếm được** | *a little time* (một chút thời gian) | *little money* (gần như không có tiền)  |
+
+### 6. Mẫu câu đặc trưng của tờ rơi
 
 | Mẫu                                     | Nghĩa                            |
 | --------------------------------------- | -------------------------------- |
@@ -69,7 +73,7 @@ Danh từ không đếm được hay gặp trong tờ rơi: *rubbish, waste, wat
 >
 > A. others &emsp; B. other &emsp; C. the others &emsp; D. another
 
-**Đáp án: B.** Sau chỗ trống là danh từ số nhiều *animals* → *other*. *Others* không đi với danh từ, *another* đi với danh từ số ít.
+**Đáp án: B.** Sau là danh từ số nhiều *animals* → *other*. *Others* không đi với danh từ; *another* + số ít.
 
 ### Ví dụ 2: cùng đề, câu 11
 
@@ -77,7 +81,7 @@ Danh từ không đếm được hay gặp trong tờ rơi: *rubbish, waste, wat
 >
 > A. number &emsp; B. level &emsp; C. amount &emsp; D. quality
 
-**Đáp án: C.** *Rubbish* (rác) là danh từ không đếm được → *the amount of*. *Number* chỉ đi với danh từ số nhiều. (Câu 10 ngay trước có đáp án *Instead of*, vì sau chỗ trống là V-ing *buying*.)
+**Đáp án: C.** *Rubbish* không đếm được → *the amount of*; *number* + số nhiều. (Câu 10: sau là V-ing *buying* → *Instead of*.)
 
 ### Ví dụ 3: Sở GD-ĐT Bắc Ninh, đề thi thử TN THPT 2026 (đề số 11 trong bộ chọn lọc), câu 9
 
@@ -85,24 +89,23 @@ Danh từ không đếm được hay gặp trong tờ rơi: *rubbish, waste, wat
 >
 > A. others &emsp; B. other &emsp; C. the other &emsp; D. another
 
-**Đáp án: A.** Sau chỗ trống là giới từ *on*, không có danh từ → cần đại từ đứng một mình *others* (những người khác).
+**Đáp án: A.** Sau là giới từ *on*, không có danh từ → *others* (những người khác).
 
 ## Mẹo làm bài
 
-- Đọc tiêu đề trước: tờ rơi về môi trường thì đáp án từ vựng thường là *reduce, recycle, waste, sustainable*.
-- Câu lượng từ: chỉ cần nhìn **từ ngay sau chỗ trống** (số ít, số nhiều, không đếm được, hay không có danh từ).
-- Thấy V-ing sau chỗ trống ở đầu câu → thử *Instead of* hoặc *In addition to*.
-- Câu từ vựng khó: loại phương án không hợp chủ đề tờ rơi, rồi chọn từ hay đi cùng từ bên cạnh (*reduce the amount*, *make a difference*).
+1. Đọc tiêu đề: tờ rơi môi trường thì đáp án từ vựng hay là *reduce, recycle, waste, sustainable*.
+2. Câu lượng từ: chỉ nhìn **từ ngay sau chỗ trống** (số ít, số nhiều, không đếm được, không có danh từ).
+3. V-ing sau chỗ trống đầu câu → thử *Instead of* / *In addition to*.
+4. Từ vựng khó: loại từ lạc chủ đề, chọn từ hay đi cùng từ bên cạnh (*reduce the amount*, *make a difference*).
 
 ## Lỗi hay gặp
 
-| Sai                            | Đúng                                 |
-| ------------------------------ | ------------------------------------ |
-| *insects and others animals*   | *insects and other animals*          |
-| *help other on their journey*  | *help others on their journey*       |
-| *another students*             | *another student* / *other students* |
-| *the number of rubbish*        | *the amount of rubbish*              |
-| *Instead of buy a sandwich, …* | *Instead of buying a sandwich, …*    |
+| Sai                           | Đúng                                 |
+| ----------------------------- | ------------------------------------ |
+| *insects and others animals*  | *insects and other animals*          |
+| *help other on their journey* | *help others on their journey*       |
+| *another students*            | *another student* / *other students* |
+| *the number of rubbish*       | *the amount of rubbish*              |
 
 ## Bài tập
 

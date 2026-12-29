@@ -1,8 +1,8 @@
-# Bài tập buổi 9: Quá khứ đơn và hiện tại hoàn thành
+# Bài tập buổi 9: Quá khứ đơn, quá khứ tiếp diễn, quá khứ hoàn thành
 
 [← Bài học](../bai-hoc/buoi-09.md)
 
-Làm hết Phần A, B, C rồi mới xem Đáp án. Mỗi câu tìm dấu hiệu thời gian trước: *yesterday, last, ago, in 2020* → quá khứ đơn; *for, since, already, yet, so far, up to now* → *have / has + V3*. Có *have / has* thì nhìn chủ ngữ số ít hay số nhiều.
+Làm hết Phần A, B, C rồi mới xem Đáp án. Mỗi câu tìm dấu hiệu trước: *yesterday, last, ago* → V2; *at 8 p.m. yesterday, while*, việc đang diễn ra → *was / were + V-ing*; *by the time, before*, việc xảy ra trước → *had + V3*.
 
 ## Phần A: Làm quen (tự soạn)
 
@@ -20,140 +20,126 @@ Làm hết Phần A, B, C rồi mới xem Đáp án. Mỗi câu tìm dấu hiệ
 
 **A6.** He (stop) \_\_\_\_\_\_\_\_ the car in front of the school.
 
-### Chia động từ ở hiện tại hoàn thành
+### Chia động từ ở quá khứ tiếp diễn
 
-**A7.** I (live) \_\_\_\_\_\_\_\_ here since 2020.
+**A7.** At 9 p.m. yesterday, I (do) \_\_\_\_\_\_\_\_ my homework.
 
-**A8.** She (already / finish) \_\_\_\_\_\_\_\_ her homework.
+**A8.** They (play) \_\_\_\_\_\_\_\_ football when it started to rain.
 
-**A9.** They (not / arrive) \_\_\_\_\_\_\_\_ yet.
+**A9.** She (not / sleep) \_\_\_\_\_\_\_\_ when I called her.
 
-**A10.** (you / ever / eat) \_\_\_\_\_\_\_\_ phở?
+**A10.** (you / wait) \_\_\_\_\_\_\_\_ for the bus at 7 a.m. this morning?
 
-### Điền for hoặc since
+**A11.** While my mother (cook) \_\_\_\_\_\_\_\_, my father was reading the newspaper.
 
-**A11.** \_\_\_\_\_\_\_\_ three years
+**A12.** At this time last week, we (travel) \_\_\_\_\_\_\_\_ to Đà Lạt.
 
-**A12.** \_\_\_\_\_\_\_\_ Monday
+### Chia động từ ở quá khứ hoàn thành
 
-**A13.** \_\_\_\_\_\_\_\_ a long time
+**A13.** When we arrived, the film (already / start) \_\_\_\_\_\_\_\_.
 
-**A14.** \_\_\_\_\_\_\_\_ 2019
+**A14.** By the time I got up, my brother (leave) \_\_\_\_\_\_\_\_.
+
+**A15.** She (not / finish) \_\_\_\_\_\_\_\_ her report before the meeting began.
+
+**A16.** After they (eat) \_\_\_\_\_\_\_\_ dinner, they went for a walk.
+
+**A17.** I (never / see) \_\_\_\_\_\_\_\_ the sea before I moved to Nha Trang.
+
+**A18.** By 2020, the town (build) \_\_\_\_\_\_\_\_ a new hospital.
 
 ### Sửa lỗi sai (mỗi câu có 1 lỗi)
 
-**A15.** I have seen him yesterday.
+**A19.** Did you went to school yesterday?
 
-**A16.** Did you went to school today?
+**A20.** I was watch TV when he came.
 
-**A17.** She has wrote three emails this morning.
+**A21.** When I arrived at the station, the train has left.
 
-**A18.** We know each other since 2015.
+**A22.** While I walked home, it started to rain.
 
 ### Viết V2 và V3
 
-**A19.** write → \_\_\_\_\_\_\_\_ / \_\_\_\_\_\_\_\_
+**A23.** write → \_\_\_\_\_\_\_\_ / \_\_\_\_\_\_\_\_
 
-**A20.** begin → \_\_\_\_\_\_\_\_ / \_\_\_\_\_\_\_\_
+**A24.** begin → \_\_\_\_\_\_\_\_ / \_\_\_\_\_\_\_\_
 
 ## Phần B: Dạng đề thi (tự soạn)
 
-### Quảng cáo: đọc và chọn đáp án cho chỗ trống B1–B6
+### Đoạn văn: đọc và chọn đáp án cho chỗ trống B1–B6
 
-> **GREEN LEAF CAFÉ – THANK YOU FOR 5 GREAT YEARS!**
+> **A STORMY NIGHT**
 >
-> Our café (B1) \_\_\_\_\_\_\_\_ in 2021 with only three tables.
+> Last Saturday, I (B1) \_\_\_\_\_\_\_\_ home alone. At 9 p.m., I (B2) \_\_\_\_\_\_\_\_ a film when suddenly the lights went out.
 >
-> - Since then, we (B2) \_\_\_\_\_\_\_\_ more than 50,000 customers.
-> - Last month, we (B3) \_\_\_\_\_\_\_\_ a new menu with healthy drinks.
-> - Our baker, Ms Lan, (B4) \_\_\_\_\_\_\_\_ here for five years.
-> - We (B5) \_\_\_\_\_\_\_\_ yet: a second café will open next spring!
-> - Have you (B6) \_\_\_\_\_\_\_\_ our mango smoothie? Try it this week for free!
+> - I looked outside. It (B3) \_\_\_\_\_\_\_\_ very hard.
+> - I tried to call my parents, but my phone battery (B4) \_\_\_\_\_\_\_\_ already \_\_\_\_\_\_\_\_.
+> - While I (B5) \_\_\_\_\_\_\_\_ for a torch, I heard a knock at the door.
+> - It was my neighbour. By the time she arrived, I (B6) \_\_\_\_\_\_\_\_ candles all over the house!
 
-**B1.** A. opens &emsp; B. opened &emsp; C. has opened &emsp; D. have opened
+**B1.** A. stay &emsp; B. stayed &emsp; C. have stayed &emsp; D. had stayed
 
-**B2.** A. served &emsp; B. have served &emsp; C. has served &emsp; D. serve
+**B2.**  
+A. watched &emsp; B. was watching &emsp; C. were watching &emsp; D. had watched
 
-**B3.**  
-A. introduce &emsp; B. have introduced &emsp; C. introduced &emsp; D. has introduced
+**B3.** A. rains &emsp; B. was raining &emsp; C. has rained &emsp; D. is raining
 
-**B4.** A. worked &emsp; B. has worked &emsp; C. have worked &emsp; D. works
+**B4.** A. has / died &emsp; B. was / dying &emsp; C. had / died &emsp; D. did / die
 
 **B5.**  
-A. didn't finish &emsp; B. haven't finished &emsp; C. hasn't finished &emsp; D. don't finish
+A. was looking &emsp; B. looked &emsp; C. had looked &emsp; D. am looking
 
-**B6.** A. try &emsp; B. tried &emsp; C. tries &emsp; D. trying
+**B6.** A. lit &emsp; B. was lighting &emsp; C. had lit &emsp; D. light
 
 ### Câu đơn: chọn đáp án đúng
 
 **B7.** My grandparents \_\_\_\_\_\_\_\_ to Ho Chi Minh City in 1990.  
 A. move &emsp; B. moved &emsp; C. have moved &emsp; D. has moved
 
-**B8.** I \_\_\_\_\_\_\_\_ my keys, so I can't open the door.  
-A. lose &emsp; B. have lost &emsp; C. has lost &emsp; D. losing
-
-**B9.** She \_\_\_\_\_\_\_\_ English since she was ten.  
-A. learns &emsp; B. learn &emsp; C. has learned &emsp; D. have learned
-
-**B10.** \_\_\_\_\_\_\_\_ you see the football match last night?  
+**B8.** \_\_\_\_\_\_\_\_ you see the football match last night?  
 A. Do &emsp; B. Did &emsp; C. Have &emsp; D. Has
 
-**B11.** We are best friends. We \_\_\_\_\_\_\_\_ each other for a long time.  
-A. know &emsp; B. knew &emsp; C. have known &emsp; D. has known
-
-**B12.** Up to now, the club \_\_\_\_\_\_\_\_ 200 trees.  
-A. plants &emsp; B. planted &emsp; C. has planted &emsp; D. have planted
-
-**B13.** He \_\_\_\_\_\_\_\_ his homework two hours ago.  
+**B9.** He \_\_\_\_\_\_\_\_ his homework two hours ago.  
 A. finishes &emsp; B. finished &emsp; C. has finished &emsp; D. have finished
 
-**B14.** I \_\_\_\_\_\_\_\_ to Japan, but I'd love to go there one day.  
-A. have never been &emsp; B. has never been &emsp; C. am never &emsp; D. never be
-
-**B15.** They \_\_\_\_\_\_\_\_ the new bridge last year.  
+**B10.** They \_\_\_\_\_\_\_\_ the new bridge last year.  
 A. build &emsp; B. built &emsp; C. have built &emsp; D. has built
 
-**B16.** The film \_\_\_\_\_\_\_\_ yet. Let's wait a bit.  
-A. didn't start &emsp; B. hasn't started &emsp; C. haven't started &emsp; D. doesn't start
-
-**B17.** When I was a child, I \_\_\_\_\_\_\_\_ near the sea.  
+**B11.** When I was a child, I \_\_\_\_\_\_\_\_ near the sea.  
 A. live &emsp; B. lived &emsp; C. have lived &emsp; D. has lived
 
-**B18.** So far, our class \_\_\_\_\_\_\_\_ three English competitions.  
-A. win &emsp; B. won &emsp; C. has won &emsp; D. have won
+**B12.** I \_\_\_\_\_\_\_\_ my bike when I saw an accident.  
+A. ride &emsp; B. was riding &emsp; C. were riding &emsp; D. had ridden
+
+**B13.** What \_\_\_\_\_\_\_\_ you doing at 10 p.m. last night?  
+A. did &emsp; B. was &emsp; C. were &emsp; D. had
+
+**B14.** The students \_\_\_\_\_\_\_\_ to music while the teacher was talking.  
+A. listened &emsp; B. was listening &emsp; C. were listening &emsp; D. had listened
+
+**B15.** The phone rang while she \_\_\_\_\_\_\_\_ a bath.  
+A. has &emsp; B. had &emsp; C. was having &emsp; D. is having
+
+**B16.** By the time the police came, the thief \_\_\_\_\_\_\_\_ away.  
+A. ran &emsp; B. has run &emsp; C. had run &emsp; D. was running
+
+**B17.** She told me she \_\_\_\_\_\_\_\_ that film twice before.  
+A. sees &emsp; B. had seen &emsp; C. has seen &emsp; D. was seeing
+
+**B18.** We \_\_\_\_\_\_\_\_ dinner before our guests arrived.  
+A. had cooked &emsp; B. have cooked &emsp; C. cook &emsp; D. are cooking
+
+**B19.** After he \_\_\_\_\_\_\_\_ the test, he went home.  
+A. has done &emsp; B. had done &emsp; C. does &emsp; D. is doing
+
+**B20.** When I came home, my sister \_\_\_\_\_\_\_\_, so I didn't wake her up.  
+A. slept &emsp; B. was sleeping &emsp; C. has slept &emsp; D. sleeps
 
 ## Phần C: Câu hỏi thật trong đề thi thử
 
-Đề hỏi thì rất ít; 3 câu thật ở đề các Sở đã dùng hết trong bài học. Mình tìm thêm được 7 câu, 6 câu từ bộ 30 đề nâng cao (câu dài, nhưng chỉ cần nhìn dấu hiệu thời gian và chủ ngữ). Nhiều câu cũng có trong bài tập buổi 10 (ôn tập thì).
+Đề hầu như không hỏi thẳng quá khứ tiếp diễn và quá khứ hoàn thành; mình chỉ tìm được 1 câu quá khứ đơn có *had + V3* làm phương án nhiễu. Các câu thật về hiện tại hoàn thành nằm ở bài tập buổi 10.
 
-**C1.** The result is a cultural climate where even spiritual life (3) \_\_\_\_\_\_\_\_ by consumer logic.  
-A. are redefined &emsp; B. has been redefined &emsp; C. was redefined &emsp; D. will be redefined  
-*(Nguồn: Đề số 11 (30 đề THPTQG 2026 nâng cao B2–C2), câu 3)*
-
-**C2.** Since its inception, the project (3) \_\_\_\_\_\_\_\_ considerable international attention, with media analysts recognizing its potential to reshape global perceptions of Southeast Asian narratives.  
-A. has attracted &emsp; B. attracts &emsp; C. attracted &emsp; D. is attracting  
-*(Nguồn: Đề số 12 (30 đề THPTQG 2026 nâng cao B2–C2), câu 3)*
-
-**C3.** Although the city (3) \_\_\_\_\_\_\_\_ steadily climbing visitor numbers for healthrelated stays, capacity remains underutilised.  
-A. has reported &emsp; B. reported &emsp; C. is reporting &emsp; D. had reported  
-*(Nguồn: Đề số 13 (30 đề THPTQG 2026 nâng cao B2–C2), câu 3)*
-
-**C4.** Since Đổi Mới, the sector (2) \_\_\_\_\_\_\_\_ markedly, expanding access while deepening international collaboration.  
-A. has been growth &emsp; B. has grown &emsp; C. grew &emsp; D. is growing  
-*(Nguồn: Đề số 17 (30 đề THPTQG 2026 nâng cao B2–C2), câu 2)*
-
-**C5.** Since the guidance (3) \_\_\_\_\_\_\_\_ in early summer, audit teams have monitored compliance logs and nearmiss reports, refining checklists accordingly.  
-A. has been formalising  
-B. was formalised  
-C. has been formalised  
-D. had formalised  
-*(Nguồn: Đề số 20 (30 đề THPTQG 2026 nâng cao B2–C2), câu 3)*
-
-**C6.** The incident, which authorities (2) \_\_\_\_\_\_\_\_ under emergency protocols since last week, prompted coordinated forensics with major cybersecurity vendors to delimit impact and harden perimeters.  
-A. were handling &emsp; B. have been handling &emsp; C. handle &emsp; D. had handled  
-*(Nguồn: Đề số 21 (30 đề THPTQG 2026 nâng cao B2–C2), câu 2)*
-
-**C7.** In 1953, it (3) \_\_\_\_\_\_\_\_ a permanent part of the United Nations System, and the words "international" and "emergency" were dropped from the organization's name, though it retained the original acronym, "UNICEF".  
+**C1.** In 1953, it (3) \_\_\_\_\_\_\_\_ a permanent part of the United Nations System, and the words "international" and "emergency" were dropped from the organization's name, though it retained the original acronym, "UNICEF".  
 A. becomes &emsp; B. had become &emsp; C. became &emsp; D. becoming  
 *(Nguồn: 29 bài tập điền từ, Exercise 27 (Đề thi thử THPT Chuyên ĐH Vinh lần 3), câu 3)*
 
@@ -163,4 +149,4 @@ Làm xong mới xem đáp án: [đáp án buổi này](../dap-an/bai-tap/buoi-09
 
 ## Tự chấm
 
-Tổng 45 câu (A 20, B 18, C 7): đúng từ 32 câu trở lên là đạt; nếu chưa đạt, đọc lại "for và since" và "Phân biệt hai thì qua dấu hiệu" trong [bài học](../bai-hoc/buoi-09.md).
+Tổng 45 câu (A 24, B 20, C 1): đúng từ 32 câu trở lên là đạt; nếu chưa đạt, đọc lại "So sánh: quá khứ đơn và quá khứ tiếp diễn" và "So sánh: quá khứ đơn và quá khứ hoàn thành" trong [bài học](../bai-hoc/buoi-09.md).

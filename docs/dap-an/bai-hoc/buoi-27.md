@@ -4,7 +4,7 @@
 
 1. **A**: cô ấy tự nghe (chủ động) → V-ing.
 2. **B**: cây cầu được xây (bị động) → V3.
-3. **A**: làm xong bài trước rồi mới đi chơi, có tân ngữ *her homework* → Having V3.
+3. **A**: Lan tự làm (chủ động) và làm xong trước khi đi chơi → Having V3; B là V3 = bị động.
 4. **B**: người mệt là bố → chủ ngữ *my father*.
 5. **B**: người dùng điện thoại là *teenagers*, không phải *eyes* hay *problems*.
 6. **C**: song hành với *reading, swimming* → V-ing.

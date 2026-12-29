@@ -12,40 +12,49 @@
 
 ### 1. Khi nào được rút gọn
 
-Chỉ rút gọn khi **hai mệnh đề có cùng chủ ngữ**. Bỏ chủ ngữ (và thường bỏ cả liên từ) ở mệnh đề phụ, đổi động từ:
+Chỉ khi **hai mệnh đề cùng chủ ngữ**. Bỏ chủ ngữ (thường bỏ cả liên từ) ở mệnh đề phụ, đổi động từ:
 
-*When **she** heard the news, **she** cried.* → ***Hearing** the news, she cried.* (Nghe tin, cô ấy đã khóc.)
+*When **Nam** opened the door, **he** saw a cat.* → ***Opening** the door, Nam saw a cat.* (Mở cửa ra, Nam thấy một con mèo.)
 
-### 2. Ba dạng rút gọn
+### 2. So sánh: V-ing, V3 và Having V3
 
-| Dạng      | Dùng khi                                   | Ví dụ                                         | Nghĩa                                    |
-| --------- | ------------------------------------------ | --------------------------------------------- | ---------------------------------------- |
-| V-ing     | Chủ ngữ **tự làm** hành động (chủ động)    | *Walking to school, I saw an accident.*       | Đang đi bộ đến trường, tôi thấy tai nạn. |
-| V3/ed     | Chủ ngữ **bị/được** làm (bị động)          | *Built in 1990, the bridge is now old.*       | Được xây năm 1990, cây cầu giờ đã cũ.    |
-| Having V3 | Hành động xảy ra **trước** hành động chính | *Having finished her homework, Lan went out.* | Làm xong bài tập, Lan đi chơi.           |
+|          | V-ing                                    | V3/ed                                             | Having V3                                  |
+| -------- | ---------------------------------------- | ------------------------------------------------- | ------------------------------------------ |
+| Dùng khi | Chủ ngữ **tự làm** (chủ động)            | Chủ ngữ **bị/được** làm (bị động)                 | Chủ động, xảy ra **xong trước** việc chính |
+| Dấu hiệu | Thường có tân ngữ sau: *Using a phone*   | Không có tân ngữ, hay có *by*: *Written by him*   | Hai việc nối tiếp: *after*, "xong rồi mới" |
+| Ví dụ    | *Walking to school, I saw an accident.*  | *Written in 1990, the book is still popular.*     | *Having eaten dinner, we watched TV.*      |
+| Nghĩa    | Đang đi bộ đến trường, tôi thấy tai nạn. | Được viết năm 1990, cuốn sách vẫn được yêu thích. | Ăn tối xong, chúng tôi xem TV.             |
 
-Có thể **giữ liên từ** để rõ nghĩa: *After finishing lunch, we went back to class.* / *While walking home, he met an old friend.*
+Có thể giữ liên từ cho rõ nghĩa: *After finishing lunch, …* / *While walking home, …*
 
-### 3. Quy tắc vàng: chủ ngữ phải "khớp"
+### 3. So sánh: rút gọn MĐQH và rút gọn cùng chủ ngữ
 
-Chủ ngữ của mệnh đề chính chính là người/vật làm (hoặc chịu) hành động ở cụm rút gọn. Tự hỏi: **"Ai/cái gì làm việc này?"**
+|          | Rút gọn MĐQH (buổi 13)                   | Rút gọn cùng chủ ngữ (buổi này)           |
+| -------- | ---------------------------------------- | ----------------------------------------- |
+| Vị trí   | Ngay **sau danh từ** nó bổ nghĩa         | **Đầu câu**, trước dấu phẩy               |
+| Bổ nghĩa | Danh từ đứng trước                       | Chủ ngữ của mệnh đề chính                 |
+| Ví dụ    | *The man **sitting** there is my uncle.* | ***Sitting** there, the man read a book.* |
+| Nghĩa    | Người đàn ông đang ngồi kia là chú tôi.  | Ngồi ở đó, người đàn ông đọc sách.        |
 
-- Đúng: *Tired after work, **my father** fell asleep.* (Bố mệt → bố ngủ.)
-- Sai: ~~*Tired after work, **the sofa** was where my father slept.*~~ (Cái ghế không "mệt".)
+### 4. Quy tắc vàng: chủ ngữ phải "khớp"
 
-### 4. Cấu trúc song hành (parallel structure)
+Hỏi: **"Ai/cái gì làm (chịu) việc ở cụm rút gọn?"** → đó phải là chủ ngữ mệnh đề chính.
 
-Các phần nối bằng **and, or, but, both … and, either … or, not only … but also** phải **cùng loại từ, cùng dạng**.
+- Đúng: *Tired after the match, **the players** went home.*
+- Sai: ~~*Tired after the match, **the bus** took the players home.*~~ (xe buýt không "mệt")
 
-| Dạng        | Ví dụ đúng                                       | Nghĩa                                     |
-| ----------- | ------------------------------------------------ | ----------------------------------------- |
-| Danh từ     | *I need a pen, a ruler, and **a notebook**.*     | Tôi cần bút, thước và vở.                 |
-| V-ing       | *She enjoys reading, swimming, and **cooking**.* | Cô ấy thích đọc, bơi và nấu ăn.           |
-| to V        | *We want to rest and **to relax**.*              | Chúng tôi muốn nghỉ và thư giãn.          |
-| Tính từ     | *The teacher is kind, patient, and **helpful**.* | Cô giáo tốt bụng, kiên nhẫn, hay giúp đỡ. |
-| Cụm giới từ | *You can pay by cash or **by card**.*            | Bạn trả bằng tiền mặt hoặc thẻ.           |
+### 5. Cấu trúc song hành
 
-Cách làm: tìm **and/or** ngay trước chỗ trống, nhìn phần đứng **trước** nó là loại gì, rồi chọn phương án **cùng loại**.
+Các phần nối bằng *and, or, but, both … and, either … or, not only … but also* phải **cùng dạng**:
+
+| Dạng        | Ví dụ                                           | Nghĩa                               |
+| ----------- | ----------------------------------------------- | ----------------------------------- |
+| Danh từ     | *I need a pen, a ruler, and **a notebook**.*    | Tôi cần bút, thước và vở.           |
+| V-ing       | *She enjoys singing, dancing, and **drawing**.* | Cô ấy thích hát, nhảy và vẽ.        |
+| Tính từ     | *The room is clean, bright, and **quiet**.*     | Căn phòng sạch, sáng và yên tĩnh.   |
+| Cụm giới từ | *You can go by bus or **by train**.*            | Bạn có thể đi xe buýt hoặc tàu hỏa. |
+
+Cách làm: nhìn phần **trước** *and/or*, chọn phương án cùng loại.
 
 ## Ví dụ trong đề thi
 
@@ -53,9 +62,9 @@ Cách làm: tìm **and/or** ngay trước chỗ trống, nhìn phần đứng **
 
 > Constantly judged by others on social media, (21) \_\_\_\_\_\_\_\_ .
 >
-> A. inadequacy and low self-esteem may be developed by individuals
-> B. individuals may develop feelings of inadequacy and low self-esteem
-> C. development of inadequacy and low self-esteem is a direct result
+> A. inadequacy and low self-esteem may be developed by individuals  
+> B. individuals may develop feelings of inadequacy and low self-esteem  
+> C. development of inadequacy and low self-esteem is a direct result  
 > D. feelings of inadequacy and low self-esteem can be experienced
 
 **Đáp án: B.** *Constantly judged* là V3 (bị động): ai "bị người khác đánh giá"? Phải là **con người**. Chỉ B có chủ ngữ *individuals* (các cá nhân). A, C, D có chủ ngữ là cảm giác hoặc sự phát triển, không thể "bị đánh giá".
@@ -64,9 +73,9 @@ Cách làm: tìm **and/or** ngay trước chỗ trống, nhìn phần đứng **
 
 > Following A.H Becquerel's research into uranium's radioactive properties, (20) \_\_\_\_\_\_\_\_ .
 >
-> A. Marie Curie's own investigations into radioactivity were initiated
-> B. The initiation was investigated into radioactivity on her own
-> C. The investigations into radioactivity were initiated by Marie Curie
+> A. Marie Curie's own investigations into radioactivity were initiated  
+> B. The initiation was investigated into radioactivity on her own  
+> C. The investigations into radioactivity were initiated by Marie Curie  
 > D. Marie Curie initiated her own investigations into radioactivity
 
 **Đáp án: D.** *Following* (tiếp nối) là V-ing chủ động, nên chủ ngữ phía sau phải là **người** tự làm việc đó: *Marie Curie*. A, B, C có chủ ngữ là "nghiên cứu" hoặc "sự khởi đầu", không hợp.
@@ -75,33 +84,30 @@ Cách làm: tìm **and/or** ngay trước chỗ trống, nhìn phần đứng **
 
 > Furthermore, success in nature restoration depends on a mix of local knowledge, community engagement, and (21) \_\_\_\_\_\_\_\_.
 >
-> A. on account of using modern technology to monitor and check the health of ecosystems carefully
-> B. thanks to applying modern technological solutions for environmental monitoring and resource integration
-> C. the use of modern technology that can harm traditional farming practices in many ways
+> A. on account of using modern technology to monitor and check the health of ecosystems carefully  
+> B. thanks to applying modern technological solutions for environmental monitoring and resource integration  
+> C. the use of modern technology that can harm traditional farming practices in many ways  
 > D. the integration of modern technology that can enhance monitoring and resource management
 
 **Đáp án: D.** Trước *and* là hai cụm danh từ (*local knowledge*, *community engagement*), nên chỗ trống cũng phải là cụm danh từ. A, B là cụm giới từ → loại. C là cụm danh từ nhưng nghĩa tiêu cực (*harm*), không hợp với "thành công". D đúng cả dạng lẫn nghĩa.
 
 ## Mẹo làm bài
 
-- Câu bắt đầu bằng V-ing/V3 + dấu phẩy → hỏi ngay "ai làm việc này?" rồi tìm phương án có chủ ngữ đó.
-- Loại các phương án có chủ ngữ là vật trừu tượng (*feelings, development, the investigations*) khi cụm rút gọn mô tả hành động của người.
-- V-ing = chủ động, V3 = bị động. Có tân ngữ ngay sau thì thường là V-ing (*Using a phone…*).
-- Thấy *and/or* trước chỗ trống → so dạng với phần trước *and*, loại phương án khác dạng.
+- Câu mở bằng V-ing/V3 + dấu phẩy → hỏi "ai làm việc này?", loại phương án có chủ ngữ là vật trừu tượng (*feelings, development*).
+- Thấy *and/or* trước chỗ trống → so dạng với phần trước, loại phương án khác dạng.
 
 ## Lỗi hay gặp
 
-| Sai                                          | Đúng                                                  | Lý do                                |
-| -------------------------------------------- | ----------------------------------------------------- | ------------------------------------ |
-| *Walking in the park, **the rain** started.* | *Walking in the park, **we** got caught in the rain.* | Mưa không "đi bộ"; chủ ngữ phải khớp |
-| ***Building** in 1990, the bridge is old.*   | ***Built** in 1990, the bridge is old.*               | Cầu "được xây" → bị động → V3        |
-| ***Finished** her homework, Lan went out.*   | ***Having finished** her homework, Lan went out.*     | Có tân ngữ, xảy ra trước → Having V3 |
-| *I like reading, swimming, and **to cook**.* | *I like reading, swimming, and **cooking**.*          | Song hành: cùng V-ing                |
-| *She is smart and **has kindness**.*         | *She is smart and **kind**.*                          | Song hành: tính từ với tính từ       |
+| Sai                                          | Đúng                                                  | Lý do                                             |
+| -------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------- |
+| *Walking in the park, **the rain** started.* | *Walking in the park, **we** got caught in the rain.* | Mưa không "đi bộ"; chủ ngữ phải khớp              |
+| ***Making** in Japan, this car is popular.*  | ***Made** in Japan, this car is popular.*             | Xe "được làm" → V3                                |
+| ***Cleaned** the room, Mai went out.*        | ***Having cleaned** the room, Mai went out.*          | Mai tự làm (chủ động), làm xong trước → Having V3 |
+| *She is smart and **has kindness**.*         | *She is smart and **kind**.*                          | Song hành: tính từ với tính từ                    |
 
 ## Bài tập
 
-Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
+Chọn đáp án đúng (A, B, C hoặc D). (Tự soạn.)
 
 **1.** \_\_\_\_\_\_\_\_ the news, she started to cry.  
 A. Hearing &emsp; B. Heard &emsp; C. To hear &emsp; D. Hears

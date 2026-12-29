@@ -10,29 +10,16 @@
 
 ## Kiến thức cần nhớ
 
-### 1. *in, on, at* chỉ thời gian
+### 1. So sánh: at, on, in
 
-| Giới từ | Dùng với                                    | Ví dụ                                             |
-| ------- | ------------------------------------------- | ------------------------------------------------- |
-| **at**  | giờ, thời điểm                              | *at 7 o'clock, at night, at noon, at the weekend* |
-| **on**  | thứ, ngày, ngày tháng                       | *on Monday, on 2nd May, on my birthday*           |
-| **in**  | tháng, năm, mùa, buổi, khoảng thời gian dài | *in May, in 2026, in summer, in the morning*      |
+|               | **at** (một điểm)                                                        | **on** (một mặt, một ngày)                                                     | **in** (bên trong, khoảng dài)                                     |
+| ------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------------------ | ------------------------------------------------------------------ |
+| **Thời gian** | giờ, thời điểm: *at 7 a.m., at noon, at night*                           | thứ, ngày: *on Monday, on 2nd May, on my birthday*                             | tháng, năm, mùa, buổi: *in May, in 2026, in the morning*           |
+| **Nơi chốn**  | điểm, số nhà, email: *at school, at 12 Lê Lợi Street, at `info@abc.com`* | bề mặt, tên đường, tầng: *on the table, on Lê Lợi Street, on the second floor* | trong phòng, thành phố, nước: *in the room, in Hà Nội, in Vietnam* |
 
-- *The fair starts **at** 9 a.m. **on** Saturday.* (Hội chợ bắt đầu lúc 9 giờ sáng thứ Bảy.)
-- *I was born **in** 2008.* (Tôi sinh năm 2008.)
+- Buổi gắn với thứ → *on*: *on Saturday evening* (tối thứ Bảy).
 
-### 2. *in, on, at* chỉ nơi chốn
-
-| Giới từ | Dùng với                                | Ví dụ                                                                |
-| ------- | --------------------------------------- | -------------------------------------------------------------------- |
-| **at**  | một điểm cụ thể, địa chỉ, địa chỉ email | *at school, at the bus stop, at 12 Lê Lợi Street, at `info@abc.com`* |
-| **on**  | bề mặt, tầng, đường phố                 | *on the table, on the second floor, on Lê Lợi Street*                |
-| **in**  | bên trong, thành phố, quốc gia          | *in the room, in Hà Nội, in Vietnam*                                 |
-
-- *Contact us **at** `info@school.edu.vn`.* (Liên hệ chúng tôi theo địa chỉ `info@school.edu.vn`.)
-- *My school is **in** Bắc Ninh.* (Trường tôi ở Bắc Ninh.)
-
-### 3. Tính từ + giới từ (học thuộc theo cụm)
+### 2. Tính từ + giới từ (học theo cụm)
 
 | Cụm                     | Nghĩa                | Cụm            | Nghĩa        |
 | ----------------------- | -------------------- | -------------- | ------------ |
@@ -42,9 +29,7 @@
 | aware **of**            | nhận thức được       | mindful **of** | lưu tâm đến  |
 | different **from**      | khác với             | similar **to** | giống với    |
 
-- *She is **interested in** music.* (Cô ấy thích âm nhạc.)
-
-### 4. Động từ + giới từ hay gặp
+### 3. Động từ + giới từ
 
 | Cụm                    | Nghĩa                | Cụm                     | Nghĩa             |
 | ---------------------- | -------------------- | ----------------------- | ----------------- |
@@ -54,20 +39,23 @@
 | introduce sb **to** sb | giới thiệu ai với ai | bring sth **to** sb/swh | mang cái gì đến   |
 | apply **for**          | nộp đơn xin          | contribute **to**       | đóng góp vào      |
 
-- *The price **depends on** the size.* (Giá phụ thuộc vào kích cỡ.)
+### 4. Cụm giới từ khác (+ danh từ / V-ing)
 
-### 5. Cụm giới từ (theo sau là danh từ hoặc V-ing)
+| Cụm            | Nghĩa      | Cụm           | Nghĩa  |
+| -------------- | ---------- | ------------- | ------ |
+| instead of     | thay vì    | according to  | theo   |
+| in addition to | ngoài … ra | regardless of | bất kể |
 
-| Cụm                   | Nghĩa             | Ví dụ                                                                                     |
-| --------------------- | ----------------- | ----------------------------------------------------------------------------------------- |
-| because of / due to   | vì, do            | *The match was cancelled **because of** the rain.* (Trận đấu bị hủy vì mưa.)              |
-| instead of            | thay vì           | *Drink water **instead of** soda.* (Uống nước thay vì nước ngọt.)                         |
-| in addition to        | ngoài … ra        | ***In addition to** English, she speaks French.* (Ngoài tiếng Anh, cô ấy nói tiếng Pháp.) |
-| according to          | theo (ai, cái gì) | ***According to** the report, …* (Theo báo cáo, …)                                        |
-| regardless of         | bất kể            | *Everyone can join, **regardless of** age.* (Ai cũng tham gia được, bất kể tuổi tác.)     |
-| in spite of / despite | mặc dù            | ***Despite** the rain, we went out.* (Dù mưa, chúng tôi vẫn ra ngoài.)                    |
+Sau mọi giới từ, động từ ở dạng **V-ing**: *interested in **learning***, *instead of **driving*** (thay vì lái xe).
 
-**Quy tắc:** sau giới từ, động từ phải ở dạng **V-ing**: *interested in **learning***, *instead of **driving***.
+### 5. So sánh: cụm giới từ và liên từ (xem buổi 18)
+
+|              | Cụm giới từ                             | Liên từ                                                              |
+| ------------ | --------------------------------------- | -------------------------------------------------------------------- |
+| **Theo sau** | danh từ / V-ing                         | mệnh đề S + V                                                        |
+| **"Vì"**     | *because of / due to **the rain***      | *because **it rained***                                              |
+| **"Mặc dù"** | *despite / in spite of **the rain***    | *although **it rained***                                             |
+| **Ví dụ**    | *We stayed in **because of** the rain.* | *We stayed in **because** it rained.* (Chúng tôi ở nhà vì trời mưa.) |
 
 ## Ví dụ trong đề thi
 
@@ -102,25 +90,24 @@
 > C. in view of
 > D. regardless of
 
-**Đáp án: A.** Ăn gạo lứt, bánh mì nâu **thay vì** loại trắng → *instead of*. *on account of / in view of* = vì; *regardless of* = bất kể, đều sai nghĩa.
+**Đáp án: A.** Ăn bánh mì nâu, gạo lứt **thay vì** loại trắng → *instead of*. *on account of / in view of* = vì; *regardless of* = bất kể.
 
 ## Mẹo làm bài
 
-- Nhìn **từ ngay trước** chỗ trống: tính từ hoặc động từ nào? Nó thường "đi kèm" một giới từ cố định.
-- Câu có email, địa chỉ cụ thể → *at*; ngày/thứ → *on*; tháng/năm → *in*.
-- Cụm giới từ ở đầu câu (*According to…, In addition to…*): dịch nghĩa cả câu rồi chọn.
-- Sau chỗ trống là danh từ/V-ing → cụm giới từ (*because of*); là mệnh đề S + V → liên từ (*because*).
-- Ghi mỗi cụm vào flashcard cả câu ví dụ, không học giới từ đứng riêng.
+- Nhìn **từ ngay trước** chỗ trống: tính từ/động từ đó đi với giới từ cố định nào?
+- Giờ, email, số nhà → *at*; thứ, ngày, tên đường → *on*; tháng, năm, thành phố → *in*.
+- Sau chỗ trống là danh từ/V-ing → cụm giới từ; là S + V → liên từ.
+- Cụm đầu câu (*According to, In addition to*): dịch cả câu rồi chọn.
 
 ## Lỗi hay gặp
 
-| Sai                                    | Đúng                                      | Lý do                       |
-| -------------------------------------- | ----------------------------------------- | --------------------------- |
-| *I'm interested **about** music.*      | *I'm interested **in** music.*            | Cụm cố định *interested in* |
-| *See you **in** Monday.*               | *See you **on** Monday.*                  | Thứ trong tuần dùng *on*    |
-| *It depends **of** the weather.*       | *It depends **on** the weather.*          | *depend on*                 |
-| *She is good **in** English.*          | *She is good **at** English.*             | *good at*                   |
-| *I'm interested in **learn** English.* | *I'm interested in **learning** English.* | Sau giới từ dùng V-ing      |
+| Sai                                    | Đúng                                      | Lý do                  |
+| -------------------------------------- | ----------------------------------------- | ---------------------- |
+| *I'm interested **about** music.*      | *I'm interested **in** music.*            | *interested in*        |
+| *See you **in** Monday.*               | *See you **on** Monday.*                  | Thứ dùng *on*          |
+| *It depends **of** the weather.*       | *It depends **on** the weather.*          | *depend on*            |
+| *I'm interested in **learn** English.* | *I'm interested in **learning** English.* | Sau giới từ dùng V-ing |
+| ***Because** the rain, we stayed in.*  | ***Because of** the rain, we stayed in.*  | Danh từ → *because of* |
 
 ## Bài tập
 

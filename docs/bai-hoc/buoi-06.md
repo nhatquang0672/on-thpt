@@ -4,50 +4,52 @@
 
 ## Mục tiêu
 
-- Nhìn từ đứng trước và sau chỗ trống là biết cần danh từ, tính từ, trạng từ hay động từ.
-- Phân biệt tính từ đuôi *-ed* và *-ing* (*interested / interesting*).
-- Làm câu từ loại trong khối quảng cáo, tờ rơi trong khoảng 20 giây.
+- Nhìn từ trước và sau chỗ trống là biết cần danh từ, tính từ, trạng từ hay động từ.
+- Phân biệt tính từ *-ed* và *-ing* (*interested / interesting*).
+- Làm câu từ loại trong khoảng 20 giây.
 
 ## Kiến thức cần nhớ
 
-Buổi 5 học **nhận ra** từ loại qua đuôi. Buổi này học **chỗ trống cần** từ loại nào.
+Buổi 5: **nhận ra** từ loại qua đuôi. Buổi này: chỗ trống **cần** từ loại nào.
 
 ### Bảng vị trí
 
-| Vị trí chỗ trống                                    | Cần                     | Ví dụ                                    |
-| --------------------------------------------------- | ----------------------- | ---------------------------------------- |
-| Sau *a / an / the*, *my / your / this*, sở hữu cách | danh từ                 | the **success** of the plan              |
-| Sau tính từ                                         | danh từ                 | a good **decision**                      |
-| Sau giới từ (*of, in, for, about…*)                 | danh từ (hoặc V-ing)    | a source of **strength**                 |
-| Sau lượng từ (*many, some, several*)                | danh từ                 | many **volunteers**                      |
-| Sau động từ thường, làm tân ngữ                     | danh từ                 | foster **innovation**                    |
-| Trước danh từ                                       | tính từ                 | a **physical** activity                  |
-| Sau *be, seem, look, feel, become, get*             | tính từ                 | She looks **happy**.                     |
-| Sau *very, so, too, quite, more, most*              | tính từ (hoặc trạng từ) | very **useful**                          |
-| Sau động từ thường (bổ nghĩa cho động từ)           | trạng từ                | travel **rapidly**, sing **beautifully** |
-| Trước tính từ khác                                  | trạng từ                | **extremely** useful                     |
-| Giữa *be / have / will* và động từ chính            | trạng từ                | will **directly** affect                 |
-| Sau chủ ngữ, cần hành động                          | động từ                 | Students **create** posters.             |
-| Sau *to, can, will, should, must*                   | động từ nguyên mẫu      | We should **simplify** it.               |
+| Cần                  | Vị trí chỗ trống                           | Ví dụ                        |
+| -------------------- | ------------------------------------------ | ---------------------------- |
+| Danh từ              | sau *a / an / the, my / this*, sở hữu cách | the **success** of the plan  |
+| Danh từ              | sau tính từ                                | a good **decision**          |
+| Danh từ              | sau lượng từ (*many, some, several*)       | many **volunteers**          |
+| Danh từ (hoặc V-ing) | sau giới từ (*of, in, for…*)               | a source of **strength**     |
+| Danh từ              | sau động từ thường, làm tân ngữ            | foster **innovation**        |
+| Tính từ              | trước danh từ                              | a **physical** activity      |
+| Tính từ              | sau *be, seem, look, feel, become, get*    | She looks **happy**.         |
+| Tính từ              | sau *very, so, too, quite*                 | very **useful**              |
+| Trạng từ             | bổ nghĩa cho động từ thường                | travel **rapidly**           |
+| Trạng từ             | trước tính từ                              | **extremely** useful         |
+| Trạng từ             | giữa *will / have / be* và động từ chính   | will **directly** affect     |
+| Động từ              | sau chủ ngữ                                | Students **create** posters. |
+| Động từ nguyên mẫu   | sau *to, can, will, should, must*          | We should **simplify** it.   |
 
-Ví dụ:
+### So sánh: tính từ và trạng từ
 
-- *The children played happily.* (Lũ trẻ chơi vui vẻ.) → *played* là động từ, cần trạng từ.
-- *The children are happy.* (Lũ trẻ vui.) → sau *are* cần tính từ.
-- *This is an extremely difficult test.* (Đây là bài thi cực kỳ khó.) → trạng từ đứng trước tính từ.
+|              | Tính từ                                   | Trạng từ                                             |
+| ------------ | ----------------------------------------- | ---------------------------------------------------- |
+| Bổ nghĩa cho | **danh từ**                               | **động từ thường**, tính từ                          |
+| Vị trí       | trước danh từ; sau *be, look, feel, seem* | sau động từ thường; trước tính từ                    |
+| Ví dụ        | *The children are happy.* (Lũ trẻ vui.)   | *The children played happily.* (Lũ trẻ chơi vui vẻ.) |
 
-### Tính từ đuôi -ed và -ing
+### So sánh: -ed và -ing
 
-| Đuôi | Dùng cho                            | Ví dụ                                              |
-| ---- | ----------------------------------- | -------------------------------------------------- |
-| -ed  | cảm xúc của **người** (bị tác động) | I am **interested** in music. (Tôi thích âm nhạc.) |
-| -ing | tính chất của **vật/việc** (gây ra) | The film is **interesting**. (Bộ phim thú vị.)     |
+|          | -ed                                                    | -ing                                         |
+| -------- | ------------------------------------------------------ | -------------------------------------------- |
+| Dùng khi | **người cảm thấy** (bị tác động)                       | **vật/việc gây ra** cảm xúc                  |
+| Dấu hiệu | chủ ngữ là người; hay đi với giới từ (*interested in*) | chủ ngữ là vật, việc                         |
+| Ví dụ    | *I am interested in music.* (Tôi thích âm nhạc.)       | *The film is interesting.* (Bộ phim thú vị.) |
+| Ví dụ    | *I am bored.* (Tôi thấy chán.)                         | *I am boring.* (Tôi là người nhàm chán.)     |
 
 Cặp hay gặp: *bored / boring, tired / tiring, excited / exciting, disappointed / disappointing, surprised / surprising, motivated / motivating*.
 
-### Danh từ ghép (danh từ đứng trước danh từ)
-
-Đôi khi trước danh từ là một **danh từ khác**, không phải tính từ: *smart home **technology***, *health care*, *water park*. Gặp phương án danh từ trước danh từ thì đọc xem có thành cụm quen thuộc không.
+Lưu ý: trước danh từ đôi khi là một **danh từ khác** (danh từ ghép): *health care, water park*. Xem buổi 7.
 
 ## Ví dụ trong đề thi
 
@@ -57,7 +59,7 @@ Cặp hay gặp: *bored / boring, tired / tiring, excited / exciting, disappoint
 >
 > A. rapidity &emsp; B. rapidly &emsp; C. rapids &emsp; D. rapid
 
-**Đáp án: B.** Trước chỗ trống là động từ *travel*, sau là dấu phẩy. Cần trạng từ bổ nghĩa cho động từ → *rapidly* (nhanh chóng).
+**Đáp án: B.** Bổ nghĩa cho động từ *travel* → trạng từ *rapidly* (nhanh chóng).
 
 ### Ví dụ 2 (Sở GD-ĐT Ninh Bình, đề thi thử TN THPT 2026, đề 10 trong bộ đề chọn lọc, câu 11)
 
@@ -65,7 +67,7 @@ Cặp hay gặp: *bored / boring, tired / tiring, excited / exciting, disappoint
 >
 > A. physically &emsp; B. physical &emsp; C. physics &emsp; D. physician
 
-**Đáp án: B.** Sau chỗ trống là danh từ *coordination* → cần tính từ. *physical* (thuộc về thể chất). Để ý các cụm cùng hàng cũng là tính từ + danh từ: *visual skills, social interaction*.
+**Đáp án: B.** Trước danh từ *coordination* → tính từ *physical* (thể chất). Các cụm cùng hàng cũng là tính từ + danh từ: *visual skills, social interaction*.
 
 ### Ví dụ 3 ([TS2026.04] Sở GD&ĐT Bắc Ninh – mã đề chẵn, câu 3)
 
@@ -73,23 +75,23 @@ Cặp hay gặp: *bored / boring, tired / tiring, excited / exciting, disappoint
 >
 > A. disappointed &emsp; B. disappoint &emsp; C. disappoints &emsp; D. disappointing
 
-**Đáp án: A.** Sau *are often* cần tính từ (loại B, C là động từ). Chủ ngữ *They* (người trẻ) là người **cảm thấy** thất vọng → đuôi *-ed*: *disappointed*.
+**Đáp án: A.** Sau *are often* cần tính từ (loại B, C). *They* là người **cảm thấy** thất vọng → *disappointed*.
 
 ## Mẹo làm bài
 
 - Nhìn **1 từ trước và 1 từ sau** chỗ trống trước khi dịch.
-- Sau chỗ trống là danh từ → gần như chắc chắn cần tính từ.
-- Trước chỗ trống là mạo từ / tính từ và sau là giới từ hoặc dấu câu → cần danh từ.
-- Trước chỗ trống là động từ thường, sau là dấu phẩy hoặc hết câu → cần trạng từ.
-- Hai tính từ *-ed / -ing*: hỏi "chủ ngữ là người cảm thấy, hay vật gây ra cảm xúc?".
+- Sau chỗ trống là danh từ → thường cần tính từ.
+- Trước là mạo từ / tính từ, sau là giới từ hoặc dấu câu → danh từ.
+- Trước là động từ thường, sau là dấu phẩy hoặc hết câu → trạng từ.
+- *-ed / -ing*: chủ ngữ là người cảm thấy hay vật gây ra?
 
 ## Lỗi hay gặp
 
 - Sai: *She sings beautiful.* Đúng: *She sings beautifully.*
-- Sai: *He looks happily.* Đúng: *He looks happy.* (*look* = trông có vẻ, đi với tính từ)
-- Sai: *I am boring in this class.* (tôi là người nhàm chán) Đúng: *I am bored in this class.*
+- Sai: *He looks happily.* Đúng: *He looks happy.*
+- Sai: *I am boring in this class.* Đúng: *I am bored in this class.*
 - Sai: *a very success plan.* Đúng: *a very successful plan.*
-- Sai: *extreme useful.* Đúng: *extremely useful* (trạng từ bổ nghĩa cho tính từ).
+- Sai: *extreme useful.* Đúng: *extremely useful.*
 
 ## Bài tập
 

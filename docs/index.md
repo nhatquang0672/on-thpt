@@ -17,24 +17,24 @@ Lộ trình 41 buổi cho học sinh mất gốc, xây dựng từ cấu trúc �
 
 ## Giai đoạn 1: Nền tảng (buổi 2–17)
 
-| Buổi | Chủ đề                                            | Bài học                       | Bài tập                       | Đáp án                                                                     |
-| ---- | ------------------------------------------------- | ----------------------------- | ----------------------------- | -------------------------------------------------------------------------- |
-| 2    | Danh từ đếm được, không đếm được; mạo từ a/an/the | [Bài học](bai-hoc/buoi-02.md) | [Bài tập](bai-tap/buoi-02.md) | [bài học](dap-an/bai-hoc/buoi-02.md), [bài tập](dap-an/bai-tap/buoi-02.md) |
-| 3    | Lượng từ                                          | [Bài học](bai-hoc/buoi-03.md) | [Bài tập](bai-tap/buoi-03.md) | [bài học](dap-an/bai-hoc/buoi-03.md), [bài tập](dap-an/bai-tap/buoi-03.md) |
-| 4    | Cụm từ chỉ lượng                                  | [Bài học](bai-hoc/buoi-04.md) | [Bài tập](bai-tap/buoi-04.md) | [bài học](dap-an/bai-hoc/buoi-04.md), [bài tập](dap-an/bai-tap/buoi-04.md) |
-| 5    | Từ loại 1, nhận diện qua hậu tố                   | [Bài học](bai-hoc/buoi-05.md) | [Bài tập](bai-tap/buoi-05.md) | [bài học](dap-an/bai-hoc/buoi-05.md), [bài tập](dap-an/bai-tap/buoi-05.md) |
-| 6    | Từ loại 2, vị trí trong câu                       | [Bài học](bai-hoc/buoi-06.md) | [Bài tập](bai-tap/buoi-06.md) | [bài học](dap-an/bai-hoc/buoi-06.md), [bài tập](dap-an/bai-tap/buoi-06.md) |
-| 7    | Trật tự từ trong cụm danh từ                      | [Bài học](bai-hoc/buoi-07.md) | [Bài tập](bai-tap/buoi-07.md) | [bài học](dap-an/bai-hoc/buoi-07.md), [bài tập](dap-an/bai-tap/buoi-07.md) |
-| 8    | Hiện tại đơn và hiện tại tiếp diễn                | [Bài học](bai-hoc/buoi-08.md) | [Bài tập](bai-tap/buoi-08.md) | [bài học](dap-an/bai-hoc/buoi-08.md), [bài tập](dap-an/bai-tap/buoi-08.md) |
-| 9    | Quá khứ đơn và hiện tại hoàn thành                | [Bài học](bai-hoc/buoi-09.md) | [Bài tập](bai-tap/buoi-09.md) | [bài học](dap-an/bai-hoc/buoi-09.md), [bài tập](dap-an/bai-tap/buoi-09.md) |
-| 10   | Tương lai; ôn tập thì                             | [Bài học](bai-hoc/buoi-10.md) | [Bài tập](bai-tap/buoi-10.md) | [bài học](dap-an/bai-hoc/buoi-10.md), [bài tập](dap-an/bai-tap/buoi-10.md) |
-| 11   | Câu bị động cơ bản                                | [Bài học](bai-hoc/buoi-11.md) | [Bài tập](bai-tap/buoi-11.md) | [bài học](dap-an/bai-hoc/buoi-11.md), [bài tập](dap-an/bai-tap/buoi-11.md) |
-| 12   | Mệnh đề quan hệ                                   | [Bài học](bai-hoc/buoi-12.md) | [Bài tập](bai-tap/buoi-12.md) | [bài học](dap-an/bai-hoc/buoi-12.md), [bài tập](dap-an/bai-tap/buoi-12.md) |
-| 13   | Rút gọn mệnh đề quan hệ                           | [Bài học](bai-hoc/buoi-13.md) | [Bài tập](bai-tap/buoi-13.md) | [bài học](dap-an/bai-hoc/buoi-13.md), [bài tập](dap-an/bai-tap/buoi-13.md) |
-| 14   | Giới từ và cụm giới từ                            | [Bài học](bai-hoc/buoi-14.md) | [Bài tập](bai-tap/buoi-14.md) | [bài học](dap-an/bai-hoc/buoi-14.md), [bài tập](dap-an/bai-tap/buoi-14.md) |
-| 15   | Danh động từ (V-ing) và động từ nguyên mẫu (to V) | [Bài học](bai-hoc/buoi-15.md) | [Bài tập](bai-tap/buoi-15.md) | [bài học](dap-an/bai-hoc/buoi-15.md), [bài tập](dap-an/bai-tap/buoi-15.md) |
-| 16   | Cụm động từ, collocation, thành ngữ               | [Bài học](bai-hoc/buoi-16.md) | [Bài tập](bai-tap/buoi-16.md) | [bài học](dap-an/bai-hoc/buoi-16.md), [bài tập](dap-an/bai-tap/buoi-16.md) |
-| 17   | So sánh; kiểm tra giữa giai đoạn                  | [Bài học](bai-hoc/buoi-17.md) | [Bài tập](bai-tap/buoi-17.md) | [bài học](dap-an/bai-hoc/buoi-17.md), [bài tập](dap-an/bai-tap/buoi-17.md) |
+| Buổi | Chủ đề                                             | Bài học                       | Bài tập                       | Đáp án                                                                     |
+| ---- | -------------------------------------------------- | ----------------------------- | ----------------------------- | -------------------------------------------------------------------------- |
+| 2    | Danh từ đếm được, không đếm được; mạo từ a/an/the  | [Bài học](bai-hoc/buoi-02.md) | [Bài tập](bai-tap/buoi-02.md) | [bài học](dap-an/bai-hoc/buoi-02.md), [bài tập](dap-an/bai-tap/buoi-02.md) |
+| 3    | Lượng từ                                           | [Bài học](bai-hoc/buoi-03.md) | [Bài tập](bai-tap/buoi-03.md) | [bài học](dap-an/bai-hoc/buoi-03.md), [bài tập](dap-an/bai-tap/buoi-03.md) |
+| 4    | Cụm từ chỉ lượng                                   | [Bài học](bai-hoc/buoi-04.md) | [Bài tập](bai-tap/buoi-04.md) | [bài học](dap-an/bai-hoc/buoi-04.md), [bài tập](dap-an/bai-tap/buoi-04.md) |
+| 5    | Từ loại 1, nhận diện qua hậu tố                    | [Bài học](bai-hoc/buoi-05.md) | [Bài tập](bai-tap/buoi-05.md) | [bài học](dap-an/bai-hoc/buoi-05.md), [bài tập](dap-an/bai-tap/buoi-05.md) |
+| 6    | Từ loại 2, vị trí trong câu                        | [Bài học](bai-hoc/buoi-06.md) | [Bài tập](bai-tap/buoi-06.md) | [bài học](dap-an/bai-hoc/buoi-06.md), [bài tập](dap-an/bai-tap/buoi-06.md) |
+| 7    | Trật tự từ trong cụm danh từ                       | [Bài học](bai-hoc/buoi-07.md) | [Bài tập](bai-tap/buoi-07.md) | [bài học](dap-an/bai-hoc/buoi-07.md), [bài tập](dap-an/bai-tap/buoi-07.md) |
+| 8    | Hiện tại đơn và hiện tại tiếp diễn                 | [Bài học](bai-hoc/buoi-08.md) | [Bài tập](bai-tap/buoi-08.md) | [bài học](dap-an/bai-hoc/buoi-08.md), [bài tập](dap-an/bai-tap/buoi-08.md) |
+| 9    | Quá khứ đơn, quá khứ tiếp diễn, quá khứ hoàn thành | [Bài học](bai-hoc/buoi-09.md) | [Bài tập](bai-tap/buoi-09.md) | [bài học](dap-an/bai-hoc/buoi-09.md), [bài tập](dap-an/bai-tap/buoi-09.md) |
+| 10   | Hiện tại hoàn thành, tương lai; ôn tập thì         | [Bài học](bai-hoc/buoi-10.md) | [Bài tập](bai-tap/buoi-10.md) | [bài học](dap-an/bai-hoc/buoi-10.md), [bài tập](dap-an/bai-tap/buoi-10.md) |
+| 11   | Câu bị động cơ bản                                 | [Bài học](bai-hoc/buoi-11.md) | [Bài tập](bai-tap/buoi-11.md) | [bài học](dap-an/bai-hoc/buoi-11.md), [bài tập](dap-an/bai-tap/buoi-11.md) |
+| 12   | Mệnh đề quan hệ                                    | [Bài học](bai-hoc/buoi-12.md) | [Bài tập](bai-tap/buoi-12.md) | [bài học](dap-an/bai-hoc/buoi-12.md), [bài tập](dap-an/bai-tap/buoi-12.md) |
+| 13   | Rút gọn mệnh đề quan hệ                            | [Bài học](bai-hoc/buoi-13.md) | [Bài tập](bai-tap/buoi-13.md) | [bài học](dap-an/bai-hoc/buoi-13.md), [bài tập](dap-an/bai-tap/buoi-13.md) |
+| 14   | Giới từ và cụm giới từ                             | [Bài học](bai-hoc/buoi-14.md) | [Bài tập](bai-tap/buoi-14.md) | [bài học](dap-an/bai-hoc/buoi-14.md), [bài tập](dap-an/bai-tap/buoi-14.md) |
+| 15   | Danh động từ (V-ing) và động từ nguyên mẫu (to V)  | [Bài học](bai-hoc/buoi-15.md) | [Bài tập](bai-tap/buoi-15.md) | [bài học](dap-an/bai-hoc/buoi-15.md), [bài tập](dap-an/bai-tap/buoi-15.md) |
+| 16   | Cụm động từ, collocation, thành ngữ                | [Bài học](bai-hoc/buoi-16.md) | [Bài tập](bai-tap/buoi-16.md) | [bài học](dap-an/bai-hoc/buoi-16.md), [bài tập](dap-an/bai-tap/buoi-16.md) |
+| 17   | So sánh; kiểm tra giữa giai đoạn                   | [Bài học](bai-hoc/buoi-17.md) | [Bài tập](bai-tap/buoi-17.md) | [bài học](dap-an/bai-hoc/buoi-17.md), [bài tập](dap-an/bai-tap/buoi-17.md) |
 
 ## Giai đoạn 2: Dạng bài ăn điểm, câu 1–17 (buổi 18–25)
 

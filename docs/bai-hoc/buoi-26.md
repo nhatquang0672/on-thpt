@@ -10,55 +10,58 @@
 
 ## Kiến thức cần nhớ
 
-### 1. Câu và mệnh đề
+### 1. Mệnh đề và động từ chính
 
-- **Mệnh đề** = một nhóm từ có **chủ ngữ + động từ chia thì**.
-- **Câu đơn** = 1 mệnh đề chính = 1 động từ chính.
-- Động từ chính phải **chia thì** và **hợp với chủ ngữ**: *She works*, *They work*, *He was*, *It can raise*.
+- **Mệnh đề** = chủ ngữ (S) + động từ **chia thì** (V).
+- Một mệnh đề chỉ có **một** V chính, hợp với S: *She works*, *They work*, *It can raise*.
+- Ví dụ: *My brother **works** in a hospital.* (Anh tôi làm ở bệnh viện.) → S = My brother, V = works.
 
-Ví dụ:
+### 2. Không phải động từ chính
 
-- *My brother **works** in a hospital.* (Anh trai tôi làm việc ở bệnh viện.) → S = My brother, V = works.
-- *Students **can borrow** books here.* (Học sinh có thể mượn sách ở đây.) → V = can borrow.
+| Dạng                  | Ví dụ                            | Vì sao                           |
+| --------------------- | -------------------------------- | -------------------------------- |
+| V-ing, to V           | *increasing*, *to be able to*    | Không chia thì                   |
+| V3 không có *be/have* | *thrown*, *written*              | Thiếu trợ động từ (*is/was/has*) |
+| Mệnh đề quan hệ       | *which can enhance…*, *who use…* | Chỉ bổ nghĩa cho danh từ         |
+| Cụm giới từ           | *in the morning*, *despite rain* | Không có động từ                 |
 
-### 2. Những thứ KHÔNG phải động từ chính
+### 3. So sánh: mệnh đề chính, mệnh đề quan hệ, cụm V-ing/V3
 
-| Dạng                | Ví dụ                            | Vì sao không phải V chính      |
-| ------------------- | -------------------------------- | ------------------------------ |
-| V-ing đứng một mình | *working*, *increasing*          | Không chia thì                 |
-| to V                | *to work*, *to be able to*       | Không chia thì                 |
-| V3 đứng một mình    | *built*, *thrown*                | Thiếu trợ động từ (is/was/has) |
-| Mệnh đề quan hệ     | *which can enhance…*, *who use…* | Chỉ bổ nghĩa cho danh từ       |
-| Cụm giới từ         | *in the morning*, *despite rain* | Không có động từ               |
+|           | Mệnh đề chính                           | Mệnh đề quan hệ (buổi 12)                            | Cụm V-ing / V3 (buổi 13)                       |
+| --------- | --------------------------------------- | ---------------------------------------------------- | ---------------------------------------------- |
+| Dùng khi  | Câu **chưa có** V chính                 | Câu đã đủ; bổ nghĩa cho danh từ                      | Câu đã đủ; bổ nghĩa, gọn hơn MĐQH              |
+| Công thức | (S +) V chia thì                        | who/which/where + V chia thì                         | V-ing (chủ động) / V3 (bị động)                |
+| Ví dụ     | *My aunt, a nurse, **works** at night.* | *The park, **which is** near my house, closes at 9.* | *Food, **left** outside the fridge, goes bad.* |
+| Nghĩa     | Dì tôi, một y tá, làm ca đêm.           | Công viên, nằm gần nhà tôi, đóng cửa lúc 9 giờ.      | Đồ ăn, bị để ngoài tủ lạnh, sẽ hỏng.           |
 
-### 3. Mệnh đề chính và mệnh đề phụ
+### 4. Mệnh đề phụ
 
-- **Mệnh đề chính:** đứng một mình được. *It rained.* (Trời mưa.)
-- **Mệnh đề phụ:** bắt đầu bằng một "từ nối", không đứng một mình được.
+| Loại      | Bắt đầu bằng                              | Ví dụ                                    |
+| --------- | ----------------------------------------- | ---------------------------------------- |
+| Quan hệ   | who, which, that, where, whose            | *the girl **who** lives next door*       |
+| Trạng ngữ | because, when, if, although, while, after | ***Because** it rained, we stayed home.* |
+| Danh từ   | that, what, whether                       | *I think **that** he is right.*          |
 
-| Loại mệnh đề phụ | Bắt đầu bằng                              | Ví dụ                                    |
-| ---------------- | ----------------------------------------- | ---------------------------------------- |
-| Quan hệ          | who, which, that, where, whose            | *the girl **who** lives next door*       |
-| Trạng ngữ        | because, when, if, although, while, after | ***Because** it rained, we stayed home.* |
-| Danh từ          | that, what, whether                       | *I think **that** he is right.*          |
+### 5. So sánh: although/because và despite/because of
 
-### 4. Quy tắc nối hai mệnh đề
+|           | *although, because* (xem buổi 18)    | *despite, because of*            |
+| --------- | ------------------------------------ | -------------------------------- |
+| Loại từ   | Liên từ                              | Giới từ                          |
+| Công thức | + S + V                              | + danh từ / V-ing                |
+| Ví dụ     | ***Although** it was cold, he swam.* | ***Despite** the cold, he swam.* |
+| Nghĩa     | Dù trời lạnh, anh ấy vẫn bơi.        | Dù trời lạnh, anh ấy vẫn bơi.    |
 
-Hai mệnh đề độc lập **không được nối bằng dấu phẩy**. Phải dùng một trong ba cách:
+### 6. Nối hai mệnh đề
 
-1. Liên từ: *It rained, **so** we stayed home.* (Trời mưa nên chúng tôi ở nhà.)
-2. Từ nối mệnh đề phụ: ***Because** it rained, we stayed home.*
-3. Tách thành hai câu: *It rained. We stayed home.*
+Không nối hai mệnh đề độc lập bằng dấu phẩy. Dùng liên từ (*It rained, **so** we stayed home.*), từ nối mệnh đề phụ (***Because** it rained, …*), hoặc tách hai câu. Sai: ~~*It rained, we stayed home.*~~
 
-Sai: ~~*It rained, we stayed home.*~~
+### 7. Ba câu hỏi khi gặp chỗ trống
 
-### 5. Quy trình 3 câu hỏi khi gặp chỗ trống
+1. **Có chủ ngữ chưa?** Chưa → cụm danh từ (*the inability to…*).
+2. **Có V chính chưa?** Chưa → V chia thì, hợp số ít/số nhiều.
+3. **Đủ S + V rồi?** → chỉ thêm phần phụ (MĐQH, V-ing/V3, mệnh đề trạng ngữ, cụm giới từ). Không thêm một mệnh đề độc lập nữa.
 
-1. **Câu đã có chủ ngữ chưa?** Chưa → chọn cụm danh từ (*the inability to…*, *hard work*).
-2. **Câu đã có động từ chính chưa?** Chưa → chọn phương án có động từ chia thì, hợp số ít/số nhiều.
-3. **Đã đủ S + V?** → chỗ trống là phần phụ: mệnh đề quan hệ, cụm rút gọn (V-ing/V3), mệnh đề trạng ngữ hoặc cụm giới từ. **Không** chọn một mệnh đề độc lập nữa.
-
-Mẹo nhận diện: chủ ngữ bị ngắt bởi dấu phẩy (*The stress response, even in the modern world, \_\_\_\_\_\_\_\_*) thì phần sau thường **thiếu động từ chính**.
+Dấu hiệu: *S, cụm chen giữa, \_\_\_\_\_\_\_\_* → thường thiếu V chính.
 
 ## Ví dụ trong đề thi
 
@@ -66,9 +69,9 @@ Mẹo nhận diện: chủ ngữ bị ngắt bởi dấu phẩy (*The stress res
 
 > The stress response, even in the modern world, (18) \_\_\_\_\_\_\_\_ during critical events such as sports activities, important meetings, or situations of actual danger.
 >
-> A. can raise levels of performance
-> B. have to greatly improve performance levels
-> C. increasing levels of performance
+> A. can raise levels of performance  
+> B. have to greatly improve performance levels  
+> C. increasing levels of performance  
 > D. which can enhance performance levels
 
 **Đáp án: A.** Câu có chủ ngữ *The stress response* nhưng chưa có động từ chính. C là V-ing, D là mệnh đề quan hệ, nên không làm động từ chính được. B sai vì chủ ngữ số ít phải dùng *has to*. Chỉ có A (*can + V nguyên mẫu*) đúng.
@@ -77,9 +80,9 @@ Mẹo nhận diện: chủ ngữ bị ngắt bởi dấu phẩy (*The stress res
 
 > Studies suggest that (20) \_\_\_\_\_\_\_\_ is associated with depression or anxiety.
 >
-> A. the inability to deal with stress
-> B. it is impossible to deal with stress
-> C. people are unable to handle stress
+> A. the inability to deal with stress  
+> B. it is impossible to deal with stress  
+> C. people are unable to handle stress  
 > D. to be able to handle stress
 
 **Đáp án: A.** Sau *that* đã có động từ *is associated*, nên chỗ trống thiếu **chủ ngữ**, tức một cụm danh từ. B, C là mệnh đề đầy đủ (thêm vào sẽ có 2 động từ chính). D là to V. A là cụm danh từ.
@@ -88,34 +91,31 @@ Mẹo nhận diện: chủ ngữ bị ngắt bởi dấu phẩy (*The stress res
 
 > Taking selfies, a cultural phenomenon, (18) \_\_\_\_\_\_\_\_ .
 >
-> A. in which the way people capture and share moments has changed
-> B. transforms the way people capture and share moments
-> C. which transforms the way people capture and share moments
+> A. in which the way people capture and share moments has changed  
+> B. transforms the way people capture and share moments  
+> C. which transforms the way people capture and share moments  
 > D. transforming the way people capture and share moments
 
 **Đáp án: B.** Chủ ngữ *Taking selfies* (số ít), bị ngắt bởi *a cultural phenomenon*. Câu thiếu động từ chính. A, C là mệnh đề quan hệ, D là V-ing. B có *transforms* chia ở hiện tại đơn, số ít.
 
 ## Mẹo làm bài
 
-- Gạch chân chủ ngữ và động từ chính của câu trước khi đọc 4 phương án.
-- Thấy chủ ngữ + dấu phẩy + cụm chen giữa + dấu phẩy + chỗ trống → gần như chắc chắn cần động từ chính chia thì.
-- Câu đã có động từ chính mà phương án cũng là một mệnh đề đầy đủ (S + V) không có từ nối → loại ngay.
-- Khi còn 2 phương án đều đúng ngữ pháp, mới đọc nghĩa và ngữ cảnh để chọn.
-- Kiểm tra số ít/số nhiều: *Small farmers choose* (không phải *has*), *The stress response has to*.
+- Gạch S và V chính trước khi đọc phương án.
+- Câu đã có V chính mà phương án là mệnh đề đầy đủ không có từ nối → loại.
+- Còn 2 phương án đúng ngữ pháp mới xét nghĩa.
 
 ## Lỗi hay gặp
 
-| Sai                                           | Đúng                                            | Lý do                                   |
-| --------------------------------------------- | ----------------------------------------------- | --------------------------------------- |
-| *My mother, a teacher, **teaching** English.* | *My mother, a teacher, **teaches** English.*    | Thiếu động từ chính chia thì            |
-| *The boy **who lives** next door.* (hết câu)  | *The boy who lives next door **is** my friend.* | Mệnh đề quan hệ chưa phải câu           |
-| *It was late, we went home.*                  | *It was late, **so** we went home.*             | Nối 2 mệnh đề phải có liên từ           |
-| ***Despite** it was cold, he swam.*           | ***Although** it was cold, he swam.*            | Despite + danh từ; although + mệnh đề   |
-| *Students **likes** music.*                   | *Students **like** music.*                      | Chủ ngữ số nhiều, động từ không thêm -s |
+| Sai                                           | Đúng                                            | Lý do                             |
+| --------------------------------------------- | ----------------------------------------------- | --------------------------------- |
+| *My mother, a teacher, **teaching** English.* | *My mother, a teacher, **teaches** English.*    | Thiếu V chính chia thì            |
+| *The boy **who lives** next door.* (hết câu)  | *The boy who lives next door **is** my friend.* | MĐQH chưa phải câu                |
+| *It was late, we went home.*                  | *It was late, **so** we went home.*             | Nối 2 mệnh đề phải có liên từ     |
+| *Students **likes** music.*                   | *Students **like** music.*                      | Chủ ngữ số nhiều, V không thêm -s |
 
 ## Bài tập
 
-Chọn đáp án đúng (A, B, C hoặc D). Tất cả các câu đều (tự soạn).
+Chọn đáp án đúng (A, B, C hoặc D). (Tự soạn.)
 
 **1.** My older brother, a doctor in Hanoi, \_\_\_\_\_\_\_\_ every weekend.  
 A. who visits us &emsp; B. visiting us &emsp; C. visits us &emsp; D. to visit us

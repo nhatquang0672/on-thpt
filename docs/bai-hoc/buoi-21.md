@@ -12,16 +12,12 @@
 
 ### 1. Nhịp làm một bài (6 phút)
 
-| Thời gian | Việc làm                                                                          |
-| --------- | --------------------------------------------------------------------------------- |
-| 0:00–0:30 | Đọc tiêu đề và đề mục. Tự hỏi: tờ rơi này **mời**, **khuyên** hay **cảnh báo**?   |
-| 0:30–1:00 | Lướt 6 câu, đánh dấu câu "quy tắc" (lượng từ, liên từ, giới từ) và câu "từ vựng". |
-| 1:00–3:30 | Làm hết câu quy tắc trước (mỗi câu dưới 30 giây).                                 |
-| 3:30–6:00 | Làm câu từ vựng: đọc cả câu, thử từng phương án.                                  |
+1. **0:00–0:30**: đọc tiêu đề, đề mục. Tờ rơi này **mời**, **khuyên** hay **cảnh báo**?
+2. **0:30–1:00**: lướt 6 câu, đánh dấu câu "quy tắc" (lượng từ, liên từ, giới từ) và câu "từ vựng".
+3. **1:00–3:30**: làm hết câu quy tắc (mỗi câu dưới 30 giây).
+4. **3:30–6:00**: câu từ vựng: đọc cả câu, thử từng phương án.
 
 ### 2. Những đáp án lặp lại nhiều nhất ở bài 11–25
-
-Xem file đáp án: các cụm dưới đây là đáp án nhiều lần. Học thuộc là có điểm.
 
 | Cụm                           | Đáp án ở bài          | Nghĩa, cách dùng                                                |
 | ----------------------------- | --------------------- | --------------------------------------------------------------- |
@@ -33,7 +29,41 @@ Xem file đáp án: các cụm dưới đây là đáp án nhiều lần. Học 
 | *develop / build skills*      | 15, 19, 20, 23, 24    | *develop the skills*, *build smarter online habits*             |
 | *Although / If*               | 23                    | *Although technology is exciting, we must use it responsibly.*  |
 
-### 3. Động từ hay gặp trong tờ rơi (nhóm "lời kêu gọi")
+### 3. So sánh: Instead of, Because of, In case of, In addition to
+
+Cả 4 đều + N / V-ing, nên phải xét **nghĩa**.
+
+| Cụm                            | Nghĩa            | Ví dụ                                                                             |
+| ------------------------------ | ---------------- | --------------------------------------------------------------------------------- |
+| **Instead of**                 | thay vì          | *Instead of scrolling, read a book.* (Thay vì lướt mạng, hãy đọc sách.)           |
+| **Because of / On account of** | vì               | *Because of the rain, we stayed in.* (Vì mưa, chúng tôi ở nhà.)                   |
+| **In case of**                 | trong trường hợp | *In case of fire, use the stairs.* (Khi có cháy, hãy đi cầu thang bộ.)            |
+| **In addition to**             | ngoài … ra       | *In addition to books, we lend games.* (Ngoài sách, chúng tôi cho mượn trò chơi.) |
+
+### 4. So sánh: If, Unless, Whether (xem buổi 18)
+
+|              | **If**                                                                         | **Unless**                                                          | **Whether … or …**                                                                     |
+| ------------ | ------------------------------------------------------------------------------ | ------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| **Nghĩa**    | nếu                                                                            | nếu không, trừ khi                                                  | dù … hay …                                                                             |
+| **Dấu hiệu** | một điều kiện                                                                  | điều kiện phủ định                                                  | có *or* phía sau                                                                       |
+| **Ví dụ**    | ***If** you feel bored, try a short book.* (Nếu thấy chán, hãy thử sách ngắn.) | *You will fail **unless** you study.* (Bạn sẽ trượt nếu không học.) | ***Whether** you like stories **or** science, …* (Dù bạn thích truyện hay khoa học, …) |
+
+### 5. So sánh: before, after, by với hạn chót
+
+| Từ         | Nghĩa           | Ví dụ                                                                                    |
+| ---------- | --------------- | ---------------------------------------------------------------------------------------- |
+| **before** | trước (ngày đó) | *Submit **before** May 11.* (Nộp trước ngày 11/5.)                                       |
+| **by**     | muộn nhất là    | *Submit **by** May 11.* (Nộp chậm nhất ngày 11/5.)                                       |
+| **after**  | sau (quá hạn)   | *Forms handed in **after** May 11 will not count.* (Phiếu nộp sau 11/5 không được tính.) |
+
+### 6. So sánh: borrow và lend
+
+|              | **borrow** (mượn)                                                  | **lend** (cho mượn)                                                           |
+| ------------ | ------------------------------------------------------------------ | ----------------------------------------------------------------------------- |
+| **Cấu trúc** | borrow sth **from** sb                                             | lend sb sth / lend sth **to** sb                                              |
+| **Ví dụ**    | *I borrow books **from** the library.* (Tôi mượn sách ở thư viện.) | *The library lends books **to** students.* (Thư viện cho học sinh mượn sách.) |
+
+### 7. Động từ hay gặp trong tờ rơi (nhóm "lời kêu gọi")
 
 | Động từ      | Nghĩa                   | Ví dụ                                                                  |
 | ------------ | ----------------------- | ---------------------------------------------------------------------- |
@@ -45,9 +75,7 @@ Xem file đáp án: các cụm dưới đây là đáp án nhiều lần. Học 
 | explore      | khám phá                | *Explore new hobbies.* (Hãy khám phá những sở thích mới.)              |
 | take up      | bắt đầu (một sở thích)  | *Take up a new sport.* (Hãy bắt đầu chơi một môn thể thao mới.)        |
 
-### 4. Mẫu ghi flashcard
-
-Mỗi từ mới một thẻ, mặt trước và mặt sau như sau:
+### 8. Mẫu ghi flashcard
 
 | Mặt trước         | Mặt sau                                                                                                |
 | ----------------- | ------------------------------------------------------------------------------------------------------ |
@@ -63,7 +91,7 @@ Ghi **cả cụm** (động từ + từ đi kèm), không ghi từ đơn lẻ.
 >
 > A. In case of &emsp; B. On account of &emsp; C. Instead of &emsp; D. Because of
 
-**Đáp án: C.** Cả 4 phương án đều + V-ing, nên phải xét nghĩa: "**Thay vì** nghĩ mãi về lỗi sai, hãy tập trung vào điều bạn làm tốt" → *Instead of*.
+**Đáp án: C.** Cả 4 đều + V-ing → xét nghĩa: "**Thay vì** nghĩ mãi về lỗi sai, hãy tập trung vào điều mình làm tốt" → *Instead of*.
 
 ### Ví dụ 2: cùng bài, câu 7
 
@@ -79,14 +107,14 @@ Ghi **cả cụm** (động từ + từ đi kèm), không ghi từ đơn lẻ.
 >
 > A. around &emsp; B. before &emsp; C. after &emsp; D. along
 
-**Đáp án: C.** Hồ sơ **muộn** (*late*) là hồ sơ nộp **sau** hạn → *after*. Đọc kỹ từ *late*: nếu không có từ này, *before* cũng có vẻ hợp.
+**Đáp án: C.** Hồ sơ **muộn** (*late*) = nộp **sau** hạn → *after*. Bỏ qua chữ *late* sẽ dễ chọn nhầm *before*.
 
 ## Mẹo làm bài
 
-- Cả 4 phương án cùng một dạng ngữ pháp (cùng + V-ing, cùng là động từ) → chuyển sang xét **nghĩa**.
-- Gạch chân từ "chìa khóa" trong câu: *late, only, instead, while*. Những từ này quyết định đáp án.
-- Không biết từ nào cả? Chọn từ **hợp chủ đề tiêu đề** và **hay đi cùng** từ bên cạnh.
-- Làm xong một bài mới chấm; không xem đáp án giữa chừng.
+1. 4 phương án cùng dạng ngữ pháp (cùng + V-ing, cùng là động từ) → xét **nghĩa**.
+2. Gạch chân từ "chìa khóa": *late, only, instead, while, or*.
+3. Không biết từ nào: chọn từ **hợp chủ đề** và **hay đi cùng** từ bên cạnh.
+4. Làm xong cả bài mới chấm.
 
 ## Lỗi hay gặp
 
@@ -130,7 +158,7 @@ Ghi **cả cụm** (động từ + từ đi kèm), không ghi từ đơn lẻ.
 
 **8.** A. before &emsp; B. after &emsp; C. on &emsp; D. by
 
-Luyện thêm: bài 11–25 trong `50 TỜ RƠI - THÔNG BÁO`, mỗi bài 6 phút, chấm bằng `ĐÁP ÁN-.docx`. Mục tiêu đúng 4/6 câu mỗi bài. Ghi mọi từ mới vào flashcard theo mẫu ở mục 4. Lưu ý: bài 12, câu 5 trong file bị lỗi (phương án A và C giống nhau), bỏ qua câu đó.
+Luyện thêm: bài 11–25 trong `50 TỜ RƠI - THÔNG BÁO`, mỗi bài 6 phút, chấm bằng `ĐÁP ÁN-.docx`. Mục tiêu đúng 4/6 câu mỗi bài. Ghi mọi từ mới vào flashcard theo mẫu ở mục 8. Lưu ý: bài 12, câu 5 trong file bị lỗi (phương án A và C giống nhau), bỏ qua câu đó.
 
 ## Đáp án
 

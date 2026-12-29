@@ -12,8 +12,6 @@
 
 ### 1. Paraphrase: cùng nghĩa, khác chữ
 
-Câu paraphrase đúng giữ nguyên **ai làm gì, mức độ, khẳng định/phủ định**. Chỉ đổi cách viết:
-
 | Cách đổi           | Câu gốc                              | Câu viết lại                        |
 | ------------------ | ------------------------------------ | ----------------------------------- |
 | Từ đồng nghĩa      | *She **began** the project.*         | *She **started** the project.*      |
@@ -21,48 +19,45 @@ Câu paraphrase đúng giữ nguyên **ai làm gì, mức độ, khẳng định
 | Đổi từ loại        | *He **decided** to leave.*           | *He **made a decision** to leave.*  |
 | Đổi cấu trúc       | *She is too young to drive.*         | *She is not old enough to drive.*   |
 
-### 2. Năm câu hỏi kiểm tra một phương án paraphrase
+Kiểm tra 5 điểm, sai **một** là loại:
 
-1. **Chủ thể** có giữ nguyên không? (người làm có bị đổi thành người khác không)
-2. **Lượng** có bị đổi không? *some* ↔ *all*, *many* ↔ *most*
-3. **Mức độ** có bị đổi không? *may/can* ↔ *will/always*
-4. **Khẳng định/phủ định** có bị đảo không? *not all* ≠ *no*
-5. Có **thêm ý mới** (nguyên nhân, kết quả, ý kiến) mà câu gốc không có không?
+1. **Chủ thể**: người làm có bị đổi không?
+2. **Lượng**: *some* ↔ *all*, *many* ↔ *most*.
+3. **Mức độ**: *may/can* ↔ *will/always*.
+4. **Phủ định**: *not all* ≠ *no*.
+5. **Thêm ý**: nguyên nhân, kết quả, ý kiến mà câu gốc không có.
 
-Chỉ cần sai **một** điểm là loại.
+Ví dụ: *Some students find maths difficult.* → *Maths is hard for some students.* (đúng); ~~*All students find maths difficult.*~~ (đổi lượng); ~~*… because of bad teachers.*~~ (thêm nguyên nhân).
 
-Ví dụ: câu gốc *Some students find maths difficult.* (Một số học sinh thấy toán khó.)
+### 2. So sánh: paraphrase, suy luận, tóm tắt
 
-- *Maths is hard for some students.* → đúng.
-- ~~*All students find maths difficult.*~~ → sai, đổi *some* thành *all*.
-- ~~*Students find maths difficult because of bad teachers.*~~ → sai, thêm nguyên nhân.
+|            | Paraphrase                | Suy luận (*can be inferred*)            | Tóm tắt (*best summarizes*)             |
+| ---------- | ------------------------- | --------------------------------------- | --------------------------------------- |
+| Đáp án     | Nói lại **đúng** một câu  | Không viết thẳng nhưng **suy ra được**  | Bao **toàn bộ** đoạn/bài                |
+| So với bài | Cùng nghĩa, khác chữ      | Đi xa hơn bài một bước, không ngược bài | Gồm mọi ý chính, không chỉ một chi tiết |
+| Bẫy        | Đổi lượng, mức độ, thêm ý | Nói quá mạnh: *fully, completely, all*  | Chỉ một chi tiết, hoặc trái ý tác giả   |
 
-### 3. Chèn câu vào đoạn văn
+### 3. Chèn câu
 
-Nhìn **đầu câu cần chèn**: nó luôn có "móc" nối với câu đứng trước.
+Nhìn **đầu câu cần chèn** để biết câu đứng ngay trước:
 
-| Dấu hiệu ở đầu câu cần chèn   | Câu đứng ngay trước phải là…            |
-| ----------------------------- | --------------------------------------- |
-| *This, These, Such, It, They* | câu có danh từ/ý mà đại từ này thay thế |
-| *However, But*                | ý ngược lại                             |
-| *Moreover, Also, In addition* | một ý cùng chiều                        |
-| *For example*                 | một nhận định chung cần minh họa        |
-| *As a result, Therefore*      | nguyên nhân                             |
+| Đầu câu cần chèn              | Câu ngay trước phải là…                   |
+| ----------------------------- | ----------------------------------------- |
+| *This, These, Such, It, They* | câu có danh từ/ý mà từ này thay (buổi 24) |
+| *However, But*                | ý ngược lại                               |
+| *Moreover, Also, In addition* | ý cùng chiều                              |
+| *For example*                 | nhận định chung                           |
+| *As a result, Therefore*      | nguyên nhân                               |
 
-Kiểm tra thêm **câu đứng ngay sau** vị trí chèn: nếu câu sau có *They/This* thay cho danh từ trong câu chèn, đó là vị trí đúng.
+Kiểm tra cả **câu ngay sau**: nếu câu sau có *They/This* thay cho danh từ trong câu chèn, đó là vị trí đúng.
 
-### 4. Câu suy luận và tóm tắt (khó nhất)
+### 4. Thứ tự làm và đoán
 
-- **Suy luận** (*can be inferred*): đáp án không viết thẳng trong bài nhưng **suy ra được** từ bài. Loại phương án ngược bài hoặc nói quá mạnh (*fully, completely, all*).
-- **Tóm tắt** (*best summarizes*): đáp án phải bao **toàn bộ** đoạn/bài, không chỉ một chi tiết, và không trái ý tác giả.
-
-### 5. Chiến thuật thời gian
-
-1. Làm các câu dễ trước: từ quy chiếu, từ vựng, chi tiết (buổi 29–30).
-2. Paraphrase và chèn câu làm tiếp theo.
-3. Suy luận và tóm tắt làm **sau cùng**.
-4. Hết giờ: **tô đáp án cho mọi câu**. Đề không trừ điểm câu sai, bỏ trống là mất chắc 0,25 điểm.
-5. Khi phải đoán: loại phương án có từ cực đoan và phương án ngược ý chính, chọn phương án có từ khóa chủ đề của bài.
+1. Câu dễ trước: quy chiếu, từ vựng, chi tiết (buổi 29–30).
+2. Paraphrase, chèn câu.
+3. Suy luận, tóm tắt **sau cùng**.
+4. Hết giờ: **tô mọi câu**. Không trừ điểm câu sai; bỏ trống là mất chắc 0,25 điểm.
+5. Phải đoán: loại phương án cực đoan và ngược ý chính, chọn phương án có từ khóa chủ đề.
 
 ## Ví dụ trong đề thi
 
@@ -70,12 +65,12 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 
 ### Ví dụ 1: câu 23 (paraphrase)
 
-> Which of the following best paraphrases the underlined sentence in paragraph 1?
+> Which of the following best paraphrases the underlined sentence in paragraph 1?  
 > *They often merge cultural values and combine them in daily life.*
 >
-> A. Different cultural values are often fused by them and reflected in their daily practices.
-> B. The trend of combining cultures and applying them to daily life is encouraged by them.
-> C. Integrating different cultures into their daily lives enables them to adapt more easily.
+> A. Different cultural values are often fused by them and reflected in their daily practices.  
+> B. The trend of combining cultures and applying them to daily life is encouraged by them.  
+> C. Integrating different cultures into their daily lives enables them to adapt more easily.  
 > D. They often combine cultural traditions and live by them according to circumstances.
 
 **Đáp án: A.** A chuyển sang bị động (*are fused by them*), *merge* = *fuse*, *daily life* = *daily practices*: giữ nguyên nghĩa. B thêm ý "khuyến khích xu hướng". C thêm kết quả "thích nghi dễ hơn". D thêm *according to circumstances* (tùy hoàn cảnh).
@@ -84,7 +79,7 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 
 > [I] Violent online content is now "unavoidable" for children in the UK. [II] Research from the media watchdog has found that many kids are first exposed to it when they are still in primary school. [III] They included videos of local school and street fights shared in group chats, as well as extreme graphic violence with gang-related content. [IV]
 >
-> Where in paragraph 1 does the following sentence best fit?
+> Where in paragraph 1 does the following sentence best fit?  
 > *Every British child interviewed for the Ofcom study had watched violent materials on the internet.*
 >
 > A. [I] &emsp; B. [IV] &emsp; C. [II] &emsp; D. [III]
@@ -95,30 +90,26 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 
 > Which of the following best summarizes the passage?
 >
-> A. Children in the UK are actively seeking out violent content online and find it entertaining.
-> B. Research reveals widespread exposure to violent content among UK children, leading to calls for stronger responsibility from tech firms.
-> C. The NSPCC believes that children are overreacting to online violence and that tech platforms are doing enough to protect them.
+> A. Children in the UK are actively seeking out violent content online and find it entertaining.  
+> B. Research reveals widespread exposure to violent content among UK children, leading to calls for stronger responsibility from tech firms.  
+> C. The NSPCC believes that children are overreacting to online violence and that tech platforms are doing enough to protect them.  
 > D. The Online Safety Act has had no impact on the availability of harmful content for children in the UK.
 
 **Đáp án: B.** Bài nói hai ý: (1) nghiên cứu cho thấy trẻ em Anh tiếp xúc nhiều với nội dung bạo lực, (2) yêu cầu các công ty công nghệ phải có trách nhiệm hơn. B có cả hai. A sai (trẻ *không* chủ động tìm), C ngược ý NSPCC, D không có trong bài.
 
 ## Mẹo làm bài
 
-- Paraphrase: so từng phương án với 5 câu hỏi kiểm tra; sai một điểm là loại.
-- Phương án dài, nhiều chữ giống câu gốc chưa chắc đúng: hay bị thêm ý hoặc đổi chủ thể.
-- Chèn câu: gạch chân đại từ/từ nối ở đầu câu cần chèn, rồi tìm "người được thay thế" ở câu trước.
-- Đọc kỹ phương án chèn câu: thứ tự A, B, C, D thường bị xáo trộn ([I], [IV], [II], [III]).
-- Tóm tắt: chọn phương án có từ khóa **chủ đề** của cả bài, không chọn phương án chỉ nói một chi tiết.
+- Phương án có nhiều chữ giống câu gốc chưa chắc đúng: hay bị thêm ý hoặc đổi chủ thể.
+- Chèn câu: thứ tự A, B, C, D thường bị xáo ([I], [IV], [II], [III]); đọc kỹ.
+- Tóm tắt: chọn phương án có từ khóa **chủ đề** của cả bài.
 
 ## Lỗi hay gặp
 
-| Sai                                                 | Đúng                                         |
-| --------------------------------------------------- | -------------------------------------------- |
-| Chọn câu paraphrase có nhiều chữ giống câu gốc nhất | Chọn câu giữ đúng nghĩa, dù dùng chữ khác    |
-| Bỏ qua chữ nhỏ *some/all*, *may/will*               | Kiểm tra lượng và mức độ trước               |
-| Chèn câu chỉ dựa vào câu trước                      | Kiểm tra cả câu sau vị trí chèn              |
-| Mất 5 phút cho một câu suy luận                     | Làm sau cùng; quá 2 phút thì đoán và đi tiếp |
-| Bỏ trống câu khó                                    | Luôn tô đáp án, không bị trừ điểm            |
+| Sai                                                 | Đúng                                       |
+| --------------------------------------------------- | ------------------------------------------ |
+| Chọn câu paraphrase có nhiều chữ giống câu gốc nhất | Chọn câu giữ đúng nghĩa, dù dùng chữ khác  |
+| Chèn câu chỉ dựa vào câu trước                      | Kiểm tra cả câu sau vị trí chèn            |
+| Mất 5 phút cho một câu suy luận                     | Làm sau cùng; quá 2 phút thì đoán, đi tiếp |
 
 ## Bài tập
 

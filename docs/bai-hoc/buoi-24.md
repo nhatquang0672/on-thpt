@@ -10,48 +10,43 @@
 
 ## Kiến thức cần nhớ
 
-### 1. Bố cục một đoạn văn trong đề
+### 1. Bố cục đoạn văn
 
-| Vị trí  | Vai trò                         | Dấu hiệu                                                                   |
-| ------- | ------------------------------- | -------------------------------------------------------------------------- |
-| Câu 1   | Câu chủ đề: nói chung về vấn đề | Danh từ đầy đủ, **không** có *this, they, also, however* ở đầu             |
-| Câu 2–4 | Giải thích, ví dụ, kết quả      | *For example, This + N, Moreover, However, As a result*                    |
-| Câu 5   | Kết luận, mở rộng               | *Overall, In short, Building on this…*, hoặc câu nói rộng ra cho cả xã hội |
+| Vị trí  | Vai trò                    | Dấu hiệu                                                       |
+| ------- | -------------------------- | -------------------------------------------------------------- |
+| Câu 1   | Câu chủ đề: nói chung      | Danh từ đầy đủ; **không** mở bằng *This, They, Also, However*  |
+| Câu 2–4 | Giải thích, ví dụ, kết quả | *For example, This + N, Moreover, However, As a result*        |
+| Câu 5   | Kết luận, mở rộng          | *Overall, In short, Building on this…*, hoặc ý rộng cho xã hội |
 
-Ví dụ câu chủ đề: *A green lifestyle begins with awareness of how personal habits affect the environment.* (Lối sống xanh bắt đầu từ nhận thức về việc thói quen cá nhân ảnh hưởng tới môi trường như thế nào.)
+Ví dụ câu chủ đề: *A green lifestyle begins with awareness of how personal habits affect the environment.* (Lối sống xanh bắt đầu từ nhận thức về ảnh hưởng của thói quen cá nhân tới môi trường.)
 
 ### 2. Từ nối cho biết vị trí câu
 
-| Nhóm       | Từ nối                                      | Câu đó…                                         |
-| ---------- | ------------------------------------------- | ----------------------------------------------- |
-| Thứ tự     | *First, Then, Next, Finally*                | xếp đúng thứ tự 1 → 2 → 3 → cuối                |
-| Thêm ý     | *Moreover, In addition, Also, Furthermore*  | đứng sau một câu cùng chiều                     |
-| Tương phản | *However, Despite this, On the other hand*  | đứng sau câu có ý ngược lại                     |
-| Kết quả    | *As a result, Therefore, Consequently*      | đứng sau câu nêu nguyên nhân                    |
-| Ví dụ      | *For example, For instance, such as*        | đứng sau câu nêu ý chung                        |
-| Kết luận   | *Overall, In short, In conclusion*          | thường là câu cuối                              |
-| Thời gian  | *Over the last few years, Gradually, Today* | *Over the last…* hay mở đầu; *Gradually* ở giữa |
+| Nhóm       | Từ nối                                     | Câu đó đứng…                 |
+| ---------- | ------------------------------------------ | ---------------------------- |
+| Thứ tự     | *First, Then, Next, Finally*               | theo thứ tự 1 → 2 → 3 → cuối |
+| Thêm ý     | *Moreover, In addition, Also, Furthermore* | sau câu cùng chiều           |
+| Tương phản | *However, Despite this, On the other hand* | sau câu có ý ngược lại       |
+| Kết quả    | *As a result, Therefore, Consequently*     | sau câu nêu nguyên nhân      |
+| Ví dụ      | *For example, For instance*                | sau câu nêu ý chung          |
+| Kết luận   | *Overall, In short, In conclusion*         | cuối đoạn                    |
+| Thời gian  | *Over the last few years* / *Gradually*    | hay mở đầu / ở giữa          |
 
-Ví dụ: *Many teenagers sleep too little. **As a result**, they feel tired at school.* (Nhiều thiếu niên ngủ quá ít. Kết quả là chúng thấy mệt ở trường.)
+### 3. So sánh: it, they, this, these
 
-### 3. Đại từ và từ thay thế: "nhìn ngược về trước"
+| Từ                  | Thay cho                              | Ví dụ                                                            |
+| ------------------- | ------------------------------------- | ---------------------------------------------------------------- |
+| *it, its*           | 1 danh từ số ít                       | *The city is big. **Its** streets are busy.*                     |
+| *they, them, their* | danh từ số nhiều                      | *My parents work hard. **They** are teachers.*                   |
+| *this (+ N)*        | danh từ số ít **hoặc cả ý câu trước** | *… awareness …* → ***This awareness** leads to …*                |
+| *these + N*         | danh từ số nhiều, một nhóm vấn đề     | *air pollution, a lack of green spaces* → ***these challenges*** |
 
-| Từ trong câu                     | Phải đứng sau câu có…                             |
-| -------------------------------- | ------------------------------------------------- |
-| *This/These + N*                 | danh từ hoặc ý đó: *awareness* → *This awareness* |
-| *they, them, their*              | danh từ số nhiều: *plastic bags* → *they*         |
-| *it, its*                        | danh từ số ít                                     |
-| *these challenges, this problem* | câu kể ra vấn đề, khó khăn                        |
-| *such + N*                       | câu đã nêu ví dụ cụ thể                           |
+Quy tắc: câu có các từ này **luôn đứng sau** câu chứa thứ nó thay. *such + N* (*such pressures*) cũng vậy.
 
-Ví dụ: *Plastic bags take years to break down. During this time, **they** pollute the sea.* (Túi nhựa mất nhiều năm mới phân hủy. Trong thời gian đó, chúng làm ô nhiễm biển.)
+### 4. Chuỗi ý: cuối câu trước = đầu câu sau
 
-### 4. Mẹo "chuỗi ý": cuối câu trước = đầu câu sau
-
-Ý mới ở **cuối** một câu thường được nhắc lại ở **đầu** câu kế tiếp:
-
-- *… leads to practical changes, such as **reducing energy use** at home.* → ***Lower electricity consumption** encourages …*
-- *… encourages the adoption of **renewable sources** like solar panels.* → ***Using clean energy** reduces …*
+- *… such as **reducing energy use** at home.* → ***Lower electricity consumption** encourages …*
+- *… the adoption of **renewable sources** like solar panels.* → ***Using clean energy** reduces …*
 
 ## Ví dụ trong đề thi
 
@@ -102,19 +97,17 @@ Ví dụ: *Plastic bags take years to break down. During this time, **they** pol
 
 ## Mẹo làm bài
 
-- Bước 1: gạch chân từ đầu tiên của mỗi câu (*This, However, As a result, In addition…*). Câu nào không có những từ đó là ứng viên câu 1.
-- Bước 2: nhìn 4 phương án. Nếu tất cả cùng câu 1 (như ví dụ 2) thì bỏ qua bước tìm câu 1.
-- Bước 3: nối một cặp chắc chắn, ví dụ *awareness* → *This awareness*. Loại phương án không có cặp đó.
-- Không cần hiểu hết từ: chỉ cần nhìn từ nối, đại từ và từ được lặp lại.
+1. Gạch từ đầu mỗi câu (*This, However, As a result…*). Câu không có những từ này là ứng viên câu 1. Nếu 4 phương án cùng câu 1 thì bỏ qua bước này.
+2. Nối một cặp chắc chắn (*awareness* → *This awareness*), loại phương án không có cặp đó.
+3. Không cần hiểu hết: nhìn từ nối, đại từ, từ lặp lại.
 
 ## Lỗi hay gặp
 
-| Sai                                                         | Đúng                                   |
-| ----------------------------------------------------------- | -------------------------------------- |
-| Chọn câu có *This …* hoặc *These …* làm câu 1               | Câu 1 không nhắc lại thứ gì ở trước    |
-| Đặt câu *For example* ngay đầu đoạn                         | *For example* đứng sau câu nêu ý chung |
-| Đặt *As a result* trước câu nêu nguyên nhân                 | Nguyên nhân trước, *As a result* sau   |
-| Đặt câu có *Overall* hoặc *Building on this success* ở giữa | Những câu này thường là câu cuối       |
+| Sai                                                | Đúng                                                     |
+| -------------------------------------------------- | -------------------------------------------------------- |
+| Chọn câu *This …/These …* làm câu 1                | Câu 1 không nhắc lại thứ gì ở trước                      |
+| Đặt *For example*, *As a result* trước ý mà nó nối | Ý chung/nguyên nhân trước, *For example/As a result* sau |
+| Đặt *Overall*, *Building on this success* ở giữa   | Những câu này thường là câu cuối                         |
 
 ## Bài tập
 

@@ -1,14 +1,14 @@
-# Đáp án: Buổi 10: Tương lai; ôn tập thì
+# Đáp án: Buổi 10: Hiện tại hoàn thành, tương lai; ôn tập thì
 
 Đáp án cho phần Bài tập trong bài học: [buoi-10.md](../../bai-hoc/buoi-10.md).
 
-1. **A**: mây đen là dấu hiệu trước mắt → *be going to*.
-2. **B**: quyết định ngay lúc nói → *will*.
-3. **C**: đã mua vé, là kế hoạch có sẵn → *be going to*.
-4. **B**: *since 2019* → hiện tại hoàn thành, chủ ngữ số ít → *has lived*.
-5. **C**: *yesterday* → quá khứ đơn.
-6. **A**: sự thật hiển nhiên → hiện tại đơn.
-7. **B**: *Be quiet!* cho thấy việc đang xảy ra → hiện tại tiếp diễn.
-8. **B**: sau *when* dùng hiện tại đơn dù nói về tương lai.
-9. **C**: *I think… in the future* → dự đoán → *will*.
-10. **C**: *next month* → tương lai; các phương án khác là quá khứ hoặc hoàn thành.
+1. **C**: *since 2020* → hiện tại hoàn thành, *she* → *has lived*.
+2. **B**: *ever* (kinh nghiệm) → *Have you ever been*.
+3. **B**: *yet* ở câu phủ định → *hasn't finished*.
+4. **A**: *two years ago* → *met*; *since then* → *have been*.
+5. **C**: *have just* + V3 → *eaten*.
+6. **A**: mây đen là dấu hiệu trước mắt → *be going to*.
+7. **B**: quyết định ngay lúc nói → *will*.
+8. **C**: đã mua vé, kế hoạch có sẵn → *be going to*.
+9. **B**: sau *when* dùng hiện tại đơn dù nói về tương lai.
+10. **B**: *By the time* + V2 → vế chính *had + V3*.

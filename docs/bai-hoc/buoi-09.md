@@ -1,33 +1,43 @@
-# Buổi 9: Quá khứ đơn và hiện tại hoàn thành
+# Buổi 9: Quá khứ đơn, quá khứ tiếp diễn, quá khứ hoàn thành
 
 [← Outline](../outline-buoi-hoc.md)
 
 ## Mục tiêu
 
-- Chia đúng quá khứ đơn, kể cả 20 động từ bất quy tắc hay gặp.
-- Dùng đúng hiện tại hoàn thành với *for, since, already, yet, just, up to now*.
-- Phân biệt hai thì qua dấu hiệu thời gian trong câu.
+- Chia đúng ba thì quá khứ, thuộc 20 động từ bất quy tắc hay gặp (V2, V3).
+- Phân biệt quá khứ đơn với quá khứ tiếp diễn (*when, while*, việc bị xen vào).
+- Phân biệt quá khứ đơn với quá khứ hoàn thành (*before, after, by the time*).
 
 ## Kiến thức cần nhớ
 
+### Ba thì quá khứ trên một trục thời gian
+
+```text
+--- had + V3 --------- was/were + V-ing --------- V2 ---------> bây giờ
+    (xảy ra trước)     (đang diễn ra)             (xen vào / xảy ra sau)
+```
+
+| Thì                | Công thức              | Dùng khi                                          | Ví dụ                                                                 |
+| ------------------ | ---------------------- | ------------------------------------------------- | --------------------------------------------------------------------- |
+| Quá khứ đơn        | S + V2 / V-ed          | Việc đã xong ở thời điểm xác định                 | *I **watched** a film last night.* (Tối qua tôi xem phim.)            |
+| Quá khứ tiếp diễn  | S + was / were + V-ing | Việc **đang** diễn ra tại một lúc trong quá khứ   | *At 8 p.m. I **was watching** a film.* (Lúc 8 giờ tôi đang xem phim.) |
+| Quá khứ hoàn thành | S + had + V3           | Việc xảy ra **trước** một việc khác trong quá khứ | *The film **had started** when I came.* (Tôi đến thì phim đã chiếu.)  |
+
 ### Quá khứ đơn
 
-Dùng cho: việc đã xảy ra và **kết thúc** ở một thời điểm trong quá khứ.
+| Dạng       | Động từ thường             | Động từ *be*                                        |
+| ---------- | -------------------------- | --------------------------------------------------- |
+| Khẳng định | She **visited** Hue.       | I / he / she / it **was**; you / we / they **were** |
+| Phủ định   | She **didn't visit** Hue.  | He **wasn't** at home.                              |
+| Nghi vấn   | **Did** she **visit** Hue? | **Were** you tired?                                 |
 
-| Dạng       | Động từ thường                        | Động từ *be*                                        |
-| ---------- | ------------------------------------- | --------------------------------------------------- |
-| Khẳng định | She **visited** Hue. I **went** home. | I / he / she / it **was**; you / we / they **were** |
-| Phủ định   | She **didn't visit** Hue.             | He **wasn't** at home.                              |
-| Nghi vấn   | **Did** she **visit** Hue?            | **Were** you tired?                                 |
-
-- *I watched a film last night.* (Tối qua tôi xem một bộ phim.)
-- *We didn't go out yesterday.* (Hôm qua chúng tôi không ra ngoài.) → sau *didn't* dùng nguyên mẫu.
-
-Thêm *-ed*: *work → worked*, *live → lived* (chỉ thêm *-d*), *study → studied*, *stop → stopped*.
+- Sau *did / didn't*: động từ nguyên mẫu.
+- Thêm *-ed*: *work → worked*, *live → lived*, *study → studied*, *stop → stopped*.
+- Dấu hiệu: *yesterday, last week, two days ago, in 2020, when I was a child*.
 
 ### 20 động từ bất quy tắc hay gặp
 
-Học 10 từ mỗi buổi. Cột 3 (V3) dùng cho hiện tại hoàn thành và câu bị động.
+Học 10 từ mỗi buổi. V3 dùng cho thì hoàn thành và câu bị động.
 
 | Nguyên mẫu | Quá khứ (V2) | V3           | Nghĩa          |
 | ---------- | ------------ | ------------ | -------------- |
@@ -52,85 +62,82 @@ Học 10 từ mỗi buổi. Cột 3 (V3) dùng cho hiện tại hoàn thành và
 | begin      | began        | begun        | bắt đầu        |
 | grow       | grew         | grown        | lớn lên, trồng |
 
-### Hiện tại hoàn thành
+### Quá khứ tiếp diễn
 
-Công thức: **S + have / has + V3**.
+- Công thức: **I / he / she / it + was + V-ing**; **you / we / they + were + V-ing**.
+- Phủ định: *wasn't / weren't + V-ing*. Nghi vấn: ***Were** you **sleeping**?*
+- Dấu hiệu: *at 8 p.m. yesterday, at this time last week, while*.
 
-Dùng cho:
+### So sánh: quá khứ đơn và quá khứ tiếp diễn
 
-- Việc bắt đầu trong quá khứ và **còn kéo dài đến bây giờ**: *I have lived here for five years.* (Tôi đã sống ở đây được năm năm, giờ vẫn sống.)
-- Việc đã xảy ra, **không nói rõ lúc nào**, kết quả còn đến hiện tại: *She has lost her key.* (Cô ấy làm mất chìa khóa, giờ vẫn chưa có.)
-- Kinh nghiệm: *Have you ever been to Da Nang?* (Bạn đã bao giờ đến Đà Nẵng chưa?)
+|           | Quá khứ đơn                                                                      | Quá khứ tiếp diễn                                                                        |
+| --------- | -------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Dùng khi  | Việc ngắn, đã xong; việc **xen vào**                                             | Việc dài, **đang** diễn ra thì bị xen vào                                                |
+| Công thức | S + V2 / V-ed                                                                    | S + was / were + V-ing                                                                   |
+| Dấu hiệu  | *yesterday, ago, last…*; ***when*** + việc ngắn                                  | *at 8 p.m. yesterday*; ***while*** + việc dài                                            |
+| Ví dụ     | *The phone **rang**.* (Điện thoại reo.)                                          | *I **was sleeping**.* (Tôi đang ngủ.)                                                    |
+| Ghép lại  | *I was sleeping **when** the phone **rang**.* (Tôi đang ngủ thì điện thoại reo.) | ***While** she **was cooking**, the lights went out.* (Lúc cô ấy đang nấu thì mất điện.) |
 
-| Dạng       | Ví dụ                                        |
-| ---------- | -------------------------------------------- |
-| Khẳng định | They **have finished**. He **has finished**. |
-| Phủ định   | I **haven't finished** yet.                  |
-| Nghi vấn   | **Has** she **finished**?                    |
+Hai việc dài song song: dùng tiếp diễn cả hai: *I **was reading** while he **was watching** TV.*
 
-### for và since
+### Quá khứ hoàn thành
 
-| Từ    | + gì                      | Ví dụ                                      |
-| ----- | ------------------------- | ------------------------------------------ |
-| for   | **khoảng** thời gian      | for two years, for a long time, for 3 days |
-| since | **mốc** thời gian bắt đầu | since 2020, since Monday, since its launch |
+- Công thức: **S + had + V3** (mọi chủ ngữ đều dùng *had*).
+- Phủ định: *hadn't + V3*. Nghi vấn: ***Had** you **finished**?*
+- Dấu hiệu: *before, after, by the time, by + mốc quá khứ (by 2010), already / never … before*.
 
-*She has worked here since 2022.* (Cô ấy làm ở đây từ năm 2022.)
+### So sánh: quá khứ đơn và quá khứ hoàn thành
 
-### Phân biệt hai thì qua dấu hiệu
+|           | Quá khứ hoàn thành (việc **trước**)                               | Quá khứ đơn (việc **sau**)               |
+| --------- | ----------------------------------------------------------------- | ---------------------------------------- |
+| Công thức | S + had + V3                                                      | S + V2 / V-ed                            |
+| Dấu hiệu  | vế sau *after*; vế chính khi có *by the time*; *by + mốc quá khứ* | vế sau *before, when, by the time*       |
+| Ví dụ     | *The train **had left**…* (Tàu đã chạy rồi…)                      | *…when I **got** there.* (…khi tôi đến.) |
 
-| Quá khứ đơn                               | Hiện tại hoàn thành                                  |
-| ----------------------------------------- | ---------------------------------------------------- |
-| yesterday, last week / month / year       | for, since                                           |
-| ... ago (two days ago)                    | already, yet, just, ever, never                      |
-| in 2020, on Wednesday, when I was a child | so far, up to now, until now, recently               |
-| Thời điểm cụ thể, đã kết thúc             | Không có thời điểm cụ thể, hoặc kéo dài đến hiện tại |
+| Cấu trúc                             | Ví dụ                                                                                              |
+| ------------------------------------ | -------------------------------------------------------------------------------------------------- |
+| S + had V3 + **before** + S + V2     | *She **had finished** her homework before she **went** out.* (Cô ấy làm xong bài rồi mới đi chơi.) |
+| **After** + S + had V3, S + V2       | *After he **had eaten**, he **went** to bed.* (Ăn xong anh ấy đi ngủ.)                             |
+| **By the time** + S + V2, S + had V3 | *By the time we **arrived**, the film **had started**.* (Lúc chúng tôi đến thì phim đã bắt đầu.)   |
+| **By** + mốc quá khứ, S + had V3     | *By 2020, they **had built** the bridge.* (Đến năm 2020 họ đã xây xong cầu.)                       |
 
-- *I met him two years ago.* (Tôi gặp anh ấy hai năm trước.) → quá khứ đơn.
-- *I have known him for two years.* (Tôi quen anh ấy được hai năm.) → hiện tại hoàn thành.
+Với *before / after*, dùng quá khứ đơn cho cả hai vế cũng đúng (thứ tự đã rõ). Với *by the time*, vế chính phải là *had + V3*.
 
-Vị trí: *already, just, ever, never* đứng giữa *have* và V3; *yet* đứng cuối câu phủ định, câu hỏi.
+### So sánh: when + ba thì quá khứ
+
+| Câu                                    | Nghĩa                                       |
+| -------------------------------------- | ------------------------------------------- |
+| *When he arrived, we **ate**.*         | Anh ấy đến rồi chúng tôi mới ăn (nối tiếp). |
+| *When he arrived, we **were eating**.* | Anh ấy đến lúc chúng tôi đang ăn.           |
+| *When he arrived, we **had eaten**.*   | Anh ấy đến thì chúng tôi đã ăn xong.        |
 
 ## Ví dụ trong đề thi
 
-### Ví dụ 1 (Liên trường THPT Hải Phòng, đề thi thử TN THPT 2026 lần 1, câu 5)
+Đề thi thử hầu như không hỏi thẳng quá khứ tiếp diễn và quá khứ hoàn thành; *had + V3* thường là phương án nhiễu (xem Phần C bài tập).
 
-> Since its launch, SmartMove (5) \_\_\_\_\_\_\_\_ excellent reviews for comfort, safety, and design.
->
-> A. has received &emsp; B. did receive &emsp; C. received &emsp; D. had received
-
-**Đáp án: A.** *Since its launch* (kể từ khi ra mắt) là dấu hiệu hiện tại hoàn thành; chủ ngữ *SmartMove* số ít → *has received*.
-
-### Ví dụ 2 (Sở GD-ĐT Bắc Ninh, đề thi thử TN THPT 2026, câu 6)
-
-> Up to now, all the preparations (6) \_\_\_\_\_\_\_\_ !
->
-> A. will be made &emsp; B. have been made &emsp; C. were being made &emsp; D. were made
-
-**Đáp án: B.** *Up to now* (cho đến bây giờ) → hiện tại hoàn thành. *preparations* (sự chuẩn bị) không tự làm được, nên dùng dạng bị động *have been made* (đã được làm xong). Bị động sẽ học kỹ ở buổi 11.
-
-### Ví dụ 3 (Sở GD-ĐT Hưng Yên, đề KSCL cuối HK1 năm 2026, mã đề 1109, câu 25)
+### Ví dụ 1 (Sở GD-ĐT Hưng Yên, đề KSCL cuối HK1 năm 2026, mã đề 1109, câu 25)
 
 > The announcement (25) \_\_\_\_\_\_\_\_ on Wednesday during the UN cultural body's assembly in Delhi.
 >
 > A. made &emsp; B. making &emsp; C. is making &emsp; D. was made
 
-**Đáp án: D.** *on Wednesday* là thời điểm cụ thể đã qua → quá khứ đơn. Thông báo "được đưa ra" nên dùng bị động quá khứ *was made*.
+**Đáp án: D.** *on Wednesday* là thời điểm đã qua → quá khứ đơn. Thông báo "được đưa ra" → bị động *was made* (buổi 11).
 
 ## Mẹo làm bài
 
-- Tìm dấu hiệu thời gian trước: *since, for, up to now, so far* → *have/has + V3*; *ago, last, yesterday, in + năm đã qua* → V2.
-- Có *have / has* trong phương án → kiểm tra chủ ngữ: số ít dùng *has*, số nhiều dùng *have*.
-- Sau *did, didn't* luôn là động từ nguyên mẫu: loại phương án *did received*.
-- Chủ ngữ là vật không tự làm được (*preparations, the announcement*) → nghĩ đến dạng bị động *been / was + V3*.
+- *yesterday, ago, last, in + năm đã qua* → V2.
+- *at + giờ + yesterday*, *while* → *was / were + V-ing*.
+- *by the time, by + năm đã qua*, việc xảy ra trước việc khác → *had + V3*.
+- Câu có *when*: việc ngắn xen vào → V2; việc đang diễn ra → *was / were + V-ing*.
+- Không có mốc quá khứ thứ hai thì không chọn *had + V3*.
 
 ## Lỗi hay gặp
 
-- Sai: *I have seen him yesterday.* Đúng: *I **saw** him yesterday.* (*yesterday* → quá khứ đơn)
-- Sai: *She lives here since 2020.* Đúng: *She **has lived** here since 2020.*
-- Sai: *for 2020, since three years.* Đúng: *since 2020, for three years.*
 - Sai: *Did you went there?* Đúng: *Did you **go** there?*
-- Sai: *I have went.* Đúng: *I have **gone**.* (dùng V3, không dùng V2)
+- Sai: *I was watch TV.* Đúng: *I was **watching** TV.*
+- Sai: *They was playing.* Đúng: *They **were** playing.*
+- Sai: *While I walked home, it started to rain.* Đúng: *While I **was walking** home, it started to rain.*
+- Sai: *By the time we arrived, the film started.* Đúng: *By the time we arrived, the film **had started**.*
 
 ## Bài tập
 
@@ -139,32 +146,32 @@ Tất cả câu dưới đây là tự soạn.
 **1.** I \_\_\_\_\_\_\_\_ my grandparents last weekend.  
 A. visit &emsp; B. visited &emsp; C. have visited &emsp; D. am visiting
 
-**2.** She \_\_\_\_\_\_\_\_ in this city since 2020.  
-A. lived &emsp; B. lives &emsp; C. has lived &emsp; D. is living
+**2.** At 8 p.m. yesterday, I \_\_\_\_\_\_\_\_ TV.  
+A. watched &emsp; B. was watching &emsp; C. had watched &emsp; D. watch
 
-**3.** We \_\_\_\_\_\_\_\_ English for five years, and we still study it now.  
-A. have learned &emsp; B. learned &emsp; C. learn &emsp; D. are learning
+**3.** She \_\_\_\_\_\_\_\_ a shower when the phone rang.  
+A. had &emsp; B. was having &emsp; C. has &emsp; D. is having
 
-**4.** \_\_\_\_\_\_\_\_ you ever \_\_\_\_\_\_\_\_ to Da Nang?  
-A. Did / go &emsp; B. Have / been &emsp; C. Have / went &emsp; D. Do / go
+**4.** While we \_\_\_\_\_\_\_\_ football, it started to rain.  
+A. played &emsp; B. were playing &emsp; C. had played &emsp; D. are playing
 
-**5.** He \_\_\_\_\_\_\_\_ his homework yet.  
-A. didn't finish &emsp; B. hasn't finished &emsp; C. doesn't finish &emsp; D. not finished
+**5.** When I got to the station, the train \_\_\_\_\_\_\_\_, so I had to wait for the next one.  
+A. left &emsp; B. was leaving &emsp; C. had left &emsp; D. has left
 
-**6.** They \_\_\_\_\_\_\_\_ a new house two years ago.  
+**6.** By the time we arrived, the film \_\_\_\_\_\_\_\_.  
+A. started &emsp; B. has started &emsp; C. had started &emsp; D. was starting
+
+**7.** They \_\_\_\_\_\_\_\_ a new house two years ago.  
 A. have bought &emsp; B. buy &emsp; C. bought &emsp; D. has bought
 
-**7.** I have just \_\_\_\_\_\_\_\_ lunch, so I'm not hungry.  
-A. eat &emsp; B. ate &emsp; C. eaten &emsp; D. eating
+**8.** After she \_\_\_\_\_\_\_\_ her homework, she went out.  
+A. had finished &emsp; B. has finished &emsp; C. finishes &emsp; D. was finishing
 
-**8.** When \_\_\_\_\_\_\_\_ you start learning English? – In 2019.  
+**9.** When \_\_\_\_\_\_\_\_ you start learning English? – In 2019.  
 A. have &emsp; B. did &emsp; C. do &emsp; D. has
 
-**9.** Up to now, our team \_\_\_\_\_\_\_\_ three matches.  
-A. won &emsp; B. wins &emsp; C. has won &emsp; D. win
-
-**10.** Yesterday, my mother \_\_\_\_\_\_\_\_ me a new bag.  
-A. buys &emsp; B. buyed &emsp; C. bought &emsp; D. has bought
+**10.** He \_\_\_\_\_\_\_\_ never \_\_\_\_\_\_\_\_ a plane before his trip to Hà Nội last year.  
+A. has / seen &emsp; B. had / seen &emsp; C. did / see &emsp; D. was / seeing
 
 ## Đáp án
 
@@ -172,10 +179,9 @@ Làm xong mới xem đáp án: [đáp án buổi này](../dap-an/bai-hoc/buoi-09
 
 ## Ghi nhớ
 
-- Quá khứ đơn: V2 / V-ed; dấu hiệu *yesterday, last, ago, in + năm đã qua*.
-- Hiện tại hoàn thành: *have / has + V3*; dấu hiệu *for, since, already, yet, just, ever, up to now, so far*.
-- *for* + khoảng thời gian; *since* + mốc thời gian.
-- Sau *did / didn't*: động từ nguyên mẫu.
+- Quá khứ đơn: V2 / V-ed; *yesterday, last, ago*; sau *did / didn't* là nguyên mẫu.
+- Quá khứ tiếp diễn: *was / were + V-ing*; việc đang diễn ra; *while* + việc dài, *when* + việc ngắn.
+- Quá khứ hoàn thành: *had + V3*; việc xảy ra trước việc quá khứ khác; *by the time*.
 - Học 10 động từ bất quy tắc mỗi buổi (đủ 3 cột).
 
 ## Bài tập ôn thêm

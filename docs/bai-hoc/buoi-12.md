@@ -12,53 +12,56 @@
 
 ### 1. Mệnh đề quan hệ là gì?
 
-Là một mệnh đề nhỏ đứng **ngay sau danh từ** để nói rõ danh từ đó là ai, cái gì.
-
-- *The girl **who lives next door** is my friend.* (Cô gái sống ở nhà bên là bạn tôi.)
-- *I like the book **which you gave me**.* (Tôi thích cuốn sách bạn tặng tôi.)
+Mệnh đề nhỏ đứng **ngay sau danh từ** để nói rõ danh từ đó là ai, cái gì: *The girl **who lives next door** is my friend.* (Cô gái sống ở nhà bên là bạn tôi.)
 
 ### 2. Bảng đại từ, trạng từ quan hệ
 
-| Từ        | Thay cho        | Vai trò trong mệnh đề  | Theo sau là       | Ví dụ                                  |
-| --------- | --------------- | ---------------------- | ----------------- | -------------------------------------- |
-| **who**   | người           | chủ ngữ (hoặc tân ngữ) | động từ           | *the man **who** works here*           |
-| **whom**  | người           | tân ngữ                | chủ ngữ + động từ | *the man **whom** I met*               |
-| **which** | vật, sự việc    | chủ ngữ hoặc tân ngữ   | động từ / S + V   | *the bike **which** I bought*          |
-| **that**  | người và vật    | chủ ngữ hoặc tân ngữ   | động từ / S + V   | *the bike **that** is red*             |
-| **whose** | sở hữu (của ai) | đứng trước danh từ     | **danh từ**       | *the boy **whose** father is a doctor* |
-| **where** | nơi chốn        | = in/at which          | S + V (đủ câu)    | *the town **where** I was born*        |
-| **when**  | thời gian       | = on/in which          | S + V (đủ câu)    | *the day **when** we met*              |
+| Từ        | Thay cho        | Theo sau là          | Ví dụ                                                           |
+| --------- | --------------- | -------------------- | --------------------------------------------------------------- |
+| **who**   | người           | động từ (hoặc S + V) | *the man **who** works here* (người đàn ông làm ở đây)          |
+| **whom**  | người (tân ngữ) | S + V                | *the man **whom** I met* (người đàn ông tôi đã gặp)             |
+| **which** | vật, sự việc    | động từ / S + V      | *the bike **which** I bought* (chiếc xe tôi đã mua)             |
+| **that**  | người và vật    | động từ / S + V      | *the bike **that** is red* (chiếc xe màu đỏ)                    |
+| **whose** | sở hữu (của ai) | **danh từ**          | *the boy **whose** father is a doctor* (cậu bé có bố là bác sĩ) |
+| **where** | nơi chốn        | S + V (đủ câu)       | *the town **where** I was born* (thị trấn nơi tôi sinh ra)      |
+| **when**  | thời gian       | S + V (đủ câu)       | *the day **when** we met* (ngày chúng tôi gặp nhau)             |
 
-Ví dụ thêm:
+### So sánh: who, whom và whose
 
-- *A doctor is a person **who** helps sick people.* (Bác sĩ là người giúp người bệnh.)
-- *This is the student **whose** bike was stolen.* (Đây là bạn học sinh bị mất xe đạp.)
-- *Hà Nội is the city **where** my parents live.* (Hà Nội là thành phố bố mẹ tôi sống.)
+|         | who                                   | whom                                         | whose                                              |
+| ------- | ------------------------------------- | -------------------------------------------- | -------------------------------------------------- |
+| Vai trò | Chủ ngữ                               | Tân ngữ                                      | Sở hữu                                             |
+| Sau nó  | Động từ                               | Chủ ngữ + động từ                            | Danh từ (không có *a / the*)                       |
+| Ví dụ   | *the girl **who** sings* (cô gái hát) | *the girl **whom** I know* (cô gái tôi quen) | *the girl **whose** bag is red* (cô gái có túi đỏ) |
+
+Tân ngữ chỉ người: *who / that* cũng đúng, nhưng đề có cả *who* và *whom* thì chọn *whom*.
+
+### So sánh: which và where
+
+|          | which                                                                         | where                                                             |
+| -------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| Sau nó   | Câu **thiếu** chủ ngữ hoặc tân ngữ                                            | Câu **đủ** thành phần                                             |
+| Ví dụ    | *the city **which** I visited* (thành phố tôi đã thăm: *visit* thiếu tân ngữ) | *the city **where** I live* (thành phố tôi sống: *live* đủ nghĩa) |
+| Đổi được | *which* = *that*                                                              | *where* = *in which*                                              |
 
 ### 3. Mẹo chọn nhanh: nhìn TRƯỚC và SAU chỗ trống
 
-1. **Trước**: danh từ chỉ người → who/whom/that/whose; chỉ vật → which/that/whose; nơi chốn → where; thời gian → when.
-2. **Sau**:
-   - Sau là **động từ** → *who* (người) hoặc *which* (vật).
-   - Sau là **chủ ngữ + động từ** mà thiếu tân ngữ → *whom* (người), *which* (vật).
-   - Sau là **danh từ không có mạo từ** (*whose father, whose contributions*) → *whose*.
-   - Sau là **câu đủ thành phần** → *where/when*.
+1. **Trước**: người → *who / whom / that / whose*; vật → *which / that / whose*; nơi chốn → *where*; thời gian → *when*.
+2. **Sau**: động từ → *who / which*; S + V thiếu tân ngữ → *whom / which*; danh từ → *whose*; câu đủ → *where / when*.
 
 ### 4. Mệnh đề có dấu phẩy và không có dấu phẩy
 
-- **Không dấu phẩy** (xác định): cần thiết để biết là người/vật nào.
-  - *Students **who** study hard will pass.* (Học sinh nào chăm học sẽ đỗ.)
-- **Có dấu phẩy** (không xác định): chỉ thêm thông tin, danh từ đã rõ (tên riêng, *my mother*, *this year*…).
-  - *My mother, **who** is a nurse, works at night.* (Mẹ tôi, là y tá, làm ca đêm.)
+|             | Không dấu phẩy (xác định)                                               | Có dấu phẩy (không xác định)                                                   |
+| ----------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Dùng khi    | Cần để biết là người / vật nào                                          | Chỉ thêm thông tin; danh từ đã rõ (tên riêng, *my mother*…)                    |
+| Dùng *that* | Được                                                                    | **Không** được                                                                 |
+| Ví dụ       | *Students **who** study hard will pass.* (Học sinh nào chăm học sẽ đỗ.) | *My mother, **who** is a nurse, works at night.* (Mẹ tôi là y tá, làm ca đêm.) |
 
-**Quy tắc vàng:** *that* **không** đứng sau dấu phẩy và **không** đứng sau giới từ.
-
-- Sai: ~~*My mother, that is a nurse, …*~~
-- Đúng: *the house **in which** I live* (không viết *in that*).
+*that* cũng **không** đứng sau giới từ: *the house **in which** I live* (không viết *in that*).
 
 ### 5. *, which* thay cho cả câu phía trước
 
-- *He passed the exam, **which** made his parents happy.* (Cậu ấy thi đỗ, điều này làm bố mẹ vui.)
+*He passed the exam, **which** made his parents happy.* (Cậu ấy thi đỗ, điều này làm bố mẹ vui.)
 
 ## Ví dụ trong đề thi
 
@@ -66,42 +69,31 @@ Ví dụ thêm:
 
 > This exhibition is inspired by the groundbreaking work of Howard E. Gardner, a developmental psychologist at Harvard University (7) \_\_\_\_\_\_\_\_ introduced the Theory of Multiple Intelligences.
 >
-> A. which
-> B. whom
-> C. whose
-> D. who
+> A. which &emsp; B. whom &emsp; C. whose &emsp; D. who
 
-**Đáp án: D.** Trước chỗ trống là người (*a developmental psychologist*), sau là động từ *introduced* → cần đại từ chỉ người làm chủ ngữ → *who*. *whom* làm tân ngữ, *whose* phải đi với danh từ, *which* dùng cho vật.
+**Đáp án: D.** Trước là người (*a developmental psychologist*), sau là động từ *introduced* → *who*. *whom* làm tân ngữ, *whose* + danh từ, *which* chỉ vật.
 
 ### Ví dụ 2: Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 năm 2026 (bộ đề chọn lọc, đề 17), câu 1
 
 > The Global Icons 2025 Ceremony, taking place in Singapore this November, aims to honor individuals (1) \_\_\_\_\_\_\_\_ contributions have changed millions of lives.
 >
-> A. whose
-> B. whom
-> C. that
-> D. who
+> A. whose &emsp; B. whom &emsp; C. that &emsp; D. who
 
-**Đáp án: A.** Sau chỗ trống là danh từ *contributions* (những đóng góp **của** những cá nhân đó) → sở hữu → *whose*.
+**Đáp án: A.** Sau là danh từ *contributions* (đóng góp **của** các cá nhân đó) → *whose*.
 
 ### Ví dụ 3: Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 11), câu 1
 
 > This year, our focus has been "Wellness for All", (1) \_\_\_\_\_\_\_\_ means we have aimed to provide valuable resources and services to every member of our community.
 >
-> A. who
-> B. which
-> C. whom
-> D. that
+> A. who &emsp; B. which &emsp; C. whom &emsp; D. that
 
-**Đáp án: B.** Chỗ trống thay cho cả ý phía trước (không phải người) và đứng **sau dấu phẩy** → *which*. Loại *that* vì *that* không đứng sau dấu phẩy.
+**Đáp án: B.** Thay cho cả ý phía trước, đứng **sau dấu phẩy** → *which*; *that* không đứng sau dấu phẩy.
 
 ## Mẹo làm bài
 
-- Luôn nhìn 1 từ **trước** và 1 từ **sau** chỗ trống trước khi dịch.
+- Nhìn 1 từ **trước** và 1 từ **sau** chỗ trống trước khi dịch.
 - Có dấu phẩy trước chỗ trống → gạch ngay *that*.
-- Sau chỗ trống là danh từ trần (không *a/the*) → *whose*.
-- Sau chỗ trống là câu đủ S + V + O → *where* (nơi chốn) hoặc *when* (thời gian).
-- Nếu còn phân vân giữa *who* và *which*: hỏi "danh từ trước là người hay vật?".
+- Sau chỗ trống là danh từ → *whose*; là câu đủ → *where / when*.
 
 ## Lỗi hay gặp
 

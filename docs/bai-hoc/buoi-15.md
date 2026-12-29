@@ -10,59 +10,41 @@
 
 ## Kiến thức cần nhớ
 
-### 1. Động từ + to V
+### 1. So sánh: động từ + to V và động từ + V-ing
 
-Nhóm này thường nói về **mong muốn, kế hoạch, quyết định** (hướng tới tương lai).
+|             | Động từ + **to V**                                                                             | Động từ + **V-ing**                                                          |
+| ----------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| **Ý chung** | muốn, định, quyết (hướng tới tương lai)                                                        | thích, tránh, đang/đã làm                                                    |
+| **Động từ** | want, would like, hope, aim, plan, decide, agree, need, learn, promise, refuse, manage, afford | enjoy, avoid, consider, finish, keep, mind, suggest, practise, miss, give up |
+| **Ví dụ**   | *She **decided to study** abroad.* (Cô ấy quyết định đi du học.)                               | *I **enjoy reading** comics.* (Tôi thích đọc truyện tranh.)                  |
 
-| Động từ    | Nghĩa    | Động từ | Nghĩa              |
-| ---------- | -------- | ------- | ------------------ |
-| want       | muốn     | decide  | quyết định         |
-| hope       | hy vọng  | plan    | lên kế hoạch       |
-| aim        | nhắm tới | agree   | đồng ý             |
-| need       | cần      | learn   | học (cách)         |
-| would like | muốn     | promise | hứa                |
-| refuse     | từ chối  | manage  | xoay xở được       |
-| try        | cố gắng  | afford  | đủ khả năng (tiền) |
-
-- *We **want to create** a greener future.* (Chúng tôi muốn tạo ra một tương lai xanh hơn.)
-- *She **decided to study** abroad.* (Cô ấy quyết định đi du học.)
-
-### 2. Động từ + V-ing
-
-| Động từ  | Nghĩa    | Động từ  | Nghĩa       |
-| -------- | -------- | -------- | ----------- |
-| enjoy    | thích    | avoid    | tránh       |
-| consider | cân nhắc | keep     | cứ tiếp tục |
-| finish   | làm xong | mind     | phiền       |
-| suggest  | gợi ý    | practise | luyện tập   |
-| miss     | bỏ lỡ    | give up  | từ bỏ       |
-
-- *I **enjoy reading** comics.* (Tôi thích đọc truyện tranh.)
-- *You should **avoid eating** too much sugar.* (Bạn nên tránh ăn quá nhiều đường.)
-
-### 3. Động từ + tân ngữ + to V
+### 2. Động từ + tân ngữ + to V
 
 *allow, encourage, ask, tell, advise, want, invite* + **sb/sth + to V**
 
-- *My parents **allow me to go** out on Sundays.* (Bố mẹ cho phép tôi đi chơi vào Chủ nhật.)
 - *Teachers **encourage students to ask** questions.* (Thầy cô khuyến khích học sinh đặt câu hỏi.)
 
-### 4. Sau giới từ: luôn V-ing
+### 3. So sánh: *to* trước động từ và *to* là giới từ
 
-*in, on, at, of, for, about, without, by, before, after* + **V-ing**
+|           | **to V** (to nguyên mẫu)                                       | **to** giới từ + **V-ing**                                    |
+| --------- | -------------------------------------------------------------- | ------------------------------------------------------------- |
+| **Gặp ở** | *want to, hope to, aim to*; chỉ mục đích "để"                  | *look forward to, be/get used to*                             |
+| **Ví dụ** | *I study hard **to pass** the exam.* (Tôi học chăm để thi đỗ.) | *I look forward **to meeting** you.* (Tôi mong được gặp bạn.) |
 
-- *She is good **at drawing**.* (Cô ấy giỏi vẽ.)
-- *Thank you **for helping** me.* (Cảm ơn bạn đã giúp tôi.)
-- Cẩn thận: *look forward **to** meeting*, *get used **to** living*: ở đây *to* là giới từ nên vẫn dùng V-ing.
+Sau mọi giới từ khác (*in, on, at, of, for, about, without, by*) cũng dùng V-ing: *Thank you **for helping** me.* (Cảm ơn bạn đã giúp tôi.)
 
-### 5. To V chỉ mục đích (để làm gì)
+### 4. So sánh: động từ đổi nghĩa theo to V / V-ing
 
-- *I study hard **to pass** the exam.* (Tôi học chăm để thi đỗ.)
-- *This event is organized **to raise** money.* (Sự kiện này được tổ chức để quyên tiền.)
+| Động từ      | + **to V**                                             | + **V-ing**                                              |
+| ------------ | ------------------------------------------------------ | -------------------------------------------------------- |
+| **stop**     | dừng lại **để** làm: *stop to rest* (dừng lại để nghỉ) | thôi làm: *stop smoking* (bỏ thuốc)                      |
+| **remember** | nhớ **sẽ phải** làm: *remember to lock the door*       | nhớ **đã** làm: *I remember locking it* (nhớ là đã khóa) |
+| **forget**   | quên **phải** làm: *Don't forget to call me.*          | quên **đã** làm: *I'll never forget meeting you.*        |
+| **try**      | cố gắng: *try to wake up early*                        | thử: *try drinking warm milk* (thử uống sữa ấm)          |
 
-### 6. V-ing làm chủ ngữ
+### 5. V-ing làm chủ ngữ
 
-- ***Swimming** is good for your health.* (Bơi lội tốt cho sức khỏe.)
+***Swimming** is good for your health.* (Bơi lội tốt cho sức khỏe.)
 
 ## Ví dụ trong đề thi
 
@@ -97,25 +79,24 @@ Nhóm này thường nói về **mong muốn, kế hoạch, quyết định** (h
 > C. reached
 > D. reaching
 
-**Đáp án: B.** *allow something to do something*: cho phép cái gì làm gì → *allowing light to reach*. Để ý: sau giới từ *without* thì dùng V-ing (*staring*).
+**Đáp án: B.** *allow sth to V* → *allowing light to reach*. Sau giới từ *without* thì V-ing (*staring*).
 
 ## Mẹo làm bài
 
-- Nhìn **động từ ngay trước** chỗ trống: thuộc nhóm to V hay nhóm V-ing?
-- Trước chỗ trống là **giới từ** → chọn V-ing.
-- Có cấu trúc *allow/encourage/ask + người/vật + \_\_\_\_\_\_\_\_* → chọn to V.
-- Phương án *to + V-ing* (*to exploring, to joining*) chỉ đúng khi *to* là giới từ (*look forward to, be used to*); còn lại loại ngay.
-- Câu đã đủ nghĩa, chỗ trống trả lời câu hỏi "để làm gì?" → to V.
+- Nhìn **động từ ngay trước** chỗ trống: nhóm to V hay nhóm V-ing?
+- Trước chỗ trống là **giới từ** → V-ing.
+- *allow/encourage/ask + người/vật + \_\_\_\_\_\_\_\_* → to V.
+- Phương án *to + V-ing* chỉ đúng sau *look forward to, be/get used to*.
+- Chỗ trống trả lời "để làm gì?" → to V.
 
 ## Lỗi hay gặp
 
-| Sai                               | Đúng                                 | Lý do                  |
-| --------------------------------- | ------------------------------------ | ---------------------- |
-| *I enjoy **to read** books.*      | *I enjoy **reading** books.*         | *enjoy* + V-ing        |
-| *She wants **going** abroad.*     | *She wants **to go** abroad.*        | *want* + to V          |
-| *Thank you for **help** me.*      | *Thank you for **helping** me.*      | Sau giới từ dùng V-ing |
-| *I look forward to **meet** you.* | *I look forward to **meeting** you.* | *to* ở đây là giới từ  |
-| *My mum allows me **go** out.*    | *My mum allows me **to go** out.*    | *allow sb to V*        |
+| Sai                               | Đúng                                 | Lý do                 |
+| --------------------------------- | ------------------------------------ | --------------------- |
+| *I enjoy **to read** books.*      | *I enjoy **reading** books.*         | *enjoy* + V-ing       |
+| *She wants **going** abroad.*     | *She wants **to go** abroad.*        | *want* + to V         |
+| *I look forward to **meet** you.* | *I look forward to **meeting** you.* | *to* ở đây là giới từ |
+| *My mum allows me **go** out.*    | *My mum allows me **to go** out.*    | *allow sb to V*       |
 
 ## Bài tập
 
@@ -162,6 +143,7 @@ Làm xong mới xem đáp án: [đáp án buổi này](../dap-an/bai-hoc/buoi-15
 - Muốn, định, quyết, hy vọng (*want, plan, decide, hope, aim*) → **to V**.
 - Thích, tránh, cân nhắc, tiếp tục (*enjoy, avoid, consider, keep*) → **V-ing**.
 - Sau giới từ → V-ing; *look forward to / get used to* + V-ing.
+- *stop/remember/forget + to V* = việc sắp làm; *+ V-ing* = việc đã/đang làm.
 - *allow/encourage/ask + sb + to V*; "để làm gì" → to V.
 
 ## Bài tập ôn thêm

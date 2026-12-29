@@ -12,40 +12,42 @@
 
 ### 1. Bị động là gì?
 
-Dùng bị động khi **chủ ngữ không tự làm hành động mà được/bị làm**.
+Dùng bị động khi **chủ ngữ không tự làm mà được / bị làm**. Công thức: **S + be + V3/ed (+ by + người làm)**.
 
-- Chủ động: *People **speak** English all over the world.* (Mọi người nói tiếng Anh khắp thế giới.)
-- Bị động: *English **is spoken** all over the world.* (Tiếng Anh được nói khắp thế giới.)
+Cách đổi: tân ngữ → chủ ngữ mới; giữ nguyên thì, chia *be* theo thì và chủ ngữ mới; động từ chính → V3; thêm *by + người làm* nếu cần.
 
-Công thức chung: **S + be + V3/ed (+ by + người làm)**
+### So sánh: chủ động và bị động
 
-Cách đổi:
-
-1. Tân ngữ của câu chủ động → làm chủ ngữ câu bị động.
-2. Giữ nguyên thì, chia *be* theo thì đó và theo chủ ngữ mới.
-3. Động từ chính → V3/ed.
-4. Thêm *by + người làm* nếu cần (thường bỏ khi không rõ hoặc không quan trọng).
+|           | Chủ động                                                                                | Bị động                                                                         |
+| --------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Dùng khi  | Chủ ngữ **tự làm** hành động                                                            | Chủ ngữ **được / bị** làm                                                       |
+| Công thức | S + V (chia thì) + O                                                                    | S + be (chia thì) + V3 (+ by …)                                                 |
+| Dấu hiệu  | Chủ ngữ là người; sau động từ có tân ngữ                                                | Chủ ngữ là đồ vật, sự kiện; sau chỗ trống có *by*, không có tân ngữ             |
+| Ví dụ     | *People **speak** English all over the world.* (Mọi người nói tiếng Anh khắp thế giới.) | *English **is spoken** all over the world.* (Tiếng Anh được nói khắp thế giới.) |
 
 ### 2. Bị động theo từng thì
 
 | Thì                  | Chủ động                        | Bị động                        |
 | -------------------- | ------------------------------- | ------------------------------ |
 | Hiện tại đơn         | They **clean** the room.        | The room **is cleaned**.       |
+| Hiện tại tiếp diễn   | They **are cleaning** the room. | The room **is being cleaned**. |
 | Quá khứ đơn          | They **cleaned** the room.      | The room **was cleaned**.      |
-| Tương lai đơn        | They **will clean** the room.   | The room **will be cleaned**.  |
 | Hiện tại hoàn thành  | They **have cleaned** the room. | The room **has been cleaned**. |
+| Quá khứ hoàn thành   | They **had cleaned** the room.  | The room **had been cleaned**. |
+| Tương lai đơn        | They **will clean** the room.   | The room **will be cleaned**.  |
 | Động từ khuyết thiếu | They **must clean** the room.   | The room **must be cleaned**.  |
 
-Ví dụ:
+### 3. Chia be theo chủ ngữ
 
-- *This school **was built** in 1990.* (Ngôi trường này được xây năm 1990.)
-- *The results **will be announced** next week.* (Kết quả sẽ được công bố tuần sau.)
-- *Many trees **have been planted** in our town.* (Nhiều cây đã được trồng ở thị trấn chúng tôi.)
+Số ít: *is / was / has been* (*The letter **was** sent.*); số nhiều: *are / were / have been* (*The letters **were** sent.*).
 
-### 3. Chia *be* theo chủ ngữ
+### So sánh: is + V-ing và is + V3
 
-- Số ít: *is / was / has been* → *The letter **was** sent.*
-- Số nhiều: *are / were / have been* → *The letters **were** sent.*
+|       | be + V-ing (tiếp diễn, chủ động)                          | be + V3 (bị động)                                          |
+| ----- | --------------------------------------------------------- | ---------------------------------------------------------- |
+| Nghĩa | Chủ ngữ **đang làm**                                      | Chủ ngữ **được làm**                                       |
+| Ví dụ | *The chef **is making** a cake.* (Đầu bếp đang làm bánh.) | *The cake **is made** by the chef.* (Bánh do đầu bếp làm.) |
+| Mẹo   | Sau chỗ trống có tân ngữ (*a cake*)                       | Sau chỗ trống không có tân ngữ, hay có *by*                |
 
 ### 4. V3 bất quy tắc hay gặp trong đề
 
@@ -61,69 +63,54 @@ Ví dụ:
 | bring | brought | mang đến    | keep   | kept   | giữ        |
 | see   | seen    | nhìn thấy   | do     | done   | làm        |
 
-Động từ có quy tắc: thêm *-ed*: *design → designed*, *select → selected*, *organize → organized*.
+Động từ có quy tắc: thêm *-ed*: *design → designed*, *select → selected*.
 
 ### 5. Nhận ra bị động khi đọc
 
-Thấy **be (is/are/was/were/been/be) + V3** → hiểu là "được/bị".
-
-- *The fair **is held** every year.* → Hội chợ **được tổ chức** mỗi năm.
-- *Visitors **are encouraged** to bring water.* → Khách **được khuyến khích** mang nước.
+Thấy **be (is / are / was / were / been / be) + V3** → hiểu là "được / bị": *The fair **is held** every year.* (Hội chợ được tổ chức mỗi năm.)
 
 ## Ví dụ trong đề thi
 
-Đề thi không gắn nhãn "Câu bị động" riêng, nhưng nhiều câu "Thì của động từ" thực chất cần chọn dạng bị động.
+Đề không gắn nhãn "bị động", nhưng nhiều câu chia thì thực chất cần chọn dạng bị động.
 
 ### Ví dụ 1: Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 năm 2026 (bộ đề chọn lọc, đề 17), câu 4
 
 > Every story shared on stage is carefully (4) \_\_\_\_\_\_\_\_ to remind audiences that success means more than wealth or power.
 >
-> A. to select
-> B. selecting
-> C. selection
-> D. selected
+> A. to select &emsp; B. selecting &emsp; C. selection &emsp; D. selected
 
-**Đáp án: D.** Trước chỗ trống có *is carefully*. Câu chuyện không tự chọn, mà **được chọn** → *is + V3* = *is selected*.
+**Đáp án: D.** Trước chỗ trống có *is carefully*; câu chuyện **được chọn** → *is selected*.
 
 ### Ví dụ 2: Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 năm 2026, mã đề lẻ 1109 (bộ đề chọn lọc, đề 20), câu 25
 
 > The announcement (25) \_\_\_\_\_\_\_\_ on Wednesday during the UN cultural body's assembly in Delhi.
 >
-> A. made
-> B. making
-> C. is making
-> D. was made
+> A. made &emsp; B. making &emsp; C. is making &emsp; D. was made
 
-**Đáp án: D.** Việc đã xảy ra vào thứ Tư vừa rồi → quá khứ đơn. Thông báo **được đưa ra** (không tự đưa ra) → bị động *was + V3* = *was made*.
+**Đáp án: D.** *on Wednesday* (đã qua) → quá khứ đơn; thông báo **được đưa ra** → *was made*. C là chủ động tiếp diễn, sai nghĩa.
 
 ### Ví dụ 3: Sở GD-ĐT Bắc Ninh, thi thử TN THPT 2026 (bộ đề chọn lọc, đề 11), câu 6
 
 > Up to now, all the preparations (6) \_\_\_\_\_\_\_\_ !
 >
-> A. will be made
-> B. have been made
-> C. were being made
-> D. were made
+> A. will be made &emsp; B. have been made &emsp; C. were being made &emsp; D. were made
 
 **Đáp án: B.** *Up to now* → hiện tại hoàn thành. Sự chuẩn bị **được làm** → *have been + V3*.
 
 ## Mẹo làm bài
 
-- Hỏi: chủ ngữ **tự làm** hay **được làm**? Được làm → chọn *be + V3*.
-- Trước chỗ trống đã có *is/are/was/were/been* → gần như chắc chắn điền V3.
-- Thấy *by + người* sau chỗ trống → dấu hiệu bị động.
-- Chọn thì cho *be* như bình thường: *since/up to now* → *has/have been*; *last/ago* → *was/were*; *next/tomorrow* → *will be*.
-- Chủ ngữ là đồ vật, sự kiện (*the event, the products, the results*) thì nghĩ đến bị động trước.
+- Chủ ngữ **tự làm** hay **được làm**? Được làm → *be + V3*.
+- Trước chỗ trống đã có *is / are / was / were / been* → gần như chắc chắn là V3.
+- Chia *be* theo dấu hiệu thời gian như bình thường: *since* → *has / have been*; *ago* → *was / were*; *next* → *will be*.
 
 ## Lỗi hay gặp
 
-| Sai                                            | Đúng                                            | Lý do                             |
-| ---------------------------------------------- | ----------------------------------------------- | --------------------------------- |
-| *The room **cleaned** every day.*              | *The room **is cleaned** every day.*            | Thiếu *be*                        |
-| *The house was **build** in 1990.*             | *The house was **built** in 1990.*              | Sau *be* phải là V3               |
-| *The letters **was** sent yesterday.*          | *The letters **were** sent yesterday.*          | Chủ ngữ số nhiều → *were*         |
-| *The results will **announced** soon.*         | *The results will **be announced** soon.*       | Tương lai bị động: *will be + V3* |
-| *This book **is written by** Nam Cao in 1941.* | *This book **was written** by Nam Cao in 1941.* | *in 1941* → quá khứ đơn           |
+| Sai                                    | Đúng                                      | Lý do                             |
+| -------------------------------------- | ----------------------------------------- | --------------------------------- |
+| *The room **cleaned** every day.*      | *The room **is cleaned** every day.*      | Thiếu *be*                        |
+| *The house was **build** in 1990.*     | *The house was **built** in 1990.*        | Sau *be* phải là V3               |
+| *The letters **was** sent yesterday.*  | *The letters **were** sent yesterday.*    | Chủ ngữ số nhiều → *were*         |
+| *The results will **announced** soon.* | *The results will **be announced** soon.* | Tương lai bị động: *will be + V3* |
 
 ## Bài tập
 

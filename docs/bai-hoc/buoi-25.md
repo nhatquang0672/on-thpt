@@ -30,11 +30,9 @@
 | Sắp xếp (câu 13–17)    | 5      | 10 phút         | Câu 1, luật xen kẽ, *I am writing to*, *This + N* (buổi 22–24) |
 | Kiểm tra lại, tô phiếu | —      | 3 phút          | Không để trống câu nào                                         |
 
-Quy tắc 1 phút: câu nào nghĩ quá 1 phút (câu sắp xếp: 2 phút) thì khoanh tạm đáp án mình nghiêng về, đánh dấu "?" và làm tiếp.
+Quy tắc 1 phút: câu nghĩ quá 1 phút (sắp xếp: 2 phút) → khoanh tạm, đánh dấu "?", làm tiếp.
 
 ### 3. Mẫu bảng chấm điểm
-
-Chép bảng này vào sổ, điền cho từng đề:
 
 | Khối                   | Số câu | Đề A đúng | Đề B đúng | Buổi 1 đúng | Tiến bộ? |
 | ---------------------- | ------ | --------- | --------- | ----------- | -------- |
@@ -45,22 +43,25 @@ Chép bảng này vào sổ, điền cho từng đề:
 | Đoạn văn               | 2      |           |           |             |          |
 | **Tổng**               | **17** |           |           |             |          |
 
-Đạt mục tiêu: **từ 11/17** mỗi đề. Câu có dấu "?" mà làm đúng vẫn tính là đúng, nhưng ghi vào cột "chưa chắc" ở bảng mục 4.
+Đạt: **từ 11/17** mỗi đề. Câu "?" làm đúng vẫn tính điểm, nhưng vẫn ghi vào bảng mục 4.
 
 ### 4. Cách quyết định ôn gì
 
-Với mỗi câu sai (hoặc đúng nhưng có dấu "?"), tra cột "Điểm kiến thức" ở mục **Ví dụ trong đề thi** bên dưới rồi ghi vào bảng:
+Mỗi câu sai (hoặc đúng nhưng có "?"): tra điểm kiến thức ở bảng cuối mục **Ví dụ trong đề thi**, ghi vào sổ:
 
-| Câu | Điểm kiến thức | Sai vì (chọn 1)                                       | Ôn lại buổi |
-| --- | -------------- | ----------------------------------------------------- | ----------- |
-|     |                | Không biết quy tắc / Không biết từ / Hết giờ / Đọc ẩu |             |
+| Câu | Điểm kiến thức | Sai vì (chọn 1)                 | Ôn lại buổi |
+| --- | -------------- | ------------------------------- | ----------- |
+|     |                | Quy tắc / Từ / Hết giờ / Đọc ẩu |             |
 
-Sau đó áp dụng 4 quy tắc:
+### 5. So sánh: sai vì quy tắc, vì từ, vì hết giờ
 
-1. **Một điểm kiến thức sai từ 2 câu trở lên** (tính cả hai đề) → ôn lại buổi đó trước tiên.
-2. **Sai vì "không biết từ"** → không cần học lại ngữ pháp; thêm các từ đó vào flashcard và học 15 phút mỗi ngày.
-3. **Sai vì "hết giờ"** hoặc khối nào làm quá thời gian gợi ý → luyện thêm khối đó có bấm giờ (ví dụ 3 bài tờ rơi, 6 phút mỗi bài).
-4. **Khối sắp xếp đúng dưới 3/5** → làm lại buổi 22–24, vì đây là khối dễ lấy điểm nhất.
+|          | Sai vì quy tắc               | Sai vì không biết từ                | Sai vì hết giờ               |
+| -------- | ---------------------------- | ----------------------------------- | ---------------------------- |
+| Dấu hiệu | Hiểu câu nhưng chọn sai dạng | Không hiểu nghĩa phương án          | Khối làm quá thời gian gợi ý |
+| Làm gì   | Học lại buổi đó (bảng dưới)  | Thêm từ vào flashcard, 15 phút/ngày | Luyện lại khối đó có bấm giờ |
+
+- Một điểm kiến thức sai **từ 2 câu** (cả hai đề) → ôn buổi đó trước tiên.
+- Khối sắp xếp **dưới 3/5** → làm lại buổi 22–24 (khối dễ lấy điểm nhất).
 
 Bảng tra điểm kiến thức → buổi ôn:
 
@@ -85,7 +86,7 @@ Hai đề dùng cho buổi này (lấy câu 1–17 trong bản HS, trong thư m�
 - **Đề A:** Sở GD-ĐT Hưng Yên, đề thi KSCL cuối học kì 1 năm 2026 (file số 17).
 - **Đề B:** Sở GD-ĐT Hải Phòng, Cụm 8 trường THPT, đề thi thử TN THPT 2026 lần 1 (file số 21).
 
-Điểm kiến thức của từng câu (theo nhãn "Kiến thức" trong bản giải GV của chính đề đó), dùng để điền bảng mục 4:
+Điểm kiến thức từng câu (theo nhãn "Kiến thức" trong bản GV), dùng cho bảng mục 4:
 
 | Câu | Đề A (Hưng Yên)              | Đề B (Hải Phòng)                   |
 | --- | ---------------------------- | ---------------------------------- |
@@ -107,25 +108,21 @@ Hai đề dùng cho buổi này (lấy câu 1–17 trong bản HS, trong thư m�
 | 16  | Sắp xếp hội thoại 3 câu      | Sắp xếp đoạn văn                   |
 | 17  | Sắp xếp lá thư               | Sắp xếp hội thoại 5 câu            |
 
-Lưu ý: ở đề A, khối sắp xếp không theo thứ tự quen thuộc (câu 13 là hội thoại 5 câu, câu 16 là hội thoại 3 câu). Đọc yêu cầu từng câu, đừng đoán dạng theo số câu.
+Lưu ý: đề A xếp khối sắp xếp khác thường (câu 13 là hội thoại 5 câu, câu 16 là hội thoại 3 câu). Đọc yêu cầu, đừng đoán dạng theo số câu.
 
 ## Mẹo làm bài
 
-- Làm đúng thứ tự từng khối, nhưng trong mỗi khối làm câu chắc trước, câu "?" sau.
-- Tô phiếu ngay sau mỗi khối, không để dồn đến cuối.
-- Không bao giờ để trống: câu không biết thì loại được phương án nào hay phương án đó, rồi chọn trong số còn lại.
-- Câu sắp xếp: chỉ cần tìm câu 1 và một cặp chắc chắn; không dịch hết.
-- Chấm bài xong mới xem lời giải trong bản GV, và chỉ xem câu mình sai hoặc có dấu "?".
+- Trong mỗi khối: câu chắc trước, câu "?" sau; tô phiếu ngay sau mỗi khối.
+- Không để trống: loại được phương án nào thì loại, rồi chọn trong số còn lại.
+- Chấm xong mới xem lời giải GV, chỉ xem câu sai hoặc có "?".
 
 ## Lỗi hay gặp
 
-| Sai                                                  | Đúng                                                    |
-| ---------------------------------------------------- | ------------------------------------------------------- |
-| Làm chậm ở quảng cáo, còn 5 phút cho cả khối sắp xếp | Xem đồng hồ sau mỗi khối: 6 → 12 → 22 phút              |
-| Chỉ đếm tổng điểm                                    | Chấm theo từng khối và từng điểm kiến thức              |
-| Câu đúng nhờ đoán thì bỏ qua                         | Câu đúng có dấu "?" vẫn ghi vào bảng phân tích lỗi      |
-| Sai vì không biết từ nhưng lại đi học lại ngữ pháp   | Sai vì từ → flashcard; sai vì quy tắc → học lại buổi đó |
-| Xem lời giải ngay khi đang làm                       | Làm xong cả đề, chấm, rồi mới xem lời giải              |
+| Sai                                         | Đúng                                               |
+| ------------------------------------------- | -------------------------------------------------- |
+| Chậm ở quảng cáo, còn 5 phút cho sắp xếp    | Xem đồng hồ sau mỗi khối: 6 → 12 → 22 phút         |
+| Chỉ đếm tổng điểm, bỏ qua câu đúng nhờ đoán | Chấm theo khối; câu "?" vẫn ghi vào bảng phân tích |
+| Sai vì từ nhưng đi học lại ngữ pháp         | Sai vì từ → flashcard; sai vì quy tắc → học lại    |
 
 ## Bài tập
 

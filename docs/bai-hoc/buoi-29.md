@@ -10,42 +10,49 @@
 
 ## Kiến thức cần nhớ
 
-### 1. Từ quy chiếu là gì
+### 1. Từ quy chiếu
 
-Từ quy chiếu là từ **thay cho** một danh từ hoặc một ý đã nói trước đó, để khỏi lặp lại.
+Từ quy chiếu **thay cho** danh từ hoặc ý đã nói trước: *Lan bought **a new bike**. **It** is red.* (Lan mua xe đạp mới. Nó màu đỏ.) → *It* = *a new bike*.
 
-*Lan bought **a new bike**. **It** is red.* (Lan mua xe đạp mới. **Nó** màu đỏ.) → *It* = *a new bike*.
+| Từ                | Thay cho                                  | Ví dụ                                               |
+| ----------------- | ----------------------------------------- | --------------------------------------------------- |
+| it, its           | 1 danh từ số ít hoặc không đếm được       | *The city is big. **Its** streets are busy.*        |
+| they, them, their | danh từ số nhiều                          | *My parents work hard. **They** are teachers.*      |
+| this (+ N)        | 1 danh từ số ít **hoặc cả ý câu trước**   | *He failed the test. **This** made him sad.*        |
+| these (+ N)       | danh từ số nhiều vừa nhắc                 | *I bought some apples. **These** are fresh.*        |
+| one, ones         | một cái **khác** cùng loại                | *I lost my pen, so I bought a new **one**.*         |
+| others            | những người/vật khác (đối lập nhóm trước) | *Some students like maths; **others** like music.*  |
+| there             | nơi chốn                                  | *We went to Hue. **There** we visited the Citadel.* |
 
-| Từ quy chiếu      | Thay cho                                        | Ví dụ                                               |
-| ----------------- | ----------------------------------------------- | --------------------------------------------------- |
-| it, its           | 1 danh từ số ít hoặc không đếm được             | *The city is big. **Its** streets are busy.*        |
-| they, them, their | danh từ số nhiều                                | *My parents work hard. **They** are teachers.*      |
-| this, that        | cả một ý hoặc câu phía trước                    | *He failed the test. **This** made him sad.*        |
-| these, those      | danh từ số nhiều vừa nhắc                       | *I like apples. **These** are fresh.*               |
-| one, ones         | danh từ cùng loại                               | *I lost my pen, so I bought a new **one**.*         |
-| others            | những người/vật khác (đối lập với nhóm vừa nói) | *Some students like maths; **others** like music.*  |
-| here, there       | nơi chốn                                        | *We went to Hue. **There** we visited the Citadel.* |
+Ba bước: **đi ngược lên** (câu đó hoặc câu trước) → **kiểm tra số** (*it* số ít, *they* số nhiều) → **thay thử** phương án vào câu.
 
-### 2. Ba bước tìm từ được thay thế
+### 2. So sánh: it và one
 
-1. **Đi ngược lên**: tìm danh từ ở câu chứa từ đó hoặc câu ngay trước.
-2. **Kiểm tra số**: *it* → số ít, *they* → số nhiều.
-3. **Thay thử** phương án vào chỗ từ quy chiếu, đọc lại câu: câu có nghĩa là đúng.
+|          | *it*                                  | *one*                                       |
+| -------- | ------------------------------------- | ------------------------------------------- |
+| Thay cho | **Chính** vật đã nói                  | **Một** vật khác cùng loại                  |
+| Ví dụ    | *I lost my pen. I can't find **it**.* | *I lost my pen, so I bought a new **one**.* |
+| Nghĩa    | Tôi mất bút. Tôi không tìm thấy nó.   | Tôi mất bút nên mua một cái mới.            |
 
 ### 3. Đoán nghĩa từ theo ngữ cảnh
 
-- **Xác định từ loại** của từ được hỏi (danh từ, động từ, tính từ). Đáp án phải **cùng từ loại**.
-- **Xác định chiều nghĩa**: tích cực hay tiêu cực? Nhìn các từ xung quanh như *harmful, problem, success, help*.
-- **Tìm gợi ý** trong câu: từ nối *and* (cùng nghĩa), *but/however* (ngược nghĩa), hoặc lời giải thích ngay sau dấu phẩy.
-- **Thay thử** từng phương án vào câu.
+1. **Từ loại:** đáp án phải cùng từ loại với từ được hỏi.
+2. **Chiều nghĩa:** tích cực hay tiêu cực? Nhìn *harmful, problem, success, help* quanh đó.
+3. **Gợi ý:** *and* (cùng nghĩa), *but/however* (ngược nghĩa), lời giải thích sau dấu phẩy hoặc ở câu sau.
+4. **Thay thử** từng phương án.
 
-Ví dụ: *The food was **delicious**, and everyone asked for more.* (Đồ ăn rất ngon, ai cũng xin thêm.) → *delicious* tích cực, nghĩa là "ngon".
+Ví dụ: *The food was **delicious**, and everyone asked for more.* → tích cực, "ngon".
 
-### 4. Câu hỏi trái nghĩa (OPPOSITE)
+### 4. So sánh: CLOSEST và OPPOSITE
 
-- Đọc kỹ đề: **OPPOSITE in meaning** = trái nghĩa; **could be best replaced by / CLOSEST in meaning** = đồng nghĩa.
-- Bẫy: đề hỏi trái nghĩa nhưng có sẵn một phương án **đồng nghĩa**. Hiểu nghĩa từ gốc trước, rồi mới tìm từ ngược lại.
-- Tiền tố phủ định giúp đoán nhanh: **un-** (*unhappy*), **in-/im-** (*impossible*), **dis-** (*dislike*), **-less** (*useless*).
+|          | Đồng nghĩa                                          | Trái nghĩa                           |
+| -------- | --------------------------------------------------- | ------------------------------------ |
+| Đề hỏi   | *could be best replaced by / CLOSEST in meaning to* | *OPPOSITE in meaning to*             |
+| Cần chọn | Từ thay vào câu **giữ nguyên** nghĩa                | Từ **ngược** nghĩa                   |
+| Bẫy      | Từ cùng chủ đề nhưng khác nghĩa                     | Có sẵn một từ **đồng nghĩa**         |
+| Ví dụ    | *delicious* → *tasty* (ngon)                        | *ancient* → *modern* (cổ ↔ hiện đại) |
+
+Tiền tố phủ định giúp đoán: **un-** (*unhappy*), **in-/im-** (*impossible*), **dis-** (*dislike*); hậu tố **-less** (*useless*).
 
 ## Ví dụ trong đề thi
 
@@ -55,7 +62,7 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 
 > Violent online content is now "unavoidable" for children in the UK. Research from the media watchdog has found that many kids are first exposed to **it** when they are still in primary school.
 >
-> The word "it" in paragraph 1 refers to \_\_\_\_\_\_\_\_ .
+> The word "it" in paragraph 1 refers to \_\_\_\_\_\_\_\_ .  
 > A. primary school &emsp; B. violent online content &emsp; C. research &emsp; D. the media
 
 **Đáp án: B.** Đi ngược lên câu trước: danh từ số ít chính là *violent online content*. Thay thử: "trẻ em tiếp xúc với *nội dung bạo lực trên mạng* khi còn học tiểu học" → hợp nghĩa.
@@ -64,7 +71,7 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 
 > The results showed that biculturals were promoted more quickly and enjoyed stronger **reputations** among colleagues.
 >
-> The word "reputations" in paragraph 3 could be best replaced by \_\_\_\_\_\_\_\_ .
+> The word "reputations" in paragraph 3 could be best replaced by \_\_\_\_\_\_\_\_ .  
 > A. positions &emsp; B. awards &emsp; C. achievements &emsp; D. status
 
 **Đáp án: D.** *reputation* = danh tiếng, uy tín trong mắt người khác (*among colleagues*). Gần nhất là *status* (địa vị, vị thế). *Positions* là chức vụ, *awards* là giải thưởng, không hợp nghĩa.
@@ -73,28 +80,25 @@ Cả 3 ví dụ lấy từ **Sở GD-ĐT Hưng Yên, KSCL cuối học kì 1 nă
 
 > It is unacceptable that algorithms are continuing to push out harmful content that we know can have **pernicious** mental and emotional consequences for young people.
 >
-> The word "pernicious" in paragraph 2 is OPPOSITE in meaning to \_\_\_\_\_\_\_\_ .
+> The word "pernicious" in paragraph 2 is OPPOSITE in meaning to \_\_\_\_\_\_\_\_ .  
 > A. beneficial &emsp; B. extensive &emsp; C. fascinating &emsp; D. supportive
 
 **Đáp án: A.** Dù không biết *pernicious*, câu có *harmful content* và *unacceptable*, nên đây là hậu quả **xấu** (có hại). Trái nghĩa với "có hại" là *beneficial* (có lợi).
 
 ## Mẹo làm bài
 
-- Làm các câu này **trước** các câu đọc hiểu khác: chỉ cần đọc 1–2 câu quanh từ được hỏi.
-- Đề luôn ghi đoạn (*in paragraph 2*): tìm đúng đoạn, đúng dòng, đừng đọc cả bài.
-- Từ quy chiếu: thay thử từng phương án vào câu, phương án làm câu "vô lý" thì loại.
-- Từ vựng: không biết từ thì đoán chiều nghĩa tích cực/tiêu cực từ câu xung quanh.
-- Gạch chân chữ **OPPOSITE** trong đề để không chọn nhầm từ đồng nghĩa.
+- Làm các câu này **trước** câu đọc hiểu khác: chỉ cần đọc 1–2 câu quanh từ được hỏi.
+- Đề ghi đoạn (*in paragraph 2*): tìm đúng đoạn, đừng đọc cả bài.
+- Gạch chân **OPPOSITE** để không chọn nhầm từ đồng nghĩa.
 
 ## Lỗi hay gặp
 
-| Sai                                                     | Đúng                                                |
-| ------------------------------------------------------- | --------------------------------------------------- |
-| Chọn danh từ gần nhất mà không xét số ít/số nhiều       | *they* chỉ thay cho danh từ số nhiều                |
-| Chọn từ có trong bài nhưng không hợp nghĩa khi thay vào | Luôn thay thử rồi đọc lại câu                       |
-| Câu hỏi OPPOSITE mà chọn từ đồng nghĩa                  | Gạch chân OPPOSITE, hiểu nghĩa gốc rồi tìm từ ngược |
-| Chọn đáp án khác từ loại (tính từ thay cho danh từ)     | Đáp án phải cùng từ loại với từ được hỏi            |
-| Dịch từ theo nghĩa quen thuộc nhất, bỏ qua ngữ cảnh     | Một từ có nhiều nghĩa; chọn nghĩa hợp với câu       |
+| Sai                                               | Đúng                                       |
+| ------------------------------------------------- | ------------------------------------------ |
+| Chọn danh từ gần nhất mà không xét số             | *they* chỉ thay danh từ số nhiều           |
+| Chọn từ có trong bài nhưng sai nghĩa khi thay vào | Luôn thay thử rồi đọc lại câu              |
+| Chọn đáp án khác từ loại                          | Đáp án cùng từ loại với từ được hỏi        |
+| Dịch theo nghĩa quen thuộc nhất                   | Một từ nhiều nghĩa; chọn nghĩa hợp với câu |
 
 ## Bài tập
 

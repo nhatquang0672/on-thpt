@@ -10,18 +10,17 @@
 
 ## Kiến thức cần nhớ
 
-### 1. Cụm động từ (phrasal verb) là gì?
+### 1. So sánh: cụm động từ và collocation
 
-**Động từ + giới từ/trạng từ** (*up, out, off, on, over…*) tạo ra **nghĩa mới**, nhiều khi khác hẳn động từ gốc.
+|              | Cụm động từ (phrasal verb)                                   | Collocation (cụm từ cố định)                                                              |
+| ------------ | ------------------------------------------------------------ | ----------------------------------------------------------------------------------------- |
+| **Là gì**    | động từ + *up, out, off, on, over…* → nghĩa mới              | các từ luôn đi với nhau                                                                   |
+| **Bẫy**      | nghĩa khác hẳn động từ gốc: *give* (cho) → *give up* (từ bỏ) | dịch từng chữ sẽ sai: "tạo ra khác biệt" = *make* (không phải *create/do*) *a difference* |
+| **Cách làm** | dịch cả câu, chọn nghĩa hợp                                  | nhìn danh từ sau chỗ trống, nhớ động từ đi kèm                                            |
 
-- *give* (cho) → *give up* (từ bỏ): *Don't **give up**!* (Đừng bỏ cuộc!)
-- *find* (tìm thấy) → *find out* (tìm ra, phát hiện): *I want to **find out** the truth.* (Tôi muốn tìm ra sự thật.)
+### 2. So sánh: make, do, take, have, pay, put
 
-Không có quy tắc đoán nghĩa chắc chắn → **học thuộc theo cụm**, mỗi cụm kèm một câu ví dụ.
-
-### 2. Collocation (cụm từ cố định) là gì?
-
-Là những từ **luôn đi với nhau**. Tiếng Việt nói "tạo ra sự khác biệt" nhưng tiếng Anh dùng *make a difference*, không dùng *create/do a difference*.
+*make* = tạo ra kết quả mới; *do* = làm một việc, nhiệm vụ. Các động từ còn lại: học theo cụm.
 
 | Động từ  | Đi với                                                                        |
 | -------- | ----------------------------------------------------------------------------- |
@@ -29,18 +28,24 @@ Là những từ **luôn đi với nhau**. Tiếng Việt nói "tạo ra sự kh
 | **do**   | homework, housework, research, exercise, your best, business                  |
 | **take** | part (in), place, care (of), a photo, a break, (full) advantage of            |
 | **have** | an impact (on), fun, a good time, a look, breakfast                           |
-| **pay**  | attention (to), a visit, money, a compliment                                  |
+| **pay**  | attention (to), a visit, a compliment                                         |
 | **put**  | pressure on, effort into, an end to                                           |
 
-Ví dụ:
-
-- *Small actions can **make a big difference**.* (Hành động nhỏ có thể tạo ra khác biệt lớn.)
-- *Please **pay attention to** the teacher.* (Hãy chú ý nghe cô giáo.)
 - *Parents shouldn't **put** too much **pressure on** their children.* (Bố mẹ không nên gây quá nhiều áp lực lên con.)
 
-### 3. Bảng 30 cụm động từ và collocation gom từ lời giải đề thi
+### 3. So sánh: cùng động từ, khác giới từ
 
-Nguồn: lời giải có nhãn "Kiến thức: Cụm động từ" và "Cụm từ cố định (Collocations)" (riêng *deal with* lấy từ nhãn "Giới từ") trong 12 đề có bản giáo viên của bộ `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`. Mỗi cụm chỉ gặp 1–2 lần; bảng ưu tiên các cụm là **đáp án đúng** (cột "Đề, câu"), sau đó đến các phương án nhiễu thông dụng.
+| Động từ  | Cụm 1              | Cụm 2                       | Cụm 3                  |
+| -------- | ------------------ | --------------------------- | ---------------------- |
+| **put**  | put off: trì hoãn  | put on: mặc vào             | put up with: chịu đựng |
+| **take** | take off: cởi ra   | take up: bắt đầu (sở thích) | take on: đảm nhận      |
+| **pass** | pass away: qua đời | pass down: truyền lại       | pass out: ngất         |
+| **turn** | turn on: bật       | turn off: tắt               | turn into: biến thành  |
+| **hand** | hand in: nộp (bài) | hand out: phát ra           |                        |
+
+### 4. Bảng 30 cụm động từ và collocation gom từ lời giải đề thi
+
+Nguồn: lời giải nhãn "Cụm động từ", "Collocations" (riêng *deal with*: nhãn "Giới từ") trong 12 đề có bản GV của bộ `BỘ ĐỀ THI THỬ CHỌN LỌC TỪ CÁC TRƯỜNG - SỞ MÙA THI 2026`. Cột "Đề, câu" = cụm là đáp án đúng; "(nhiễu)" = phương án sai hay gặp.
 
 | STT | Cụm                    | Nghĩa                                 | Đề, câu (đáp án)           |
 | --- | ---------------------- | ------------------------------------- | -------------------------- |
@@ -75,7 +80,7 @@ Nguồn: lời giải có nhãn "Kiến thức: Cụm động từ" và "Cụm t
 | 29  | take full advantage of | tận dụng tối đa                       | đề 12, câu 6               |
 | 30  | on time                | đúng giờ                              | đề 16, câu 3               |
 
-### 4. Thành ngữ gặp trong đề
+### 5. Thành ngữ gặp trong đề
 
 | Thành ngữ         | Nghĩa                     | Đề, câu       |
 | ----------------- | ------------------------- | ------------- |
@@ -97,7 +102,7 @@ Nguồn: lời giải có nhãn "Kiến thức: Cụm động từ" và "Cụm t
 > C. catch up on
 > D. look out for
 
-**Đáp án: B.** "Đừng **bỏ lỡ** cơ hội tuyệt vời này" → *miss out on*. A = chịu đựng, C = cập nhật, D = để ý, đều không hợp với *opportunity*.
+**Đáp án: B.** "Đừng **bỏ lỡ** cơ hội này" → *miss out on*. A = chịu đựng, C = cập nhật, D = để ý.
 
 ### Ví dụ 2: Sở GD&ĐT Bắc Ninh (mã đề chẵn, TS2026.04) (bộ đề chọn lọc, đề 1), câu 5
 
@@ -123,19 +128,17 @@ Nguồn: lời giải có nhãn "Kiến thức: Cụm động từ" và "Cụm t
 
 ## Mẹo làm bài
 
-- Câu collocation: nhìn **danh từ sau chỗ trống** (*pressure, impact, difference, attention*), rồi nhớ động từ đi kèm.
-- Câu cụm động từ: 4 phương án thường cùng động từ (*pass on/away/down/out*) hoặc cùng giới từ; dịch cả câu rồi chọn nghĩa hợp.
-- Không đoán nghĩa từ động từ gốc; nếu không thuộc cụm nào, loại các cụm bạn biết chắc là sai nghĩa.
-- Đưa cả 30 cụm ở bảng trên vào flashcard, mặt sau ghi nghĩa và một câu ví dụ ngắn.
+- Collocation: nhìn **danh từ sau chỗ trống** (*pressure, impact, difference, attention*).
+- Cụm động từ: 4 phương án thường cùng động từ (*pass on/away/down/out*); dịch cả câu rồi chọn.
+- Không thuộc cụm nào: loại các cụm biết chắc là sai nghĩa.
 
 ## Lỗi hay gặp
 
 | Sai                                         | Đúng                     | Lý do                                  |
 | ------------------------------------------- | ------------------------ | -------------------------------------- |
-| *do a difference*                           | *make a difference*      | Collocation cố định với *make*         |
+| *do a difference*                           | *make a difference*      | *make* + kết quả mới                   |
 | *make homework*                             | *do homework*            | *do* + bài tập, công việc              |
 | *take attention to*                         | *pay attention to*       | *pay attention*                        |
-| *make a photo*                              | *take a photo*           | Chụp ảnh dùng *take*                   |
 | *She put off her coat.* (định nói "cởi áo") | *She took off her coat.* | *put off* = trì hoãn; *take off* = cởi |
 
 ## Bài tập

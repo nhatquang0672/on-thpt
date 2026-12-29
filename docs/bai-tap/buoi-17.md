@@ -59,7 +59,7 @@ A. red small &emsp; B. small red &emsp; C. small reds &emsp; D. reds small
 **A16.** (KT, buổi 8) Listen! Someone \_\_\_\_\_\_\_\_ at the door.  
 A. knocks &emsp; B. is knocking &emsp; C. knocked &emsp; D. has knocked
 
-**A17.** (KT, buổi 9) I \_\_\_\_\_\_\_\_ my homework yet.  
+**A17.** (KT, buổi 10) I \_\_\_\_\_\_\_\_ my homework yet.  
 A. didn't finish &emsp; B. haven't finished &emsp; C. don't finish &emsp; D. am not finishing
 
 **A18.** (KT, buổi 11) This house \_\_\_\_\_\_\_\_ in 1995.  
@@ -142,7 +142,7 @@ D. lovely wooden old
 **B18.** (KT, buổi 8) My father usually \_\_\_\_\_\_\_\_ to work by bus.  
 A. go &emsp; B. goes &emsp; C. is going &emsp; D. went
 
-**B19.** (KT, buổi 9) They \_\_\_\_\_\_\_\_ in this city for ten years.  
+**B19.** (KT, buổi 10) They \_\_\_\_\_\_\_\_ in this city for ten years.  
 A. live &emsp; B. lived &emsp; C. have lived &emsp; D. are living
 
 **B20.** (KT, buổi 10) If it \_\_\_\_\_\_\_\_ tomorrow, we will stay at home.  

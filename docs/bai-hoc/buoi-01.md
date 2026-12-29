@@ -4,49 +4,58 @@
 
 ## Mục tiêu
 
-- Biết đề thi có những khối nào, mỗi khối mấy câu và hỏi gì.
-- Hiểu được các câu lệnh tiếng Anh trong đề, không cần đoán.
-- Làm xong đề tham khảo 2025, biết điểm xuất phát và khối nào yếu nhất.
+- Biết đề có mấy khối, mỗi khối hỏi gì.
+- Hiểu câu lệnh tiếng Anh trong đề.
+- Làm đề tham khảo 2025, biết điểm xuất phát và khối yếu nhất.
 
 ## Kiến thức cần nhớ
 
 ### Cấu trúc đề thi (40 câu, 50 phút)
 
-Mỗi câu 0,25 điểm. Đề chỉ có đọc, không có ngữ âm, không có viết lại câu.
+Mỗi câu 0,25 điểm. Chỉ có đọc: không ngữ âm, không viết lại câu.
 
-| Khối | Câu   | Số câu | Dạng bài                                 | Kiến thức hay hỏi                            |
-| ---- | ----- | ------ | ---------------------------------------- | -------------------------------------------- |
-| 1    | 1–6   | 6      | Quảng cáo (advertisement), điền từ       | Từ loại, trật tự từ, giới từ, collocation    |
-| 2    | 7–12  | 6      | Tờ rơi, thông báo (leaflet), điền từ     | Lượng từ, cụm từ chỉ lượng, cụm động từ      |
-| 3    | 13–17 | 5      | Sắp xếp câu: hội thoại, lá thư, đoạn văn | Từ nối, đại từ, logic                        |
-| 4    | 18–22 | 5      | Điền câu (cụm từ dài) vào đoạn văn       | Các loại mệnh đề, mệnh đề quan hệ            |
-| 5    | 23–30 | 8      | Đọc hiểu bài 1                           | Từ quy chiếu, đồng nghĩa, thông tin chi tiết |
-| 6    | 31–40 | 10     | Đọc hiểu bài 2 (dài hơn)                 | Như khối 5, thêm chèn câu, tóm tắt           |
+| Khối | Câu   | Số câu | Dạng bài                              | Kiến thức hay hỏi                         |
+| ---- | ----- | ------ | ------------------------------------- | ----------------------------------------- |
+| 1    | 1–6   | 6      | Quảng cáo, điền từ                    | Từ loại, trật tự từ, giới từ, collocation |
+| 2    | 7–12  | 6      | Tờ rơi, thông báo, điền từ            | Lượng từ, cụm chỉ lượng, cụm động từ      |
+| 3    | 13–17 | 5      | Sắp xếp câu: hội thoại, thư, đoạn văn | Từ nối, đại từ, logic                     |
+| 4    | 18–22 | 5      | Điền câu (cụm dài) vào đoạn văn       | Các loại mệnh đề, mệnh đề quan hệ         |
+| 5    | 23–30 | 8      | Đọc hiểu bài 1                        | Từ quy chiếu, đồng nghĩa, chi tiết        |
+| 6    | 31–40 | 10     | Đọc hiểu bài 2 (dài hơn)              | Như khối 5, thêm chèn câu, tóm tắt        |
 
-Thứ tự khối trong vài đề thi thử bị đảo, nên lúc làm hãy đọc câu lệnh, đừng chỉ nhìn số câu.
+Vài đề thi thử đảo thứ tự khối: đọc câu lệnh, đừng chỉ nhìn số câu.
 
 ### Hiểu câu lệnh trong đề
 
-| Câu lệnh (tiếng Anh)                                      | Nghĩa                                  |
+| Câu lệnh                                                  | Nghĩa                                  |
 | --------------------------------------------------------- | -------------------------------------- |
 | Read the following advertisement / leaflet / announcement | Đọc quảng cáo / tờ rơi / thông báo sau |
 | the option that best fits each of the numbered blanks     | phương án điền đúng nhất vào chỗ trống |
 | the best arrangement of utterances or sentences           | cách sắp xếp câu hợp lý nhất           |
 | The word "X" in paragraph 2 refers to ...                 | Từ "X" ở đoạn 2 thay thế cho ...       |
-| CLOSEST in meaning to                                     | gần nghĩa nhất với (đồng nghĩa)        |
-| OPPOSITE in meaning to                                    | trái nghĩa với                         |
-| Which of the following is NOT mentioned?                  | Điều nào KHÔNG được nhắc tới?          |
-| Which of the following is TRUE?                           | Điều nào ĐÚNG theo bài?                |
-| best paraphrases / best summarises                        | diễn đạt lại đúng nhất / tóm tắt đúng  |
+| best paraphrases / best summarises                        | diễn đạt lại / tóm tắt đúng nhất       |
 | Where in the passage does the sentence best fit?          | Câu này đặt vào vị trí nào hợp nhất?   |
 
-Ví dụ: "The word *it* in paragraph 2 refers to \_\_\_\_\_\_\_\_." (Từ *it* ở đoạn 2 thay cho \_\_\_\_\_\_\_\_.)
+### So sánh: CLOSEST và OPPOSITE
+
+|          | CLOSEST in meaning to                    | OPPOSITE in meaning to           |
+| -------- | ---------------------------------------- | -------------------------------- |
+| Dùng khi | tìm từ **đồng nghĩa**                    | tìm từ **trái nghĩa**            |
+| Dấu hiệu | chữ in hoa *CLOSEST*                     | chữ in hoa *OPPOSITE*            |
+| Ví dụ    | *cheap* (rẻ) → *inexpensive* (không đắt) | *cheap* (rẻ) → *expensive* (đắt) |
+
+### So sánh: TRUE và NOT mentioned
+
+|          | Which is TRUE?                              | Which is NOT mentioned?        |
+| -------- | ------------------------------------------- | ------------------------------ |
+| Dùng khi | tìm 1 câu **đúng** theo bài                 | tìm 1 ý bài **không** nhắc tới |
+| Bẫy      | chọn câu đúng ngoài đời nhưng bài không nói | chọn nhầm ý có trong bài       |
 
 ### Cách làm đề hôm nay
 
-1. Làm [đề tham khảo 2025 của Bộ](https://xaydungchinhsach.chinhphu.vn/de-tham-khao-thi-tot-nghiep-thpt-mon-tieng-anh-tu-nam-2025-119241018160057549.htm), không bấm giờ. Câu nào không biết thì vẫn chọn một đáp án (không bị trừ điểm).
-2. Đánh dấu bên cạnh mỗi câu: ✓ chắc chắn, ? đoán.
-3. Chấm theo bảng dưới đây, ghi số câu đúng của từng khối.
+1. Làm [đề tham khảo 2025 của Bộ](https://xaydungchinhsach.chinhphu.vn/de-tham-khao-thi-tot-nghiep-thpt-mon-tieng-anh-tu-nam-2025-119241018160057549.htm), không bấm giờ. Câu không biết vẫn chọn một đáp án (không trừ điểm).
+2. Đánh dấu mỗi câu: ✓ chắc chắn, ? đoán.
+3. Chấm theo bảng dưới.
 
 | Khối               | Số câu đúng | Số câu đoán đúng | Ghi chú |
 | ------------------ | ----------- | ---------------- | ------- |
@@ -60,7 +69,7 @@ Ví dụ: "The word *it* in paragraph 2 refers to \_\_\_\_\_\_\_\_." (Từ *it* 
 
 ### Kiểm tra 100 từ thông dụng
 
-Giáo viên đưa 100 từ hay gặp trong đề (ví dụ: *provide, improve, environment, opportunity, available, reduce*). Đánh dấu từ nào biết nghĩa. Ghi lại số từ đã biết để so sánh ở buổi 25 và buổi 41.
+Giáo viên đưa 100 từ hay gặp (*provide, improve, environment, opportunity, available, reduce*…). Đánh dấu từ biết nghĩa, ghi số từ để so sánh ở buổi 25 và buổi 41.
 
 ## Ví dụ trong đề thi
 
@@ -70,7 +79,7 @@ Giáo viên đưa 100 từ hay gặp trong đề (ví dụ: *provide, improve, e
 >
 > A. others &emsp; B. other &emsp; C. the others &emsp; D. another
 
-**Đáp án: B.** *animals* là danh từ số nhiều, chưa xác định, nên dùng *other* (khác). *another* chỉ đi với danh từ số ít; *others* và *the others* không đứng trước danh từ. Đây là dạng lượng từ, sẽ học ở buổi 3.
+**Đáp án: B.** *animals* số nhiều, chưa xác định → *other*. *another* + số ít; *others, the others* không đứng trước danh từ. Học ở buổi 3.
 
 ### Ví dụ 2 (Đề tham khảo 2025 của Bộ GD&ĐT, câu 11)
 
@@ -78,7 +87,7 @@ Giáo viên đưa 100 từ hay gặp trong đề (ví dụ: *provide, improve, e
 >
 > A. number &emsp; B. level &emsp; C. amount &emsp; D. quality
 
-**Đáp án: C.** *rubbish* (rác) là danh từ không đếm được, nên dùng *the amount of*. *the number of* chỉ đi với danh từ số nhiều. Học ở buổi 2 và buổi 4.
+**Đáp án: C.** *rubbish* (rác) không đếm được → *the amount of*. *the number of* + số nhiều. Học ở buổi 2 và 4.
 
 ### Ví dụ 3 ([TS2026.04] Sở GD&ĐT Bắc Ninh – mã đề chẵn, câu 13)
 
@@ -93,22 +102,21 @@ Giáo viên đưa 100 từ hay gặp trong đề (ví dụ: *provide, improve, e
 > C. b – e – a – d – c  
 > D. d – b – e – a – c
 
-**Đáp án: C.** Câu mở bài là câu giới thiệu chung (b: gỗ và than đều là nguồn năng lượng). *However* (e) đưa ra ý "nhưng vấn đề khác nhau". Sau đó nói về gỗ (a), *This is because* (d) giải thích cho a, cuối cùng *on the other hand* (c) chuyển sang than. Không cần hiểu hết từng từ, chỉ cần nhìn từ nối.
+**Đáp án: C.** Mở bài bằng câu chung (b) → *However* (e) → gỗ (a) → *This is because* (d) giải thích a → *on the other hand* (c) chuyển sang than. Chỉ cần nhìn từ nối.
 
 ## Mẹo làm bài
 
-- Câu 1–12 (điền từ) làm trước và nhanh nhất, khoảng 30 giây một câu: đây là phần dễ lấy điểm.
-- Đọc câu lệnh trước khi đọc bài để biết đang làm dạng gì (quảng cáo, sắp xếp hay đọc hiểu).
-- Không bỏ trống câu nào: đề không trừ điểm câu sai, đoán vẫn có 25% cơ hội đúng.
-- Câu sắp xếp: tìm câu mở đầu (câu giới thiệu chung, lời chào) và từ nối (*However, Then, Finally*).
-- Phân bổ thời gian gợi ý: khối 1–2 khoảng 10 phút, khối 3 khoảng 8 phút, khối 4 khoảng 7 phút, khối 5–6 khoảng 25 phút.
+- Câu 1–12 làm trước, khoảng 30 giây/câu.
+- Đọc câu lệnh trước để biết dạng bài.
+- Không bỏ trống: đoán vẫn có 25% cơ hội đúng.
+- Câu sắp xếp: tìm câu mở đầu (giới thiệu chung, lời chào) và từ nối (*However, Then, Finally*).
+- Thời gian gợi ý: khối 1–2 10 phút, khối 3 8 phút, khối 4 7 phút, khối 5–6 25 phút.
 
 ## Lỗi hay gặp
 
-- Sai: dịch từng chữ cả đoạn rồi mới chọn. Đúng: nhìn từ trước và sau chỗ trống trước, dịch sau.
-- Sai: thấy *NOT* hoặc *OPPOSITE* nhưng đọc lướt, chọn đáp án ngược. Đúng: gạch chân chữ in hoa trong câu hỏi.
-- Sai: bỏ trống câu khó. Đúng: luôn chọn một đáp án.
-- Sai: làm theo thứ tự từ câu 40 trở về hoặc sa đà vào bài đọc dài. Đúng: làm câu 1–17 trước, sau đó mới đến đọc hiểu.
+- Sai: dịch cả đoạn rồi mới chọn. Đúng: nhìn từ trước và sau chỗ trống trước.
+- Sai: đọc lướt *NOT, OPPOSITE*. Đúng: gạch chân chữ in hoa trong câu hỏi.
+- Sai: sa đà vào bài đọc dài. Đúng: làm câu 1–17 trước.
 
 ## Bài tập
 

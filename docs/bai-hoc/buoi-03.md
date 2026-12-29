@@ -4,60 +4,59 @@
 
 ## Mục tiêu
 
-- Biết lượng từ nào đi với danh từ đếm được số nhiều, lượng từ nào đi với danh từ không đếm được.
+- Biết lượng từ nào đi với danh từ số nhiều, lượng từ nào đi với danh từ không đếm được.
 - Phân biệt *few / a few*, *little / a little*.
-- Chọn đúng *other / another / others / the other / the others*, dạng lượng từ đề hỏi nhiều nhất.
+- Chọn đúng *other / another / others / the other / the others*.
 
 ## Kiến thức cần nhớ
 
-Bước 1 luôn là: nhìn danh từ phía sau chỗ trống (buổi 2), xem nó đếm được số ít, số nhiều hay không đếm được.
+Bước 1: nhìn danh từ sau chỗ trống (buổi 2): số ít, số nhiều hay không đếm được?
 
 ### Bảng lượng từ cơ bản
 
-| Lượng từ           | Đi với                           | Nghĩa                   | Ví dụ                             |
-| ------------------ | -------------------------------- | ----------------------- | --------------------------------- |
-| many               | danh từ số nhiều                 | nhiều                   | many students, many opportunities |
-| much               | danh từ không đếm được           | nhiều                   | much time, much money             |
-| a few              | danh từ số nhiều                 | một vài (đủ dùng)       | a few friends                     |
-| few                | danh từ số nhiều                 | rất ít (gần như không)  | few people                        |
-| a little           | danh từ không đếm được           | một chút (đủ dùng)      | a little sugar                    |
-| little             | danh từ không đếm được           | rất ít (gần như không)  | little time                       |
-| some               | số nhiều hoặc không đếm được     | một vài, một ít         | some books, some water            |
-| any                | số nhiều hoặc không đếm được     | nào (câu phủ định, hỏi) | any questions, any milk           |
-| a lot of / lots of | số nhiều hoặc không đếm được     | nhiều                   | a lot of people, a lot of work    |
-| each / every       | danh từ **số ít**, động từ số ít | mỗi                     | every student **has**, each day   |
-| all                | số nhiều hoặc không đếm được     | tất cả                  | all students, all the information |
-| most               | số nhiều hoặc không đếm được     | hầu hết                 | most people, most of the students |
+| Đi với                                 | Lượng từ                                | Ví dụ                                                             |
+| -------------------------------------- | --------------------------------------- | ----------------------------------------------------------------- |
+| Danh từ **số ít** (động từ số ít)      | each, every, another                    | *Every student **has** a book.* (Mỗi học sinh có một quyển sách.) |
+| Danh từ **số nhiều**                   | many, a few, few, several               | *many opportunities* (nhiều cơ hội)                               |
+| Danh từ **không đếm được**             | much, a little, little                  | *much time* (nhiều thời gian)                                     |
+| **Cả hai** (số nhiều / không đếm được) | some, any, a lot of, lots of, all, most | *a lot of people, a lot of work*                                  |
 
-Ví dụ:
+### So sánh: many và much
 
-- *There are many cafés in this street.* (Có nhiều quán cà phê ở con phố này.)
-- *I don't have much time.* (Tôi không có nhiều thời gian.)
-- *Every student has a book.* (Mỗi học sinh có một quyển sách.) → *student* số ít, *has* số ít.
+|          | many                                                       | much                                                      |
+| -------- | ---------------------------------------------------------- | --------------------------------------------------------- |
+| Đi với   | danh từ đếm được số nhiều                                  | danh từ không đếm được                                    |
+| Dấu hiệu | danh từ có *-s* (*students, cafés*)                        | *time, money, water, information*                         |
+| Ví dụ    | *There are many cafés here.* (Ở đây có nhiều quán cà phê.) | *I don't have much time.* (Tôi không có nhiều thời gian.) |
 
-### few / a few, little / a little
+Câu khẳng định thường dùng *a lot of* thay cho *much*.
 
-- *a few, a little*: nghĩa tích cực, "có một ít, đủ".
-  *I have a few friends here, so I'm happy.* (Tôi có vài người bạn ở đây nên tôi vui.)
-- *few, little*: nghĩa tiêu cực, "rất ít, gần như không có".
-  *He has little money, so he can't buy it.* (Anh ấy có rất ít tiền nên không mua được.)
+### So sánh: a few và few (a little và little)
 
-### some và any
+|          | a few / a little                                                          | few / little                                                                                  |
+| -------- | ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| Nghĩa    | có một ít, **đủ** (tích cực)                                              | rất ít, **gần như không** (tiêu cực)                                                          |
+| Đi với   | *a few* + số nhiều; *a little* + không đếm được                           | *few* + số nhiều; *little* + không đếm được                                                   |
+| Dấu hiệu | vế sau tích cực: *so I'm happy*                                           | vế sau tiêu cực: *so he can't…*                                                               |
+| Ví dụ    | *I have a few friends, so I'm happy.* (Tôi có vài người bạn nên tôi vui.) | *He has little money, so he can't buy it.* (Anh ấy gần như không có tiền nên không mua được.) |
 
-- *some*: câu khẳng định và lời mời: *Would you like some tea?* (Bạn uống chút trà nhé?)
-- *any*: câu phủ định và câu hỏi: *I don't have any questions.* (Tôi không có câu hỏi nào.)
+### So sánh: some và any
 
-### other, another, others, the other, the others
+|          | some                                                | any                                                       |
+| -------- | --------------------------------------------------- | --------------------------------------------------------- |
+| Dùng khi | câu khẳng định, lời mời, đề nghị                    | câu phủ định, câu hỏi                                     |
+| Ví dụ    | *Would you like some tea?* (Bạn uống chút trà nhé?) | *I don't have any questions.* (Tôi không có câu hỏi nào.) |
 
-Đây là dạng đề hỏi nhiều nhất trong nhóm lượng từ.
+### So sánh: another, other và the other
 
-| Từ         | Đi với                               | Nghĩa                           | Ví dụ                                    |
-| ---------- | ------------------------------------ | ------------------------------- | ---------------------------------------- |
-| another    | danh từ số ít                        | một cái/người khác              | another key development                  |
-| other      | danh từ số nhiều hoặc không đếm được | (những) cái/người khác          | other animals, other foods               |
-| others     | **không** có danh từ theo sau        | những người/cái khác            | Some like tea, while others like coffee. |
-| the other  | danh từ số ít hoặc số nhiều          | cái/người còn lại (đã xác định) | I have two pens. The other pen is red.   |
-| the others | **không** có danh từ theo sau        | những cái/người còn lại         | Two came. The others stayed at home.     |
+Dạng đề hỏi nhiều nhất trong nhóm lượng từ.
+
+|                                  | another                                              | other                                | the other                                                          |
+| -------------------------------- | ---------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------ |
+| Nghĩa                            | một cái/người **khác** (bất kỳ)                      | những cái/người khác (chưa xác định) | cái/người **còn lại** (đã xác định)                                |
+| Đi với                           | danh từ số ít                                        | danh từ số nhiều / không đếm được    | danh từ số ít hoặc số nhiều                                        |
+| Đứng một mình (không có danh từ) | *another*                                            | *others*                             | *the other* (1 cái), *the others* (nhiều cái)                      |
+| Ví dụ                            | *another key development* (một bước phát triển khác) | *other animals* (các loài vật khác)  | *I have two pens. The other pen is red.* (Cây bút còn lại màu đỏ.) |
 
 Mẹo nhớ: có **-s** (*others, the others*) thì **không** có danh từ phía sau, vì *-s* đã thay cho danh từ.
 
@@ -69,7 +68,7 @@ Mẹo nhớ: có **-s** (*others, the others*) thì **không** có danh từ ph�
 >
 > A. much &emsp; B. every &emsp; C. many &emsp; D. little
 
-**Đáp án: C.** *opportunities* là danh từ đếm được số nhiều → *many*. *much, little* đi với danh từ không đếm được; *every* đi với danh từ số ít.
+**Đáp án: C.** *opportunities* số nhiều → *many*. *much, little* + không đếm được; *every* + số ít.
 
 ### Ví dụ 2 ([TS2026.04] Sở GD&ĐT Bắc Ninh – mã đề chẵn, câu 10)
 
@@ -77,7 +76,7 @@ Mẹo nhớ: có **-s** (*others, the others*) thì **không** có danh từ ph�
 >
 > A. Others &emsp; B. Each other &emsp; C. Another &emsp; D. The others
 
-**Đáp án: C.** *key development* là danh từ đếm được số ít, động từ *is* số ít → *Another*. *Others, The others* không đứng trước danh từ; *each other* nghĩa là "lẫn nhau".
+**Đáp án: C.** *key development* số ít, động từ *is* → *Another*. *Others, The others* không đứng trước danh từ; *each other* = lẫn nhau.
 
 ### Ví dụ 3 (Liên trường THPT Bắc Ninh, đề KSCL lớp 12 năm 2026, câu 7)
 
@@ -85,21 +84,21 @@ Mẹo nhớ: có **-s** (*others, the others*) thì **không** có danh từ ph�
 >
 > A. other &emsp; B. the others &emsp; C. another &emsp; D. others
 
-**Đáp án: D.** Sau chỗ trống là động từ *enjoy*, không có danh từ → cần đại từ *others* (những người khác). Cặp quen thuộc: *Some …, while others …*. Không chọn *the others* vì không nói về "toàn bộ số còn lại" trong một nhóm xác định.
+**Đáp án: D.** Sau chỗ trống là động từ *enjoy*, không có danh từ → *others*. Cặp quen: *Some …, while others …*. Không chọn *the others* vì không nói "toàn bộ số còn lại" của nhóm xác định.
 
 ## Mẹo làm bài
 
-- Nhìn **ngay sau** chỗ trống: danh từ số nhiều → *many, a few, few, other*; không đếm được → *much, a little, little*; số ít → *every, each, another*.
-- Sau chỗ trống **không có danh từ** (là động từ hoặc dấu câu) → chọn *others* hoặc *the others*.
-- Có *Some …* ở vế trước → vế sau thường là *others*.
-- Đã nói rõ nhóm có mấy người/cái (*two brothers, three options*) → nghĩ đến *the other / the others*.
+- Nhìn **ngay sau** chỗ trống: số nhiều → *many, a few, few, other*; không đếm được → *much, a little, little*; số ít → *every, each, another*.
+- Sau chỗ trống không có danh từ → *others / the others*.
+- Vế trước có *Some …* → vế sau thường là *others*.
+- Nhóm đã nói rõ số lượng (*two brothers*) → *the other / the others*.
 
 ## Lỗi hay gặp
 
 - Sai: *much students.* Đúng: *many students.*
-- Sai: *every students.* Đúng: *every student* (số ít).
+- Sai: *every students.* Đúng: *every student.*
 - Sai: *another books.* Đúng: *other books* hoặc *another book*.
-- Sai: *others people.* Đúng: *other people* (có danh từ thì bỏ *-s*).
+- Sai: *others people.* Đúng: *other people.*
 - Sai: *Every student have a book.* Đúng: *Every student **has** a book.*
 
 ## Bài tập

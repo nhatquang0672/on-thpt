@@ -4,67 +4,58 @@
 
 ## Mục tiêu
 
-- Nhìn đuôi (hậu tố) của từ là đoán được danh từ, tính từ, trạng từ hay động từ.
-- Từ một từ gốc, viết được cả họ từ (ví dụ: *create, creation, creative, creatively*).
-- Biết tiền tố phủ định *un-, dis-, in-, im-* để đổi nghĩa ngược lại.
+- Nhìn đuôi (hậu tố) là đoán được danh từ, tính từ, trạng từ hay động từ.
+- Viết được cả họ từ: *create, creation, creative, creatively*.
+- Dùng tiền tố phủ định *un-, dis-, in-, im-, ir-*.
 
 ## Kiến thức cần nhớ
 
-Câu từ loại trong đề có 4 phương án cùng gốc, chỉ khác đuôi, ví dụ *physically / physical / physics / physician*. Nhận ra đuôi là đã loại được 2–3 phương án.
+Câu từ loại có 4 phương án cùng gốc, khác đuôi (*physically / physical / physics / physician*). Nhận ra đuôi là loại được 2–3 phương án.
 
-### Hậu tố danh từ (n)
+### Bảng hậu tố
 
-| Hậu tố                                | Ví dụ                                          |
-| ------------------------------------- | ---------------------------------------------- |
-| -tion, -sion                          | information, creation, decision                |
-| -ment                                 | development, environment, government           |
-| -ness                                 | happiness, kindness, awareness                 |
-| -ity                                  | ability, activity, creativity                  |
-| -ance, -ence                          | performance, importance, difference            |
-| -ship, -hood                          | friendship, relationship, childhood            |
-| Chỉ người: -er, -or, -ist, -ian, -ant | teacher, actor, scientist, musician, applicant |
+| Từ loại           | Hậu tố                                                       | Ví dụ                                                                                             |
+| ----------------- | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| Danh từ (n)       | -tion, -sion, -ment, -ness, -ity, -ance, -ence, -ship, -hood | creation, decision, development, kindness, ability, importance, difference, friendship, childhood |
+| Danh từ chỉ người | -er, -or, -ist, -ian, -ant                                   | teacher, actor, scientist, musician, applicant                                                    |
+| Tính từ (adj)     | -ful, -less, -ous, -able, -ible, -ive, -al, -ic, -y          | useful, careless, famous, comfortable, possible, creative, natural, scientific, healthy           |
+| Trạng từ (adv)    | tính từ + -ly                                                | quickly, carefully, easily                                                                        |
+| Động từ (v)       | -ize, -ise, -en, -ify, -ate                                  | organize, strengthen, simplify, motivate                                                          |
 
-- *The development of the city is fast.* (Sự phát triển của thành phố rất nhanh.)
-- *She is a scientist.* (Cô ấy là nhà khoa học.)
+### So sánh: -ful và -less
 
-### Hậu tố tính từ (adj)
+|       | -ful                                                         | -less                                                          |
+| ----- | ------------------------------------------------------------ | -------------------------------------------------------------- |
+| Nghĩa | **có**                                                       | **không có**                                                   |
+| Ví dụ | *useful* (hữu ích), *harmful* (có hại), *careful* (cẩn thận) | *useless* (vô dụng), *harmless* (vô hại), *careless* (bất cẩn) |
 
-| Hậu tố           | Ví dụ                                    |
-| ---------------- | ---------------------------------------- |
-| -ful (có)        | useful, helpful, beautiful               |
-| -less (không có) | useless, careless, homeless              |
-| -ous             | dangerous, famous, various               |
-| -able, -ible     | comfortable, reusable, possible          |
-| -ive             | creative, active, expensive              |
-| -al              | natural, cultural, physical              |
-| -ic              | scientific, economic, historic           |
-| -y               | healthy, sunny, easy                     |
-| -ed, -ing        | interested / interesting, bored / boring |
+Hai phương án *-ful / -less* cùng là tính từ: phải dịch để chọn nghĩa đúng.
 
-- *This app is very useful.* (Ứng dụng này rất hữu ích.)
-- *Plastic is harmful to animals.* (Nhựa có hại cho động vật.)
+### So sánh: -ly trạng từ và -ly tính từ
 
-### Hậu tố trạng từ (adv)
+|           | Trạng từ -ly                                     | Tính từ -ly                                  |
+| --------- | ------------------------------------------------ | -------------------------------------------- |
+| Nhận diện | bỏ *-ly* còn tính từ (*quick*)                   | bỏ *-ly* thường còn danh từ (*friend, love*) |
+| Ví dụ từ  | *quickly, carefully, happily*                    | *friendly, lovely, lonely, lively*           |
+| Ví dụ câu | *He drives carefully.* (Anh ấy lái xe cẩn thận.) | *a friendly teacher* (cô giáo thân thiện)    |
 
-Thường là **tính từ + -ly**: *quick → quickly, careful → carefully, easy → easily*.
+Trạng từ không có *-ly*: *fast, hard, well* (trạng từ của *good*).
 
-- *He drives carefully.* (Anh ấy lái xe cẩn thận.)
+### So sánh: hard và hardly
 
-Chú ý hai điều:
+|         | hard                                         | hardly                                              |
+| ------- | -------------------------------------------- | --------------------------------------------------- |
+| Từ loại | tính từ và trạng từ                          | trạng từ                                            |
+| Nghĩa   | chăm chỉ, vất vả                             | **hầu như không**                                   |
+| Ví dụ   | *He works hard.* (Anh ấy làm việc chăm chỉ.) | *He hardly works.* (Anh ấy hầu như không làm việc.) |
 
-- Một số từ đuôi *-ly* lại là **tính từ**: *friendly, lovely, lonely, lively*.
-- Một số trạng từ không có *-ly*: *fast, hard, well* (trạng từ của *good*).
+### So sánh: danh từ chỉ người và danh từ chỉ vật/việc
 
-### Hậu tố động từ (v)
-
-| Hậu tố     | Ví dụ                        |
-| ---------- | ---------------------------- |
-| -ize, -ise | organize, realize, modernize |
-| -en        | strengthen, widen, shorten   |
-| -ify       | simplify, identify, classify |
-| -ate       | create, motivate, educate    |
-
-- *We need to strengthen our team.* (Chúng ta cần củng cố đội.)
+|          | Chỉ người                                               | Chỉ vật/việc                                          |
+| -------- | ------------------------------------------------------- | ----------------------------------------------------- |
+| Đuôi     | -er, -or, -ist, -ian, -ant                              | -tion, -ment, -ence                                   |
+| Ví dụ    | *applicant* (người nộp đơn), *scientist* (nhà khoa học) | *application* (đơn, sự áp dụng), *science* (khoa học) |
+| Dấu hiệu | chủ ngữ làm việc của người (*offer advice, apply*)      | sự việc, khái niệm                                    |
 
 ### Tiền tố phủ định
 
@@ -94,7 +85,7 @@ Chú ý hai điều:
 >
 > A. professions &emsp; B. professionally &emsp; C. professionals &emsp; D. professionalize
 
-**Đáp án: C.** Sau *several* cần danh từ số nhiều. *-ly* là trạng từ, *-ize* là động từ, loại B và D. *professions* (nghề nghiệp) và *professionals* (người chuyên môn) đều là danh từ, nhưng người "đưa ra lời khuyên" phải là người → *professionals*.
+**Đáp án: C.** Sau *several* cần danh từ số nhiều → loại B (*-ly*), D (*-ize*). Người "đưa ra lời khuyên" phải là người → *professionals* (người chuyên môn), không phải *professions* (nghề nghiệp).
 
 ### Ví dụ 2 (Sở GD-ĐT Phú Thọ, đề thi thử TN THPT 2026, câu 11)
 
@@ -102,7 +93,7 @@ Chú ý hai điều:
 >
 > A. innovatively &emsp; B. innovation &emsp; C. innovate &emsp; D. innovative
 
-**Đáp án: B.** Sau động từ *foster* (thúc đẩy) cần một danh từ làm tân ngữ. *-tion* là danh từ → *innovation* (sự đổi mới).
+**Đáp án: B.** Sau động từ *foster* (thúc đẩy) cần danh từ làm tân ngữ → *innovation* (sự đổi mới).
 
 ### Ví dụ 3 (Sở GD-ĐT Bắc Ninh, đề thi thử TN THPT 2026, mã đề 1147, câu 7)
 
@@ -110,21 +101,21 @@ Chú ý hai điều:
 >
 > A. forgettable &emsp; B. forget &emsp; C. forgetful &emsp; D. unforgettable
 
-**Đáp án: D.** Trước danh từ *trip* cần tính từ (A, C, D đều là tính từ). Quảng cáo du lịch muốn nói chuyến đi "không thể quên" → *unforgettable*. *forgetful* = hay quên (chỉ người).
+**Đáp án: D.** Trước danh từ *trip* cần tính từ (A, C, D). Quảng cáo muốn nói "không thể quên" → *unforgettable*. *forgetful* = hay quên (chỉ người).
 
 ## Mẹo làm bài
 
-- Xem đuôi của 4 phương án trước: chia ra n / adj / adv / v, rồi mới đọc câu.
-- Đuôi *-ly* thường là trạng từ, trừ *friendly, lovely, lonely*.
-- Hai phương án cùng là danh từ: một chỉ người (*-er, -ist, -ant*, hoặc *-als* như *professionals*), một chỉ vật/việc (*-tion, -ment*). Dịch nhanh để chọn.
-- Hai phương án cùng là tính từ: dịch nhanh, chú ý tiền tố *un-* làm đổi nghĩa.
+- Xem đuôi 4 phương án trước, chia n / adj / adv / v, rồi mới đọc câu.
+- *-ly* thường là trạng từ, trừ *friendly, lovely, lonely, lively*.
+- Hai phương án cùng là danh từ: một chỉ người, một chỉ vật/việc. Dịch nhanh để chọn.
+- Hai phương án cùng là tính từ: chú ý *-ful / -less* và tiền tố *un-*.
 
 ## Lỗi hay gặp
 
-- Sai: nghĩ *friendly* là trạng từ (*He talks friendly*). Đúng: *friendly* là tính từ (*a friendly teacher*).
-- Sai: *He works hardly.* (nghĩa là "hầu như không làm") Đúng: *He works hard.* (làm chăm chỉ)
-- Sai: *a success student.* Đúng: *a successful student* (trước danh từ dùng tính từ).
-- Sai: nhầm *applicant* (người nộp đơn) với *application* (đơn, sự áp dụng).
+- Sai: *He talks friendly.* Đúng: *He talks in a friendly way.* (*friendly* là tính từ)
+- Sai: *He works hardly.* Đúng: *He works hard.*
+- Sai: *a success student.* Đúng: *a successful student.*
+- Sai: nhầm *applicant* (người nộp đơn) với *application* (đơn).
 
 ## Bài tập
 
