@@ -53,7 +53,7 @@ Mẹo làm thẻ:
 
 - Học **cả cụm**, không học từ đơn lẻ: *rely **on***, *contribute **to***, *prevent somebody **from** V-ing*.
 - Ghi loại từ (n, v, adj, adv), vì đề hay hỏi từ loại (buổi 5–6).
-- Trong Anki, dùng kiểu thẻ **Cloze**: gõ `{{c1::raise awareness}}` để che cụm từ ở mặt trước.
+- Trong Anki, dùng kiểu thẻ **Cloze**: gõ **&#123;&#123;c1::raise awareness&#125;&#125;** để che cụm từ ở mặt trước.
 - Một thẻ chỉ một từ hoặc một cụm.
 
 ## Danh sách khởi đầu (khoảng 60 từ và cụm từ)
