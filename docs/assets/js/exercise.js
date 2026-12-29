@@ -75,7 +75,7 @@
     }
     var first = el.tagName === "P" && el.firstElementChild;
     var m = first && first.tagName === "STRONG" && el.textContent.indexOf(first.textContent) === 0 &&
-      first.textContent.trim().match(/^([A-Z]?\d+)\.$/);
+      first.textContent.trim().match(/^(?:Câu\s+)?([A-Z]?\d+)\.$/);
     if (m) {
       item = { id: m[1], nodes: [el] };
       section.items.push(item);
@@ -86,7 +86,7 @@
 
   sections.forEach(function (sec) {
     sec.items.forEach(function (it) {
-      var text = it.nodes.map(function (n) { return n.innerText; }).join("\n");
+      var text = it.nodes.map(function (n) { return n.innerText; }).join("\n").replace(/^\s*(?:Câu\s+)?[A-Z]?\d+\.\s*/, "\n");
       var sets = text.match(/(^|\n)\s*(Câu \d+\s*[:.]\s*|\(\d+\)\s*)?A\.\s/g) || [];
       it.mcq = sets.length === 1 && /\bB\.\s/.test(text);
       var box = document.createElement("div");
