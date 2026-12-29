@@ -1,0 +1,149 @@
+# Buổi 20: Chiến thuật khối tờ rơi, thông báo (câu 7–12)
+
+[← Outline](../outline-buoi-hoc.md)
+
+## Mục tiêu
+
+- Đọc tiêu đề và các đề mục nhỏ để đoán chủ đề tờ rơi trong 30 giây.
+- Làm đúng các câu lượng từ (other/others/another, amount/number) và liên từ hay ra ở khối này.
+- Làm xong bài 1–10 trong `50 TỜ RƠI - THÔNG BÁO`, tự chấm bằng file đáp án.
+
+## Kiến thức cần nhớ
+
+### 1. Tờ rơi hỏi gì?
+
+Trong 12 đề thi thử, câu 7–12 thường hỏi 4 nhóm sau:
+
+| Nhóm                  | Phương án trông như thế nào                     | Ôn lại ở buổi |
+| --------------------- | ----------------------------------------------- | ------------- |
+| Lượng từ              | *other, others, another, the other*             | 3             |
+| Cụm từ chỉ lượng      | *number, amount, range, deal*                   | 4             |
+| Liên từ, cụm giới từ  | *Instead of, Despite, Although, In addition to* | 18            |
+| Từ vựng theo ngữ cảnh | 4 danh từ hoặc 4 động từ khác nghĩa             | Flashcard     |
+
+### 2. Quy trình làm một tờ rơi
+
+1. **Đọc tiêu đề + các đề mục in đậm** (Facts, Tips, Positive action…) → biết tờ rơi nói về gì, đang khuyên hay đang cảnh báo.
+2. **Nhìn 4 phương án** từng câu → xếp vào 1 trong 4 nhóm ở bảng trên.
+3. Câu lượng từ, liên từ: dùng **quy tắc** (mục 3, 4). Câu từ vựng: đọc **cả câu**, thử từng từ vào chỗ trống.
+
+### 3. other / others / another / the other
+
+| Từ                     | Đi với                         | Ví dụ                                                                                                     |
+| ---------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------- |
+| other                  | + danh từ số nhiều             | *insects and **other** animals* (côn trùng và các loài vật khác)                                          |
+| others                 | đứng một mình (= other people) | *help **others*** (giúp đỡ người khác)                                                                    |
+| another                | + danh từ số ít                | ***another** cup of tea* (thêm một tách trà nữa)                                                          |
+| the other / the others | phần còn lại đã xác định       | *I have two pens. One is red; **the other** is blue.* (Tôi có hai cây bút. Một cây đỏ, cây còn lại xanh.) |
+
+Mẹo: sau chỗ trống **có danh từ số nhiều** → *other*; **không có danh từ** (động từ, dấu chấm, giới từ) → *others*.
+
+### 4. Cụm từ chỉ lượng hay gặp
+
+| Cụm                            | Đi với                    | Ví dụ                                          |
+| ------------------------------ | ------------------------- | ---------------------------------------------- |
+| a (large) number of            | danh từ đếm được số nhiều | *a number of students* (nhiều học sinh)        |
+| a wide range of                | danh từ đếm được số nhiều | *a wide range of activities* (nhiều hoạt động) |
+| an amount of / a great deal of | danh từ không đếm được    | *the amount of rubbish* (lượng rác)            |
+| many / few / a few             | danh từ đếm được số nhiều | *a few tips* (vài mẹo)                         |
+| much / little / a little       | danh từ không đếm được    | *much time* (nhiều thời gian)                  |
+
+Danh từ không đếm được hay gặp trong tờ rơi: *rubbish, waste, water, energy, money, time, information, advice, equipment*.
+
+### 5. Mẫu câu đặc trưng của tờ rơi
+
+| Mẫu                                     | Nghĩa                            |
+| --------------------------------------- | -------------------------------- |
+| *Instead of + V-ing, …!*                | Thay vì …, hãy …!                |
+| *Don't forget to + V*                   | Đừng quên …                      |
+| *Make sure (that) + S + V*              | Hãy chắc chắn rằng …             |
+| *Whether you are … or …, …*             | Dù bạn là … hay …                |
+| *Applications submitted after + ngày …* | Hồ sơ nộp sau ngày …             |
+| *help + (to) V*                         | giúp làm gì: *help reduce waste* |
+
+## Ví dụ trong đề thi
+
+### Ví dụ 1: Đề tham khảo TN THPT 2025 của Bộ GD&ĐT (bài 1 trong `50 TỜ RƠI - THÔNG BÁO`), câu 7
+
+> Farming with synthetic chemicals has killed insects and (7) _____ animals.
+>
+> A. others  B. other  C. the others  D. another
+
+**Đáp án: B.** Sau chỗ trống là danh từ số nhiều *animals* → *other*. *Others* không đi với danh từ, *another* đi với danh từ số ít.
+
+### Ví dụ 2: cùng đề, câu 11
+
+> Don't always buy food that comes in cans or plastic packaging. (10) _______ buying a pre-packaged sandwich, make your own! That helps reduce the (11) ______ of rubbish you produce.
+>
+> A. number  B. level  C. amount  D. quality
+
+**Đáp án: C.** *Rubbish* (rác) là danh từ không đếm được → *the amount of*. *Number* chỉ đi với danh từ số nhiều. (Câu 10 ngay trước có đáp án *Instead of*, vì sau chỗ trống là V-ing *buying*.)
+
+### Ví dụ 3: Sở GD-ĐT Bắc Ninh, đề thi thử TN THPT 2026 (đề số 11 trong bộ chọn lọc), câu 9
+
+> When you join Home Revolution, you'll be inspired to share ideas, exchange resources, and uplift (9) _______ on their journey toward greener living.
+>
+> A. others  B. other  C. the other  D. another
+
+**Đáp án: A.** Sau chỗ trống là giới từ *on*, không có danh từ → cần đại từ đứng một mình *others* (những người khác).
+
+## Mẹo làm bài
+
+- Đọc tiêu đề trước: tờ rơi về môi trường thì đáp án từ vựng thường là *reduce, recycle, waste, sustainable*.
+- Câu lượng từ: chỉ cần nhìn **từ ngay sau chỗ trống** (số ít, số nhiều, không đếm được, hay không có danh từ).
+- Thấy V-ing sau chỗ trống ở đầu câu → thử *Instead of* hoặc *In addition to*.
+- Câu từ vựng khó: loại phương án không hợp chủ đề tờ rơi, rồi chọn từ hay đi cùng từ bên cạnh (*reduce the amount*, *make a difference*).
+
+## Lỗi hay gặp
+
+| Sai                            | Đúng                                 |
+| ------------------------------ | ------------------------------------ |
+| *insects and others animals*   | *insects and other animals*          |
+| *help other on their journey*  | *help others on their journey*       |
+| *another students*             | *another student* / *other students* |
+| *the number of rubbish*        | *the amount of rubbish*              |
+| *Instead of buy a sandwich, …* | *Instead of buying a sandwich, …*    |
+
+## Bài tập
+
+Đọc tờ rơi sau và chọn đáp án đúng (tự soạn).
+
+> **SAVE WATER AT SCHOOL!**
+>
+> **Facts:** Every day, our school uses a large (1) ______ of water. Some students leave taps running, while (2) ______ forget to report broken pipes.
+>
+> **What you can do:**
+>
+> - Turn off the tap while you wash your hands. Don't forget (3) ______ it after use!
+> - (4) ______ using a hose, water the school garden with a bucket.
+> - Refill your own bottle. Don't buy (5) ______ plastic bottle.
+> - Join our "Water Heroes" club. We have (6) ______ activities every week.
+> - (7) ______ you are in Grade 10 or Grade 12, you can help.
+> - Small actions can (8) ______ a big difference!
+
+1. A. number  B. amount  C. range  D. many
+2. A. other  B. another  C. others  D. the other
+3. A. turn off  B. turning off  C. to turn off  D. turned off
+4. A. Because of  B. Instead of  C. Although  D. In spite
+5. A. other  B. others  C. many  D. another
+6. A. a few  B. a little  C. much  D. an amount
+7. A. Whether  B. Unless  C. Because  D. Despite
+8. A. do  B. take  C. make  D. have
+
+Luyện thêm: làm bài 1–10 trong `50 TỜ RƠI - THÔNG BÁO`, mỗi bài 6 phút. Chấm bằng file `ĐÁP ÁN-.docx` (cùng thư mục). Ghi lại câu sai thuộc nhóm nào ở bảng mục 1.
+
+## Đáp án
+
+Làm xong mới xem đáp án: [đáp án buổi này](../dap-an/bai-hoc/buoi-20.md).
+
+## Ghi nhớ
+
+- Đọc tiêu đề và đề mục trước, rồi mới làm từng câu.
+- *other* + N số nhiều; *others* đứng một mình; *another* + N số ít.
+- *number* + N số nhiều; *amount* + N không đếm được (*water, rubbish, energy*).
+- V-ing sau chỗ trống đầu câu → *Instead of*.
+- Ghi mỗi câu sai vào sổ kèm nhóm của nó (lượng từ, liên từ, từ vựng).
+
+## Bài tập ôn thêm
+
+[Bài tập buổi 20](../bai-tap/buoi-20.md)
